@@ -1,0 +1,18 @@
+<http://purl.org/ontology/bibo/degrees/ma> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/ThesisDegree> .
+<http://purl.org/ontology/bibo/degrees/ma> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://purl.org/ontology/bibo/degrees/ma> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Thing> .
+<http://purl.org/ontology/bibo/degrees/ma> <http://www.w3.org/2000/01/rdf-schema#comment> "masters degree in arts"@en .
+<http://purl.org/ontology/bibo/degrees/ma> <http://www.w3.org/2000/01/rdf-schema#label> "M.A."@en .
+<http://purl.org/ontology/bibo/degrees/ma> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/degrees/ms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/ThesisDegree> .
+<http://purl.org/ontology/bibo/degrees/ms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://purl.org/ontology/bibo/degrees/ms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Thing> .
+<http://purl.org/ontology/bibo/degrees/ms> <http://www.w3.org/2000/01/rdf-schema#comment> "masters degree in science"@en .
+<http://purl.org/ontology/bibo/degrees/ms> <http://www.w3.org/2000/01/rdf-schema#label> "M.S."@en .
+<http://purl.org/ontology/bibo/degrees/ms> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/degrees/phd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/ThesisDegree> .
+<http://purl.org/ontology/bibo/degrees/phd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://purl.org/ontology/bibo/degrees/phd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Thing> .
+<http://purl.org/ontology/bibo/degrees/phd> <http://www.w3.org/2000/01/rdf-schema#comment> "PhD degree"@en .
+<http://purl.org/ontology/bibo/degrees/phd> <http://www.w3.org/2000/01/rdf-schema#label> "PhD degree"@en .
+<http://purl.org/ontology/bibo/degrees/phd> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .

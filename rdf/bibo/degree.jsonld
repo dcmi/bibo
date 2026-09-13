@@ -1,0 +1,81 @@
+{
+  "@context": {
+    "@base": "file:///home/niklin/Documents/work/KB/DCMI/repos/bibo/_dev/worktress/topic-restructure/rdf/bibo/degree.ttl",
+    "bibo": "http://purl.org/ontology/bibo/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#"
+  },
+  "@graph": [
+    {
+      "@type": [
+        "bibo:ThesisDegree",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/ms",
+      "rdfs:comment": [
+        {
+          "@value": "masters degree in science",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "M.S.",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:ThesisDegree",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/phd",
+      "rdfs:comment": [
+        {
+          "@value": "PhD degree",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "PhD degree",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:ThesisDegree",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/ma",
+      "rdfs:comment": [
+        {
+          "@value": "masters degree in arts",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "M.A.",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    }
+  ]
+}

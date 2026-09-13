@@ -1,0 +1,219 @@
+{
+  "@context": {
+    "@base": "file:///home/niklin/Documents/work/KB/DCMI/repos/bibo/_dev/worktress/topic-restructure/rdf/bibo/status.ttl",
+    "bibo": "http://purl.org/ontology/bibo/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#"
+  },
+  "@graph": [
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/nonPeerReviewed",
+      "rdfs:comment": [
+        {
+          "@value": "A document that is not peer reviewed",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "non peer reviewed",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/accepted",
+      "rdfs:comment": [
+        {
+          "@value": "Accepted for publication after peer reviewing.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "accepted",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/peerReviewed",
+      "rdfs:comment": [
+        {
+          "@value": "The process by which articles are chosen to be included in a refereed journal. An editorial board consisting of experts in the same field as the author review the article and decide if it is authoritative enough for publication.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "peer reviewed",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/draft",
+      "rdfs:comment": [
+        {
+          "@value": "Document drafted",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "draft",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/unpublished",
+      "rdfs:comment": [
+        {
+          "@value": "Unpublished document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "unpublished",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/forthcoming",
+      "rdfs:comment": [
+        {
+          "@value": "Document to be published",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "forthcoming",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/rejected",
+      "rdfs:comment": [
+        {
+          "@value": "Rejected for publication after peer reviewing.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "rejected",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/published",
+      "rdfs:comment": [
+        {
+          "@value": "Published document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "published",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "owl:NamedIndividual",
+        "owl:Thing"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/legal",
+      "rdfs:comment": [
+        {
+          "@value": "Legal document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "legal",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    }
+  ]
+}
