@@ -6,7 +6,8 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>.
 
 <http://purl.org/ontology/bibo/degrees/> a skos:ConceptScheme ;
-  dct:title "BIBO Degree Terms" .
+  dct:title "BIBO Degree Terms" ;
+  dct:alternative "Degrees" .
 
 <http://purl.org/ontology/bibo/degrees/ma>
   a bibo:ThesisDegree, skos:Concept ;

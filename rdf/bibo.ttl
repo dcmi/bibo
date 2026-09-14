@@ -12,6 +12,7 @@ bibo:
   a owl:Ontology ;
   owl:versionInfo "http://purl.org/ontology/bibo/1.3/" ;
   dc:title "The Bibliographic Ontology" ;
+  dc:alternative "BIBO" ;
   dc:description """The Bibliographic Ontology describes
 bibliographic things on the semantic Web in RDF.  This ontology can be
 used as a citation ontology, as a document classification ontology, or

@@ -6,7 +6,8 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>.
 
 <http://purl.org/ontology/bibo/status/> a skos:ConceptScheme ;
-  dct:title "BIBO Document Status Terms" .
+  dct:title "BIBO Document Status Terms" ;
+  dct:alternative "Status" .
 
 <http://purl.org/ontology/bibo/status/accepted>
   a bibo:DocumentStatus, skos:Concept ;
