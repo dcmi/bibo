@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="/style.css" />
+    <title>{% block title %}{% endblock %}</title>
+  </head>
+  <body>
+
+    <label id="scheme" title="Color scheme">&#x25d0;
+      <select>
+        <option value="auto">auto</option>
+        <option value="light">light</option>
+        <option value="dark">dark</option>
+      </select>
+    </label>
+
+    <main>
+      <header id="#">
+        {% block header %}{% endblock %}
+      </header>
+
+      <nav>
+        {% block nav %}{% endblock %}
+      </nav>
+      <hr />
+
+      {% block content %}{% endblock %}
+
+    </main>
+  </body>
+</html>

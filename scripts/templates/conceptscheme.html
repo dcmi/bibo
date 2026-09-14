@@ -1,0 +1,57 @@
+{% extends "templates/base.html" %}
+{% set title = main_entity.title or main_entity.titleByLang[lang] -%}
+{% set terms = index_by.inScheme[main_entity.id] -%}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block header %}
+  <h1>
+    <a href="{{ main_entity.id }}">
+      <span>{{ title }}</span>
+    </a>
+  </h1>
+{% endblock %}
+
+{% block nav %}
+  <header>
+    <h1><a href="#">{{ main_entity.alternative or title }}</a></h1>
+    <h2>Index</h2>
+  </header>
+  <fieldset>
+    <legend>
+      <span>Terms</span>
+      ({{ terms|count }})
+    </legend>
+    {% for item in terms -%}
+    <a href="{{ href(item.id) }}">{{ slug(item.id) }}</a>
+    {% endfor -%}
+  </fieldset>
+{% endblock %}
+
+{% block content %}
+
+  <section>
+    {% for term in terms %}
+      <article id="{{ slug(term.id) }}">
+        <main>
+          <h3>
+            {% if term.type is sequence %}
+              {% for type in term.type -%}
+                {% if not loop.first -%}, {% endif -%}
+                {{- type|replace("http://purl.org/ontology/bibo/", '') -}}
+              {% endfor -%}
+            {% else %}
+              {{ term.type }}
+            {% endif %}:
+            <a href="{{ href(term.id) }}">{{ slug(term.id) }}</a>
+          </h3>
+          <p>
+            <strong>{{ term.prefLabelByLang[lang] }}</strong> &mdash;
+            <span>{{ term.commentByLang[lang] }}</span>
+          </p>
+        </main>
+      </article>
+    {% endfor %}
+  </section>
+
+{% endblock %}

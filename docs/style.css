@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --border: light-dark(#ddd, #555) }
+
+body:has(#scheme [value="light"]:checked) { color-scheme: light }
+body:has(#scheme [value="dark"]:checked) { color-scheme: dark }
+#scheme { position: fixed; top: 0.8em; right: 0.8em }
+
+body { font-family: sans-serif; background-color: light-dark(#fefefe, #111); color: light-dark(#111, #eee); transition: 0.4s; transition-property: background-color, color }
+body > main { max-width: 52em; margin: auto }
+article { border: 1pt solid var(--border); padding: 0 0.8em; margin-bottom: 1em }
+h1, h2, h3, h4, h5, h6 { color: light-dark(#005a9c, #449adc) }
+hr { border: 1pt solid var(--border) }
+a:link, a:visited { color: light-dark(#00c, #77f); text-decoration: none }
+a:hover, a:active { text-decoration: underline }
+a:active { color: light-dark(#c00, #f44) }
+
+@media screen and (min-width: 78em) {
+    body > main { max-width: 78em; margin: 0 }
+    body > main > nav { position: fixed; top: 0; left: 0; bottom: 0; width: 20em; padding: 0 1em; background-color: light-dark(#f7f8f9, #171819); overflow: auto }
+    body > main > header,
+    body > main > section { margin-left: 24em }
+    body > main > hr { margin-left: 22em; margin-right: -2em }
+}
+
+@media (min-width: 52em) {
+    article { display: flex }
+    article > main { flex: 5 }
+    article > aside { flex: 2; margin-left: 1em }
+}

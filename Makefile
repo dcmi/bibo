@@ -4,15 +4,18 @@ JSONLD := $(SRC:rdf/%.ttl=docs/%.jsonld)
 NTRIPLES := $(SRC:rdf/%.ttl=docs/%.nt)
 RDFXML := $(SRC:rdf/%.ttl=docs/%.rdf)
 
-.DELETE_ON_ERROR:
-.PHONY: all turtle jsonld ntriples rdfxml
+JSON := $(JSONLD:docs/%.jsonld=docs/%.json)
 
-all: turtle jsonld ntriples rdfxml
+.DELETE_ON_ERROR:
+.PHONY: all turtle jsonld ntriples rdfxml html
+
+all: turtle jsonld ntriples rdfxml html
 
 turtle: $(TURTLE)
 jsonld: $(JSONLD)
 ntriples: $(NTRIPLES)
 rdfxml: $(RDFXML)
+html: docs/index.html docs/bibo/degrees.html docs/bibo/status.html
 
 $(TURTLE): docs/%.ttl: rdf/%.ttl
 	gnarly --c14n $< -o ttl > $@
@@ -25,3 +28,15 @@ $(NTRIPLES): docs/%.nt: rdf/%.ttl
 
 $(RDFXML): docs/%.rdf: rdf/%.ttl
 	gnarly --c14n $< -o rdf > $@
+
+$(JSON): docs/%.json: docs/%.ttl docs/context.jsonld
+	trld $< -e -f -c docs/context.jsonld -o jsonld > $@
+
+docs/index.html: docs/bibo.json scripts/makedoc.py scripts/templates/*.html
+	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/" > $@
+
+docs/bibo/degrees.html: docs/bibo/degrees.json scripts/makedoc.py scripts/templates/*.html
+	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/degrees/" > $@
+
+docs/bibo/status.html: docs/bibo/status.json scripts/makedoc.py scripts/templates/*.html
+	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/status/" > $@
