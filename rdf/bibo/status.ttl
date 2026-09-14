@@ -1,60 +1,81 @@
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix bibo: <http://purl.org/ontology/bibo/>.
 @prefix owl: <http://www.w3.org/2002/07/owl#>.
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>.
 
+<http://purl.org/ontology/bibo/status/> a skos:ConceptScheme ;
+  dct:title "BIBO Document Status Terms" .
+
 <http://purl.org/ontology/bibo/status/accepted>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "accepted"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "accepted"@en ;
   rdfs:comment "Accepted for publication after peer reviewing."@en ;
   vs:term_status "stable" .
 
 <http://purl.org/ontology/bibo/status/draft>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "draft"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "draft"@en ;
+  skos:notation "draft" ;
   vs:term_status "stable" ;
   rdfs:comment "Document drafted"@en .
 
 <http://purl.org/ontology/bibo/status/forthcoming>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "forthcoming"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "forthcoming"@en ;
+  skos:notation "forthcoming" ;
   rdfs:comment "Document to be published"@en ;
   vs:term_status "stable" .
 
 <http://purl.org/ontology/bibo/status/legal>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "legal"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "legal"@en ;
+  skos:notation "legal" ;
   vs:term_status "stable" ;
   rdfs:comment "Legal document"@en .
 
 <http://purl.org/ontology/bibo/status/nonPeerReviewed>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "non peer reviewed"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "non peer reviewed"@en ;
+  skos:notation "nonPeerReviewed" ;
   vs:term_status "stable" ;
   rdfs:comment "A document that is not peer reviewed"@en .
 
 <http://purl.org/ontology/bibo/status/peerReviewed>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "peer reviewed"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "peer reviewed"@en ;
+  skos:notation "peerReviewed" ;
   rdfs:comment "The process by which articles are chosen to be included in a refereed journal. An editorial board consisting of experts in the same field as the author review the article and decide if it is authoritative enough for publication."@en ;
   vs:term_status "stable" .
 
 <http://purl.org/ontology/bibo/status/published>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "published"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "published"@en ;
+  skos:notation "published" ;
   rdfs:comment "Published document"@en ;
   vs:term_status "stable" .
 
 <http://purl.org/ontology/bibo/status/rejected>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "rejected"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "rejected"@en ;
+  skos:notation "rejected" ;
   rdfs:comment "Rejected for publication after peer reviewing."@en ;
   vs:term_status "stable" .
 
 <http://purl.org/ontology/bibo/status/unpublished>
-  a owl:Thing, bibo:DocumentStatus, owl:NamedIndividual ;
-  rdfs:label "unpublished"@en ;
+  a bibo:DocumentStatus, skos:Concept ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "unpublished"@en ;
+  skos:notation "unpublished" ;
   vs:term_status "stable" ;
   rdfs:comment "Unpublished document"@en .
 
