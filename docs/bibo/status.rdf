@@ -1,66 +1,78 @@
 <?xml version="1.0" ?>
-<rdf:RDF xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:its="http://www.w3.org/2005/11/its">
+<rdf:RDF xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:dct="http://purl.org/dc/terms/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:its="http://www.w3.org/2005/11/its">
+  <skos:ConceptScheme rdf:about="http://purl.org/ontology/bibo/status/">
+    <dct:alternative>Status</dct:alternative>
+    <dct:title>BIBO Document Status Terms</dct:title>
+  </skos:ConceptScheme>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/accepted">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">Accepted for publication after peer reviewing.</rdfs:comment>
-    <rdfs:label xml:lang="en">accepted</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:prefLabel xml:lang="en">accepted</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/draft">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">Document drafted</rdfs:comment>
-    <rdfs:label xml:lang="en">draft</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>draft</skos:notation>
+    <skos:prefLabel xml:lang="en">draft</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/forthcoming">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">Document to be published</rdfs:comment>
-    <rdfs:label xml:lang="en">forthcoming</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>forthcoming</skos:notation>
+    <skos:prefLabel xml:lang="en">forthcoming</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/legal">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">Legal document</rdfs:comment>
-    <rdfs:label xml:lang="en">legal</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>legal</skos:notation>
+    <skos:prefLabel xml:lang="en">legal</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/nonPeerReviewed">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">A document that is not peer reviewed</rdfs:comment>
-    <rdfs:label xml:lang="en">non peer reviewed</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>nonPeerReviewed</skos:notation>
+    <skos:prefLabel xml:lang="en">non peer reviewed</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/peerReviewed">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">The process by which articles are chosen to be included in a refereed journal. An editorial board consisting of experts in the same field as the author review the article and decide if it is authoritative enough for publication.</rdfs:comment>
-    <rdfs:label xml:lang="en">peer reviewed</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>peerReviewed</skos:notation>
+    <skos:prefLabel xml:lang="en">peer reviewed</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/published">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">Published document</rdfs:comment>
-    <rdfs:label xml:lang="en">published</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>published</skos:notation>
+    <skos:prefLabel xml:lang="en">published</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/rejected">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">Rejected for publication after peer reviewing.</rdfs:comment>
-    <rdfs:label xml:lang="en">rejected</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>rejected</skos:notation>
+    <skos:prefLabel xml:lang="en">rejected</skos:prefLabel>
   </bibo:DocumentStatus>
   <bibo:DocumentStatus rdf:about="http://purl.org/ontology/bibo/status/unpublished">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:comment xml:lang="en">Unpublished document</rdfs:comment>
-    <rdfs:label xml:lang="en">unpublished</rdfs:label>
     <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/status/"/>
+    <skos:notation>unpublished</skos:notation>
+    <skos:prefLabel xml:lang="en">unpublished</skos:prefLabel>
   </bibo:DocumentStatus>
 </rdf:RDF>

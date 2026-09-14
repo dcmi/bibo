@@ -531,6 +531,7 @@ _:c14n9 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.org/dc/terms/has
 <http://purl.org/ontology/bibo/Hearing> <http://www.w3.org/2000/01/rdf-schema#label> "Hearing"@en .
 <http://purl.org/ontology/bibo/Hearing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/NET/c4dm/event.owl#Event> .
 <http://purl.org/ontology/bibo/Hearing> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/> <http://purl.org/dc/terms/alternative> "BIBO" .
 <http://purl.org/ontology/bibo/> <http://purl.org/dc/terms/creator> <http://purl.org/ontology/bibo/bdarcus> .
 <http://purl.org/ontology/bibo/> <http://purl.org/dc/terms/creator> <http://purl.org/ontology/bibo/fgiasson> .
 <http://purl.org/ontology/bibo/> <http://purl.org/dc/terms/description> "The Bibliographic Ontology describes\nbibliographic things on the semantic Web in RDF.  This ontology can be\nused as a citation ontology, as a document classification ontology, or\nsimply as a way to describe any kind of document in RDF. It has been\ninspired by many existing document description metadata formats, and\ncan be used as a common ground for converting other bibliographic data\nsources."@en .

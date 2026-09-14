@@ -13,6 +13,3361 @@
   "@graph": [
     {
       "@type": [
+        "owl:Ontology"
+      ],
+      "@id": "bibo:",
+      "dc:alternative": [
+        "BIBO"
+      ],
+      "dc:creator": [
+        {
+          "@id": "bibo:bdarcus"
+        },
+        {
+          "@id": "bibo:fgiasson"
+        }
+      ],
+      "dc:description": [
+        {
+          "@value": "The Bibliographic Ontology describes\nbibliographic things on the semantic Web in RDF.  This ontology can be\nused as a citation ontology, as a document classification ontology, or\nsimply as a way to describe any kind of document in RDF. It has been\ninspired by many existing document description metadata formats, and\ncan be used as a common ground for converting other bibliographic data\nsources.",
+          "@language": "en"
+        }
+      ],
+      "dc:title": [
+        "The Bibliographic Ontology"
+      ],
+      "owl:versionInfo": [
+        "http://purl.org/ontology/bibo/1.3/"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:AcademicArticle",
+      "rdfs:comment": [
+        {
+          "@value": "A scholarly academic article, typically published in a journal.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Academic Article",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Article"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Article",
+      "rdfs:comment": [
+        {
+          "@value": "A written composition in prose, usually nonfiction, on a specific topic, forming an independent part of a book or other publication, as a newspaper or magazine.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Article",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:AudioDocument",
+      "rdfs:comment": [
+        {
+          "@value": "An audio document; aka record.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "audio document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:AudioVisualDocument",
+      "rdfs:comment": [
+        {
+          "@value": "An audio-visual document; film, video, and so forth.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "audio-visual document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Bill",
+      "rdfs:comment": [
+        {
+          "@value": "Draft legislation presented for discussion to a legal body.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Bill",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Legislation"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Book",
+      "rdfs:comment": [
+        {
+          "@value": "A written or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Book",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:BookSection",
+      "rdfs:comment": [
+        {
+          "@value": "A section of a book.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Book Section",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:DocumentPart"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Brief",
+      "rdfs:comment": [
+        {
+          "@value": "A written argument submitted to a court.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Brief",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:LegalCaseDocument"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Chapter",
+      "rdfs:comment": [
+        {
+          "@value": "A chapter of a book.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Chapter",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:BookSection"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Code",
+      "rdfs:comment": [
+        {
+          "@value": "A collection of statutes.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Code",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Periodical"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Legislation"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:CollectedDocument",
+      "rdfs:comment": [
+        {
+          "@value": "A document that simultaneously contains other documents.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Collected Document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Document"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Collection",
+      "rdfs:comment": [
+        {
+          "@value": "A collection of Documents or Collections",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Collection",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@type": [
+                "owl:Class"
+              ],
+              "owl:unionOf": [
+                {
+                  "@list": [
+                    {
+                      "@id": "bibo:Collection"
+                    },
+                    {
+                      "@id": "bibo:Document"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Conference",
+      "rdfs:comment": [
+        {
+          "@value": "A meeting for consultation or discussion.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Conference",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:CourtReporter",
+      "rdfs:comment": [
+        {
+          "@value": "A collection of legal cases.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Court Reporter",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Periodical"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:LegalDocument"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Document",
+      "rdfs:comment": [
+        {
+          "@value": "A document (noun) is a bounded physical representation of body of information designed with the capacity (and usually intent) to communicate. A document may manifest symbolic, diagrammatic or sensory-representational information.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Document",
+          "@language": "en"
+        }
+      ],
+      "owl:equivalentClass": [
+        {
+          "@id": "foaf:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:DocumentPart",
+      "rdfs:comment": [
+        {
+          "@value": "a distinct part of a larger document or collected document.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "document part",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:maxCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:isPartOf"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:DocumentStatus",
+      "rdfs:comment": [
+        {
+          "@value": "The status of the publication of a document.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Document Status",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:EditedBook",
+      "rdfs:comment": [
+        {
+          "@value": "An edited book.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Edited Book",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:CollectedDocument"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Email",
+      "rdfs:comment": [
+        {
+          "@value": "A written communication addressed to a person or organization and transmitted electronically.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "EMail",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:PersonalCommunicationDocument"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Event",
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Excerpt",
+      "rdfs:comment": [
+        {
+          "@value": "A passage selected from a larger work.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Excerpt",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:DocumentPart"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Film",
+      "rdfs:comment": [
+        {
+          "@value": "aka movie.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Film",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:AudioVisualDocument"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Hearing",
+      "rdfs:comment": [
+        {
+          "@value": "An instance or a session in which testimony and arguments are presented, esp. before an official, as a judge in a lawsuit.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Hearing",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Image",
+      "rdfs:comment": [
+        {
+          "@value": "A document that presents visual or diagrammatic information.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Image",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "owl:equivalentClass": [
+        {
+          "@id": "foaf:Image"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Interview",
+      "rdfs:comment": [
+        {
+          "@value": "A formalized discussion between two or more people.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Interview",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Issue",
+      "rdfs:comment": [
+        {
+          "@value": "something that is printed or published and distributed, esp. a given number of a periodical",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Issue",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:CollectedDocument"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Article"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Journal",
+      "rdfs:comment": [
+        {
+          "@value": "A periodical of scholarly journal Articles.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Journal",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Periodical"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Issue"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:LegalCaseDocument",
+      "rdfs:comment": [
+        {
+          "@value": "A document accompanying a legal case.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Legal Case Document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:LegalDocument"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:LegalDecision",
+      "rdfs:comment": [
+        {
+          "@value": "A document containing an authoritative determination (as a decree or judgment) made after consideration of facts or law.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Decision",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:LegalCaseDocument"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:LegalDocument",
+      "rdfs:comment": [
+        {
+          "@value": "A legal document; for example, a court decision, a brief, and so forth.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Legal Document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Legislation",
+      "rdfs:comment": [
+        {
+          "@value": "A legal document proposing or enacting a law or a group of laws.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Legislation",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:LegalDocument"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Letter",
+      "rdfs:comment": [
+        {
+          "@value": "A written or printed communication addressed to a person or organization and usually transmitted by mail.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Letter",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:PersonalCommunicationDocument"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Magazine",
+      "rdfs:comment": [
+        {
+          "@value": "A periodical of magazine Articles. A magazine is a publication that is issued periodically, usually bound in a paper cover, and typically contains essays, stories, poems, etc., by many writers, and often photographs and drawings, frequently specializing in a particular subject or area, as hobbies, news, or sports.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Magazine",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Periodical"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Issue"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Manual",
+      "rdfs:comment": [
+        {
+          "@value": "A small reference book, especially one giving instructions.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Manual",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Manuscript",
+      "rdfs:comment": [
+        {
+          "@value": "An unpublished Document, which may also be submitted to a publisher for publication.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Manuscript",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Map",
+      "rdfs:comment": [
+        {
+          "@value": "A graphical depiction of geographic features.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Map",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Image"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:MultiVolumeBook",
+      "rdfs:comment": [
+        {
+          "@value": "A loose, thematic, collection of Documents, often Books.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Multivolume Book",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Collection"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Book"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Newspaper",
+      "rdfs:comment": [
+        {
+          "@value": "A periodical of documents, usually issued daily or weekly, containing current news, editorials, feature articles, and usually advertising.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Newspaper",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Periodical"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Issue"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Note",
+      "rdfs:comment": [
+        {
+          "@value": "Notes or annotations about a resource.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Note",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Patent",
+      "rdfs:comment": [
+        {
+          "@value": "A document describing the exclusive right granted by a government to an inventor to manufacture, use, or sell an invention for a certain number of years.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Patent",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Performance",
+      "rdfs:comment": [
+        {
+          "@value": "A public performance.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Performance",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Periodical",
+      "rdfs:comment": [
+        {
+          "@value": "A group of related documents issued at regular intervals.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Periodical",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Collection"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Issue"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:PersonalCommunication",
+      "rdfs:comment": [
+        {
+          "@value": "A communication between an agent and one or more specific recipients.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Personal Communication",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:PersonalCommunicationDocument",
+      "rdfs:comment": [
+        {
+          "@value": "A personal communication manifested in some document.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Personal Communication Document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Proceedings",
+      "rdfs:comment": [
+        {
+          "@value": "A compilation of documents published from an event, such as a conference.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Proceedings",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Book"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Quote",
+      "rdfs:comment": [
+        {
+          "@value": "An excerpted collection of words.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Quote",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Excerpt"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:ReferenceSource",
+      "rdfs:comment": [
+        {
+          "@value": "A document that presents authoritative reference information, such as a dictionary or encylopedia .",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Reference Source",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Report",
+      "rdfs:comment": [
+        {
+          "@value": "A document describing an account or statement describing in detail an event, situation, or the like, usually as the result of observation, inquiry, etc..",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Report",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Series",
+      "rdfs:comment": [
+        {
+          "@value": "A loose, thematic, collection of Documents, often Books.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Series",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Collection"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Document"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Slide",
+      "rdfs:comment": [
+        {
+          "@value": "A slide in a slideshow",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Slide",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:DocumentPart"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Slideshow",
+      "rdfs:comment": [
+        {
+          "@value": "A presentation of a series of slides, usually presented in front of an audience with written text and images.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Slideshow",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Slide"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Specification",
+      "rdfs:comment": [
+        {
+          "@value": "A document describing a specification.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Specification",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "testing"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Standard",
+      "rdfs:comment": [
+        {
+          "@value": "A document describing a standard: a specification organized through a standards body.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Standard",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Specification"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Statute",
+      "rdfs:comment": [
+        {
+          "@value": "A bill enacted into law.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Statute",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Legislation"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Thesis",
+      "rdfs:comment": [
+        {
+          "@value": "A document created to summarize research findings associated with the completion of an academic degree.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Thesis",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:ThesisDegree",
+      "rdfs:comment": [
+        {
+          "@value": "The academic degree of a Thesis",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Thesis degree",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Webpage",
+      "rdfs:comment": [
+        {
+          "@value": "A web page is an online document available (at least initially) on the world wide web. A web page is written first and foremost to appear on the web, as distinct from other online resources such as books, manuscripts or audio documents which use the web primarily as a distribution mechanism alongside other more traditional methods such as print.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Webpage",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Website",
+      "rdfs:comment": [
+        {
+          "@value": "A group of Webpages accessible on the Web.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Website",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "bibo:Collection"
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:allValuesFrom": [
+            {
+              "@id": "bibo:Webpage"
+            }
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "owl:Restriction"
+          ],
+          "owl:minCardinality": [
+            1
+          ],
+          "owl:onProperty": [
+            {
+              "@id": "dc:hasPart"
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:Class"
+      ],
+      "@id": "bibo:Workshop",
+      "rdfs:comment": [
+        {
+          "@value": "A seminar, discussion group, or the like, that emphasizes zxchange of ideas and the demonstration and application of techniques, skills, etc.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Workshop",
+          "@language": "en"
+        }
+      ],
+      "rdfs:subClassOf": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:abstract",
+      "rdfs:comment": [
+        "A summary of the resource."
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "rdfs:Resource"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        "abstract"
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:affirmedBy",
+      "rdfs:comment": [
+        {
+          "@value": "A legal decision that affirms a ruling.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:LegalDecision"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "bibo:LegalDecision"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:subsequentLegalDecision"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:annotates",
+      "rdfs:comment": [
+        {
+          "@value": "Critical or explanatory note for a Document.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Note"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "annotates",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Resource"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:relation"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:argued",
+      "rdfs:comment": [
+        {
+          "@value": "The date on which a legal case is argued before a court. Date is of format xsd:date",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:LegalDocument"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "date argued",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:asin",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:authorList",
+      "rdfs:comment": [
+        {
+          "@value": "An ordered list of authors. Normally, this list is seen as a priority list that order authors by importance.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "list of authors",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "rdf:List"
+                },
+                {
+                  "@id": "rdf:Seq"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:contributorList"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:NamedIndividual",
+        "owl:Thing",
+        "foaf:Person"
+      ],
+      "@id": "bibo:bdarcus",
+      "rdfs:seeAlso": [
+        {
+          "@id": "http://purl.org/net/darcusb/info#me"
+        }
+      ],
+      "foaf:name": [
+        "Bruce D'Arcus"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:chapter",
+      "rdfs:comment": [
+        {
+          "@value": "A chapter number",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:BookSection"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "chapter",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:locator"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:citedBy",
+      "rdfs:comment": [
+        {
+          "@value": "Relates a document to another document that cites the\nfirst document.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "cited by",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "owl:inverseOf": [
+        {
+          "@id": "bibo:cites"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:cites",
+      "rdfs:comment": [
+        {
+          "@value": "Relates a document to another document that is cited\nby the first document as reference, comment, review, quotation or for\nanother purpose.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "cites",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:references"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:coden",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:content",
+      "rdfs:comment": [
+        {
+          "@value": "This property is for a plain-text rendering of the content of a Document. While the plain-text content of an entire document could be described by this property.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "content",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "owl:deprecated": [
+        true
+      ],
+      "vs:term_status": [
+        "unstable"
+      ],
+      "skos:historyNote": [
+        {
+          "@value": "bibo:content has been deprecated; we recommend to use \"rdf:value\" for this purpose. Here is the rational behind this choice: http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfvalue",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:contributorList",
+      "rdfs:comment": [
+        {
+          "@value": "An ordered list of contributors. Normally, this list is seen as a priority list that order contributors by importance.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "list of contributors",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "rdf:List"
+                },
+                {
+                  "@id": "rdf:Seq"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:court",
+      "rdfs:comment": [
+        {
+          "@value": "A court associated with a legal document; for example, that which issues a decision.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:LegalDocument"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "court",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Organization"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:degree",
+      "rdfs:comment": [
+        {
+          "@value": "The thesis degree.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Thesis"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "degree",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "bibo:ThesisDegree"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ],
+      "skos:editorialNote": [
+        {
+          "@value": "We are not defining, using an enumeration, the range of the bibo:degree to the defined list of bibo:ThesisDegree. We won't do it because we want people to be able to define new degress if needed by some special usecases. Creating such an enumeration would restrict this to happen.",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:director",
+      "rdfs:comment": [
+        {
+          "@value": "A Film director.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:AudioVisualDocument"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        "director"
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:contributor"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:distributor",
+      "rdfs:comment": [
+        {
+          "@value": "Distributor of a document or a collection of documents.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "distributor",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:doi",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:eanucc13",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:edition",
+      "rdfs:comment": [
+        {
+          "@value": "The name defining a special edition of a document. Normally its a literal value composed of a version number and words.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "edition",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:editor",
+      "rdfs:comment": [
+        {
+          "@value": "A person having managerial and sometimes policy-making responsibility for the editorial part of a publishing firm or of a newspaper, magazine, or other publication.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        "editor"
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:contributor"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:editorList",
+      "rdfs:comment": [
+        {
+          "@value": "An ordered list of editors. Normally, this list is seen as a priority list that order editors by importance.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "list of editors",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "rdf:List"
+                },
+                {
+                  "@id": "rdf:Seq"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:contributorList"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:eissn",
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Collection"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:NamedIndividual",
+        "owl:Thing",
+        "foaf:Person"
+      ],
+      "@id": "bibo:fgiasson",
+      "rdfs:seeAlso": [
+        {
+          "@id": "http://fgiasson.com/me/"
+        }
+      ],
+      "foaf:name": [
+        "Frederick Giasson"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:gtin14",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:handle",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:identifier",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:interviewee",
+      "rdfs:comment": [
+        {
+          "@value": "An agent that is interviewed by another agent.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        "interviewee"
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:contributor"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:interviewer",
+      "rdfs:comment": [
+        {
+          "@value": "An agent that interview another agent.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        "interviewer"
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:contributor"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:isbn",
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:isbn10",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:isbn"
+        }
+      ]
+    },
+    {
+      "@type": [
         "owl:DatatypeProperty"
       ],
       "@id": "bibo:isbn13",
@@ -53,12 +3408,44 @@
     },
     {
       "@type": [
-        "owl:ObjectProperty"
+        "owl:DatatypeProperty"
       ],
-      "@id": "bibo:performer",
+      "@id": "bibo:issn",
       "rdfs:domain": [
         {
-          "@id": "bibo:Performance"
+          "@id": "bibo:Collection"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:issue",
+      "rdfs:comment": [
+        {
+          "@value": "An issue number",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Issue"
         }
       ],
       "rdfs:isDefinedBy": [
@@ -67,7 +3454,59 @@
         }
       ],
       "rdfs:label": [
-        "performer"
+        {
+          "@value": "issue",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:locator"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:issuer",
+      "rdfs:comment": [
+        "An entity responsible for issuing often informally published documents such as press releases, reports, etc."
+      ],
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        "issuer"
       ],
       "rdfs:range": [
         {
@@ -76,11 +3515,271 @@
       ],
       "rdfs:subPropertyOf": [
         {
-          "@id": "dc:contributor"
+          "@id": "dc:publisher"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:lccn",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:locator",
+      "rdfs:comment": [
+        {
+          "@value": "A description (often numeric) that locates an item within a containing document or collection.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "locator",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
         }
       ],
       "vs:term_status": [
         "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:numPages",
+      "rdfs:comment": [
+        {
+          "@value": "The number of pages contained in a document",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "number of pages",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:numVolumes",
+      "rdfs:comment": [
+        {
+          "@value": "The number of volumes contained in a collection of documents (usually a series, periodical, etc.).",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Collection"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "number of volumes",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:number",
+      "rdfs:comment": [
+        {
+          "@value": "A generic item or document number. Not to be confused with issue number.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "number",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:oclcnum",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:organizer",
+      "rdfs:comment": [
+        {
+          "@value": "The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "organizer",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
       ]
     },
     {
@@ -127,6 +3826,278 @@
       "rdfs:range": [
         {
           "@id": "foaf:Agent"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:pageEnd",
+      "rdfs:comment": [
+        {
+          "@value": "Ending page number within a continuous page range.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "page end",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:locator"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:pageStart",
+      "rdfs:comment": [
+        {
+          "@value": "Starting page number within a continuous page range.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "page start",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:locator"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:pages",
+      "rdfs:comment": [
+        {
+          "@value": "A string of non-contiguous page spans that locate a Document within a Collection. Example: 23-25, 34, 54-56. For continuous page ranges, use the pageStart and pageEnd properties.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "pages",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:locator"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:performer",
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Performance"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        "performer"
+      ],
+      "rdfs:range": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:contributor"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:pmid",
+      "rdfs:domain": [
+        {
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:identifier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:DatatypeProperty"
+      ],
+      "@id": "bibo:prefixName",
+      "rdfs:comment": [
+        {
+          "@value": "The prefix of a name",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "foaf:Agent"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "prefix name",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "rdfs:Literal"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:presentedAt",
+      "rdfs:comment": [
+        {
+          "@value": "Relates a document to an event; for example, a paper to a conference.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "presented at",
+          "@language": "en"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "bibo:Event"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "http://purl.org/NET/c4dm/event.owl#produced_in"
         }
       ],
       "vs:term_status": [
@@ -231,32 +4202,18 @@
     },
     {
       "@type": [
-        "owl:DatatypeProperty"
+        "owl:ObjectProperty"
       ],
-      "@id": "bibo:uri",
+      "@id": "bibo:recipient",
       "rdfs:comment": [
         {
-          "@value": "Universal Resource Identifier of a document",
+          "@value": "An agent that receives a communication document.",
           "@language": "en"
         }
       ],
       "rdfs:domain": [
         {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
+          "@id": "bibo:PersonalCommunicationDocument"
         }
       ],
       "rdfs:isDefinedBy": [
@@ -265,181 +4222,98 @@
         }
       ],
       "rdfs:label": [
-        {
-          "@value": "uri",
-          "@language": "en"
-        }
+        "recipient"
       ],
       "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Magazine",
-      "rdfs:comment": [
-        {
-          "@value": "A periodical of magazine Articles. A magazine is a publication that is issued periodically, usually bound in a paper cover, and typically contains essays, stories, poems, etc., by many writers, and often photographs and drawings, frequently specializing in a particular subject or area, as hobbies, news, or sports.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Magazine",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Periodical"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Issue"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:NamedIndividual",
-        "owl:Thing",
-        "foaf:Person"
-      ],
-      "@id": "bibo:fgiasson",
-      "rdfs:seeAlso": [
-        {
-          "@id": "http://fgiasson.com/me/"
-        }
-      ],
-      "foaf:name": [
-        "Frederick Giasson"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:suffixName",
-      "rdfs:comment": [
-        {
-          "@value": "The suffix of a name",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
         {
           "@id": "foaf:Agent"
         }
       ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "suffix name",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
       "vs:term_status": [
         "stable"
       ]
     },
     {
       "@type": [
-        "owl:Class"
+        "owl:ObjectProperty"
       ],
-      "@id": "bibo:Report",
+      "@id": "bibo:reproducedIn",
       "rdfs:comment": [
         {
-          "@value": "A document describing an account or statement describing in detail an event, situation, or the like, usually as the result of observation, inquiry, etc..",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Report",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:numVolumes",
-      "rdfs:comment": [
-        {
-          "@value": "The number of volumes contained in a collection of documents (usually a series, periodical, etc.).",
+          "@value": "The resource in which another resource is reproduced.",
           "@language": "en"
         }
       ],
       "rdfs:domain": [
         {
-          "@id": "bibo:Collection"
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "bibo:Document"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:isPartOf"
+        }
+      ],
+      "vs:term_status": [
+        "unstable"
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:reversedBy",
+      "rdfs:comment": [
+        {
+          "@value": "A legal decision that reverses a ruling.",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:LegalDecision"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "bibo:"
+        }
+      ],
+      "rdfs:range": [
+        {
+          "@id": "bibo:LegalDecision"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "bibo:subsequentLegalDecision"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "owl:ObjectProperty"
+      ],
+      "@id": "bibo:reviewOf",
+      "rdfs:comment": [
+        {
+          "@value": "Relates a review document to a reviewed thing (resource, item, etc.).",
+          "@language": "en"
+        }
+      ],
+      "rdfs:domain": [
+        {
+          "@id": "bibo:Document"
         }
       ],
       "rdfs:isDefinedBy": [
@@ -449,13 +4323,18 @@
       ],
       "rdfs:label": [
         {
-          "@value": "number of volumes",
+          "@value": "review of",
           "@language": "en"
         }
       ],
       "rdfs:range": [
         {
-          "@id": "rdfs:Literal"
+          "@id": "rdfs:Resource"
+        }
+      ],
+      "rdfs:subPropertyOf": [
+        {
+          "@id": "dc:relation"
         }
       ],
       "vs:term_status": [
@@ -511,37 +4390,6 @@
     },
     {
       "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Statute",
-      "rdfs:comment": [
-        {
-          "@value": "A bill enacted into law.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Statute",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Legislation"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
         "owl:DatatypeProperty"
       ],
       "@id": "bibo:shortDescription",
@@ -563,262 +4411,29 @@
     },
     {
       "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Brief",
-      "rdfs:comment": [
-        {
-          "@value": "A written argument submitted to a court.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Brief",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:LegalCaseDocument"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Newspaper",
-      "rdfs:comment": [
-        {
-          "@value": "A periodical of documents, usually issued daily or weekly, containing current news, editorials, feature articles, and usually advertising.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Newspaper",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Periodical"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Issue"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Conference",
-      "rdfs:comment": [
-        {
-          "@value": "A meeting for consultation or discussion.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Conference",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Interview",
-      "rdfs:comment": [
-        {
-          "@value": "A formalized discussion between two or more people.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Interview",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Legislation",
-      "rdfs:comment": [
-        {
-          "@value": "A legal document proposing or enacting a law or a group of laws.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Legislation",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:LegalDocument"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Standard",
-      "rdfs:comment": [
-        {
-          "@value": "A document describing a standard: a specification organized through a standards body.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Standard",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Specification"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Email",
-      "rdfs:comment": [
-        {
-          "@value": "A written communication addressed to a person or organization and transmitted electronically.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "EMail",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:PersonalCommunicationDocument"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
         "owl:DatatypeProperty"
       ],
-      "@id": "bibo:eissn",
+      "@id": "bibo:shortTitle",
+      "rdfs:comment": [
+        {
+          "@value": "The abbreviation of a title.",
+          "@language": "en"
+        }
+      ],
       "rdfs:domain": [
         {
-          "@id": "bibo:Collection"
+          "@id": "bibo:Document"
         }
       ],
       "rdfs:isDefinedBy": [
         {
           "@id": "bibo:"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "short title",
+          "@language": "en"
         }
       ],
       "rdfs:range": [
@@ -826,105 +4441,15 @@
           "@id": "rdfs:Literal"
         }
       ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:EditedBook",
-      "rdfs:comment": [
-        {
-          "@value": "An edited book.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Edited Book",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:CollectedDocument"
-        }
-      ],
       "vs:term_status": [
         "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:DocumentStatus",
-      "rdfs:comment": [
-        {
-          "@value": "The status of the publication of a document.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Document Status",
-          "@language": "en"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Performance",
-      "rdfs:comment": [
-        {
-          "@value": "A public performance.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Performance",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
       ]
     },
     {
       "@type": [
         "owl:DatatypeProperty"
       ],
-      "@id": "bibo:gtin14",
+      "@id": "bibo:sici",
       "rdfs:domain": [
         {
           "@type": [
@@ -958,106 +4483,6 @@
         {
           "@id": "bibo:identifier"
         }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Excerpt",
-      "rdfs:comment": [
-        {
-          "@value": "A passage selected from a larger work.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Excerpt",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:DocumentPart"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:recipient",
-      "rdfs:comment": [
-        {
-          "@value": "An agent that receives a communication document.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:PersonalCommunicationDocument"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        "recipient"
-      ],
-      "rdfs:range": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Image",
-      "rdfs:comment": [
-        {
-          "@value": "A document that presents visual or diagrammatic information.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Image",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "owl:equivalentClass": [
-        {
-          "@id": "foaf:Image"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
       ]
     },
     {
@@ -1104,927 +4529,52 @@
     },
     {
       "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:coden",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:numPages",
-      "rdfs:comment": [
-        {
-          "@value": "The number of pages contained in a document",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "number of pages",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Chapter",
-      "rdfs:comment": [
-        {
-          "@value": "A chapter of a book.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Chapter",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:BookSection"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Event",
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:chapter",
-      "rdfs:comment": [
-        {
-          "@value": "A chapter number",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:BookSection"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "chapter",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:locator"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Periodical",
-      "rdfs:comment": [
-        {
-          "@value": "A group of related documents issued at regular intervals.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Periodical",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Collection"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Issue"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
         "owl:ObjectProperty"
       ],
-      "@id": "bibo:editorList",
+      "@id": "bibo:subsequentLegalDecision",
       "rdfs:comment": [
         {
-          "@value": "An ordered list of editors. Normally, this list is seen as a priority list that order editors by importance.",
+          "@value": "A legal decision on appeal that takes action on a case (affirming it, reversing it, etc.).",
           "@language": "en"
         }
       ],
       "rdfs:domain": [
         {
-          "@id": "bibo:Document"
+          "@id": "bibo:LegalDecision"
         }
       ],
       "rdfs:isDefinedBy": [
         {
           "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "list of editors",
-          "@language": "en"
         }
       ],
       "rdfs:range": [
         {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "rdf:List"
-                },
-                {
-                  "@id": "rdf:Seq"
-                }
-              ]
-            }
-          ]
+          "@id": "bibo:LegalDecision"
         }
       ],
       "rdfs:subPropertyOf": [
         {
-          "@id": "bibo:contributorList"
+          "@id": "dc:isReferencedBy"
         }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Film",
-      "rdfs:comment": [
-        {
-          "@value": "aka movie.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Film",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:AudioVisualDocument"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Manual",
-      "rdfs:comment": [
-        {
-          "@value": "A small reference book, especially one giving instructions.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Manual",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
       ]
     },
     {
       "@type": [
         "owl:DatatypeProperty"
       ],
-      "@id": "bibo:pages",
+      "@id": "bibo:suffixName",
       "rdfs:comment": [
         {
-          "@value": "A string of non-contiguous page spans that locate a Document within a Collection. Example: 23-25, 34, 54-56. For continuous page ranges, use the pageStart and pageEnd properties.",
+          "@value": "The suffix of a name",
           "@language": "en"
         }
       ],
       "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "pages",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:locator"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:reproducedIn",
-      "rdfs:comment": [
-        {
-          "@value": "The resource in which another resource is reproduced.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:isPartOf"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:cites",
-      "rdfs:comment": [
-        {
-          "@value": "Relates a document to another document that is cited\nby the first document as reference, comment, review, quotation or for\nanother purpose.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "cites",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:references"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:AudioVisualDocument",
-      "rdfs:comment": [
-        {
-          "@value": "An audio-visual document; film, video, and so forth.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "audio-visual document",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:ReferenceSource",
-      "rdfs:comment": [
-        {
-          "@value": "A document that presents authoritative reference information, such as a dictionary or encylopedia .",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Reference Source",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:citedBy",
-      "rdfs:comment": [
-        {
-          "@value": "Relates a document to another document that cites the\nfirst document.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "cited by",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "owl:inverseOf": [
-        {
-          "@id": "bibo:cites"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Document",
-      "rdfs:comment": [
-        {
-          "@value": "A document (noun) is a bounded physical representation of body of information designed with the capacity (and usually intent) to communicate. A document may manifest symbolic, diagrammatic or sensory-representational information.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Document",
-          "@language": "en"
-        }
-      ],
-      "owl:equivalentClass": [
-        {
-          "@id": "foaf:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Slideshow",
-      "rdfs:comment": [
-        {
-          "@value": "A presentation of a series of slides, usually presented in front of an audience with written text and images.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Slideshow",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Slide"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Slide",
-      "rdfs:comment": [
-        {
-          "@value": "A slide in a slideshow",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Slide",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:DocumentPart"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:PersonalCommunication",
-      "rdfs:comment": [
-        {
-          "@value": "A communication between an agent and one or more specific recipients.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Personal Communication",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:shortTitle",
-      "rdfs:comment": [
-        {
-          "@value": "The abbreviation of a title.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "short title",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Thesis",
-      "rdfs:comment": [
-        {
-          "@value": "A document created to summarize research findings associated with the completion of an academic degree.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Thesis",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:NamedIndividual",
-        "owl:Thing",
-        "foaf:Person"
-      ],
-      "@id": "bibo:bdarcus",
-      "rdfs:seeAlso": [
-        {
-          "@id": "http://purl.org/net/darcusb/info#me"
-        }
-      ],
-      "foaf:name": [
-        "Bruce D'Arcus"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:isbn",
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Specification",
-      "rdfs:comment": [
-        {
-          "@value": "A document describing a specification.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Specification",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "testing"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Workshop",
-      "rdfs:comment": [
-        {
-          "@value": "A seminar, discussion group, or the like, that emphasizes zxchange of ideas and the demonstration and application of techniques, skills, etc.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Workshop",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:editor",
-      "rdfs:comment": [
-        {
-          "@value": "A person having managerial and sometimes policy-making responsibility for the editorial part of a publishing firm or of a newspaper, magazine, or other publication.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        "editor"
-      ],
-      "rdfs:range": [
         {
           "@id": "foaf:Agent"
         }
       ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:contributor"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:volume",
-      "rdfs:comment": [
-        {
-          "@value": "A volume number",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
       "rdfs:isDefinedBy": [
         {
           "@id": "bibo:"
@@ -2032,401 +4582,13 @@
       ],
       "rdfs:label": [
         {
-          "@value": "volume",
+          "@value": "suffix name",
           "@language": "en"
         }
       ],
       "rdfs:range": [
         {
           "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:locator"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:pageStart",
-      "rdfs:comment": [
-        {
-          "@value": "Starting page number within a continuous page range.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "page start",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:locator"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:issue",
-      "rdfs:comment": [
-        {
-          "@value": "An issue number",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Issue"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "issue",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:locator"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:doi",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:MultiVolumeBook",
-      "rdfs:comment": [
-        {
-          "@value": "A loose, thematic, collection of Documents, often Books.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Multivolume Book",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Collection"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Book"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:degree",
-      "rdfs:comment": [
-        {
-          "@value": "The thesis degree.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Thesis"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "degree",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:ThesisDegree"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ],
-      "skos:editorialNote": [
-        {
-          "@value": "We are not defining, using an enumeration, the range of the bibo:degree to the defined list of bibo:ThesisDegree. We won't do it because we want people to be able to define new degress if needed by some special usecases. Creating such an enumeration would restrict this to happen.",
-          "@language": "en"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:pmid",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Article",
-      "rdfs:comment": [
-        {
-          "@value": "A written composition in prose, usually nonfiction, on a specific topic, forming an independent part of a book or other publication, as a newspaper or magazine.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Article",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:issn",
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Collection"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:content",
-      "rdfs:comment": [
-        {
-          "@value": "This property is for a plain-text rendering of the content of a Document. While the plain-text content of an entire document could be described by this property.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "content",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "owl:deprecated": [
-        true
-      ],
-      "vs:term_status": [
-        "unstable"
-      ],
-      "skos:historyNote": [
-        {
-          "@value": "bibo:content has been deprecated; we recommend to use \"rdf:value\" for this purpose. Here is the rational behind this choice: http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfvalue",
-          "@language": "en"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Bill",
-      "rdfs:comment": [
-        {
-          "@value": "Draft legislation presented for discussion to a legal body.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Bill",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Legislation"
         }
       ],
       "vs:term_status": [
@@ -2476,58 +4638,18 @@
     },
     {
       "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:lccn",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
         "owl:ObjectProperty"
       ],
-      "@id": "bibo:interviewer",
+      "@id": "bibo:translationOf",
       "rdfs:comment": [
         {
-          "@value": "An agent that interview another agent.",
+          "@value": "Relates a translated document to the original document.",
           "@language": "en"
         }
       ],
       "rdfs:domain": [
         {
-          "@id": "foaf:Agent"
+          "@id": "bibo:Document"
         }
       ],
       "rdfs:isDefinedBy": [
@@ -2536,440 +4658,23 @@
         }
       ],
       "rdfs:label": [
-        "interviewer"
+        {
+          "@value": "translation of",
+          "@language": "en"
+        }
       ],
       "rdfs:range": [
         {
-          "@id": "foaf:Agent"
+          "@id": "bibo:Document"
         }
       ],
       "rdfs:subPropertyOf": [
         {
-          "@id": "dc:contributor"
+          "@id": "dc:isVersionOf"
         }
       ],
       "vs:term_status": [
         "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:subsequentLegalDecision",
-      "rdfs:comment": [
-        {
-          "@value": "A legal decision on appeal that takes action on a case (affirming it, reversing it, etc.).",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:LegalDecision"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:LegalDecision"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:isReferencedBy"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:oclcnum",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:handle",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Quote",
-      "rdfs:comment": [
-        {
-          "@value": "An excerpted collection of words.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Quote",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Excerpt"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:distributor",
-      "rdfs:comment": [
-        {
-          "@value": "Distributor of a document or a collection of documents.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "distributor",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:CourtReporter",
-      "rdfs:comment": [
-        {
-          "@value": "A collection of legal cases.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Court Reporter",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Periodical"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:LegalDocument"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:AcademicArticle",
-      "rdfs:comment": [
-        {
-          "@value": "A scholarly academic article, typically published in a journal.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Academic Article",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Article"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:argued",
-      "rdfs:comment": [
-        {
-          "@value": "The date on which a legal case is argued before a court. Date is of format xsd:date",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:LegalDocument"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "date argued",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:sici",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:ThesisDegree",
-      "rdfs:comment": [
-        {
-          "@value": "The academic degree of a Thesis",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Thesis degree",
-          "@language": "en"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:identifier",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
       ]
     },
     {
@@ -3026,1587 +4731,6 @@
     },
     {
       "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:LegalCaseDocument",
-      "rdfs:comment": [
-        {
-          "@value": "A document accompanying a legal case.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Legal Case Document",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:LegalDocument"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Patent",
-      "rdfs:comment": [
-        {
-          "@value": "A document describing the exclusive right granted by a government to an inventor to manufacture, use, or sell an invention for a certain number of years.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Patent",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Journal",
-      "rdfs:comment": [
-        {
-          "@value": "A periodical of scholarly journal Articles.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Journal",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Periodical"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Issue"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:translationOf",
-      "rdfs:comment": [
-        {
-          "@value": "Relates a translated document to the original document.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "translation of",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:isVersionOf"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Website",
-      "rdfs:comment": [
-        {
-          "@value": "A group of Webpages accessible on the Web.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Website",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Collection"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Webpage"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:interviewee",
-      "rdfs:comment": [
-        {
-          "@value": "An agent that is interviewed by another agent.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        "interviewee"
-      ],
-      "rdfs:range": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:contributor"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:asin",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:authorList",
-      "rdfs:comment": [
-        {
-          "@value": "An ordered list of authors. Normally, this list is seen as a priority list that order authors by importance.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "list of authors",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "rdf:List"
-                },
-                {
-                  "@id": "rdf:Seq"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:contributorList"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:edition",
-      "rdfs:comment": [
-        {
-          "@value": "The name defining a special edition of a document. Normally its a literal value composed of a version number and words.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "edition",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Map",
-      "rdfs:comment": [
-        {
-          "@value": "A graphical depiction of geographic features.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Map",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Image"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Series",
-      "rdfs:comment": [
-        {
-          "@value": "A loose, thematic, collection of Documents, often Books.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Series",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Collection"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Document"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:pageEnd",
-      "rdfs:comment": [
-        {
-          "@value": "Ending page number within a continuous page range.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "page end",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:locator"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:BookSection",
-      "rdfs:comment": [
-        {
-          "@value": "A section of a book.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Book Section",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:DocumentPart"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:locator",
-      "rdfs:comment": [
-        {
-          "@value": "A description (often numeric) that locates an item within a containing document or collection.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "locator",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:annotates",
-      "rdfs:comment": [
-        {
-          "@value": "Critical or explanatory note for a Document.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Note"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "annotates",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Resource"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:relation"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Manuscript",
-      "rdfs:comment": [
-        {
-          "@value": "An unpublished Document, which may also be submitted to a publisher for publication.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Manuscript",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:isbn10",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:isbn"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:CollectedDocument",
-      "rdfs:comment": [
-        {
-          "@value": "A document that simultaneously contains other documents.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Collected Document",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Document"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:LegalDocument",
-      "rdfs:comment": [
-        {
-          "@value": "A legal document; for example, a court decision, a brief, and so forth.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Legal Document",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:AudioDocument",
-      "rdfs:comment": [
-        {
-          "@value": "An audio document; aka record.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "audio document",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Webpage",
-      "rdfs:comment": [
-        {
-          "@value": "A web page is an online document available (at least initially) on the world wide web. A web page is written first and foremost to appear on the web, as distinct from other online resources such as books, manuscripts or audio documents which use the web primarily as a distribution mechanism alongside other more traditional methods such as print.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Webpage",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:DocumentPart",
-      "rdfs:comment": [
-        {
-          "@value": "a distinct part of a larger document or collected document.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "document part",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:maxCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:isPartOf"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:PersonalCommunicationDocument",
-      "rdfs:comment": [
-        {
-          "@value": "A personal communication manifested in some document.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Personal Communication Document",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:issuer",
-      "rdfs:comment": [
-        "An entity responsible for issuing often informally published documents such as press releases, reports, etc."
-      ],
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        "issuer"
-      ],
-      "rdfs:range": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:publisher"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:abstract",
-      "rdfs:comment": [
-        "A summary of the resource."
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "rdfs:Resource"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        "abstract"
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:presentedAt",
-      "rdfs:comment": [
-        {
-          "@value": "Relates a document to an event; for example, a paper to a conference.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "presented at",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:Event"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#produced_in"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:director",
-      "rdfs:comment": [
-        {
-          "@value": "A Film director.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:AudioVisualDocument"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        "director"
-      ],
-      "rdfs:range": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "dc:contributor"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Issue",
-      "rdfs:comment": [
-        {
-          "@value": "something that is printed or published and distributed, esp. a given number of a periodical",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Issue",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:CollectedDocument"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Article"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:eanucc13",
-      "rdfs:domain": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "bibo:Collection"
-                },
-                {
-                  "@id": "bibo:Document"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:identifier"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:DatatypeProperty"
-      ],
-      "@id": "bibo:prefixName",
-      "rdfs:comment": [
-        {
-          "@value": "The prefix of a name",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "prefix name",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "rdfs:Literal"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:reversedBy",
-      "rdfs:comment": [
-        {
-          "@value": "A legal decision that reverses a ruling.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:LegalDecision"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:LegalDecision"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:subsequentLegalDecision"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:affirmedBy",
-      "rdfs:comment": [
-        {
-          "@value": "A legal decision that affirms a ruling.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:LegalDecision"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "bibo:LegalDecision"
-        }
-      ],
-      "rdfs:subPropertyOf": [
-        {
-          "@id": "bibo:subsequentLegalDecision"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Proceedings",
-      "rdfs:comment": [
-        {
-          "@value": "A compilation of documents published from an event, such as a conference.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Proceedings",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Book"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Letter",
-      "rdfs:comment": [
-        {
-          "@value": "A written or printed communication addressed to a person or organization and usually transmitted by mail.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Letter",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:PersonalCommunicationDocument"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:LegalDecision",
-      "rdfs:comment": [
-        {
-          "@value": "A document containing an authoritative determination (as a decree or judgment) made after consideration of facts or law.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Decision",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:LegalCaseDocument"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Note",
-      "rdfs:comment": [
-        {
-          "@value": "Notes or annotations about a resource.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Note",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Collection",
-      "rdfs:comment": [
-        {
-          "@value": "A collection of Documents or Collections",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Collection",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@type": [
-                "owl:Class"
-              ],
-              "owl:unionOf": [
-                {
-                  "@list": [
-                    {
-                      "@id": "bibo:Collection"
-                    },
-                    {
-                      "@id": "bibo:Document"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Hearing",
-      "rdfs:comment": [
-        {
-          "@value": "An instance or a session in which testimony and arguments are presented, esp. before an official, as a judge in a lawsuit.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Hearing",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:organizer",
-      "rdfs:comment": [
-        {
-          "@value": "The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "http://purl.org/NET/c4dm/event.owl#Event"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "organizer",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "foaf:Agent"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Ontology"
-      ],
-      "@id": "bibo:",
-      "dc:creator": [
-        {
-          "@id": "bibo:bdarcus"
-        },
-        {
-          "@id": "bibo:fgiasson"
-        }
-      ],
-      "dc:description": [
-        {
-          "@value": "The Bibliographic Ontology describes\nbibliographic things on the semantic Web in RDF.  This ontology can be\nused as a citation ontology, as a document classification ontology, or\nsimply as a way to describe any kind of document in RDF. It has been\ninspired by many existing document description metadata formats, and\ncan be used as a common ground for converting other bibliographic data\nsources.",
-          "@language": "en"
-        }
-      ],
-      "dc:title": [
-        "The Bibliographic Ontology"
-      ],
-      "owl:versionInfo": [
-        "http://purl.org/ontology/bibo/1.3/"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:court",
-      "rdfs:comment": [
-        {
-          "@value": "A court associated with a legal document; for example, that which issues a decision.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:LegalDocument"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "court",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@id": "foaf:Organization"
-        }
-      ],
-      "vs:term_status": [
-        "unstable"
-      ]
-    },
-    {
-      "@type": [
         "owl:DatatypeProperty"
       ],
       "@id": "bibo:upc",
@@ -4647,18 +4771,32 @@
     },
     {
       "@type": [
-        "owl:ObjectProperty"
+        "owl:DatatypeProperty"
       ],
-      "@id": "bibo:reviewOf",
+      "@id": "bibo:uri",
       "rdfs:comment": [
         {
-          "@value": "Relates a review document to a reviewed thing (resource, item, etc.).",
+          "@value": "Universal Resource Identifier of a document",
           "@language": "en"
         }
       ],
       "rdfs:domain": [
         {
-          "@id": "bibo:Document"
+          "@type": [
+            "owl:Class"
+          ],
+          "owl:unionOf": [
+            {
+              "@list": [
+                {
+                  "@id": "bibo:Collection"
+                },
+                {
+                  "@id": "bibo:Document"
+                }
+              ]
+            }
+          ]
         }
       ],
       "rdfs:isDefinedBy": [
@@ -4668,18 +4806,18 @@
       ],
       "rdfs:label": [
         {
-          "@value": "review of",
+          "@value": "uri",
           "@language": "en"
         }
       ],
       "rdfs:range": [
         {
-          "@id": "rdfs:Resource"
+          "@id": "rdfs:Literal"
         }
       ],
       "rdfs:subPropertyOf": [
         {
-          "@id": "dc:relation"
+          "@id": "bibo:identifier"
         }
       ],
       "vs:term_status": [
@@ -4690,10 +4828,10 @@
       "@type": [
         "owl:DatatypeProperty"
       ],
-      "@id": "bibo:number",
+      "@id": "bibo:volume",
       "rdfs:comment": [
         {
-          "@value": "A generic item or document number. Not to be confused with issue number.",
+          "@value": "A volume number",
           "@language": "en"
         }
       ],
@@ -4709,7 +4847,7 @@
       ],
       "rdfs:label": [
         {
-          "@value": "number",
+          "@value": "volume",
           "@language": "en"
         }
       ],
@@ -4718,144 +4856,9 @@
           "@id": "rdfs:Literal"
         }
       ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Code",
-      "rdfs:comment": [
+      "rdfs:subPropertyOf": [
         {
-          "@value": "A collection of statutes.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Code",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Periodical"
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:minCardinality": [
-            1
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        },
-        {
-          "@type": [
-            "owl:Restriction"
-          ],
-          "owl:allValuesFrom": [
-            {
-              "@id": "bibo:Legislation"
-            }
-          ],
-          "owl:onProperty": [
-            {
-              "@id": "dc:hasPart"
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:ObjectProperty"
-      ],
-      "@id": "bibo:contributorList",
-      "rdfs:comment": [
-        {
-          "@value": "An ordered list of contributors. Normally, this list is seen as a priority list that order contributors by importance.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:domain": [
-        {
-          "@id": "bibo:Document"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "list of contributors",
-          "@language": "en"
-        }
-      ],
-      "rdfs:range": [
-        {
-          "@type": [
-            "owl:Class"
-          ],
-          "owl:unionOf": [
-            {
-              "@list": [
-                {
-                  "@id": "rdf:List"
-                },
-                {
-                  "@id": "rdf:Seq"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "vs:term_status": [
-        "stable"
-      ]
-    },
-    {
-      "@type": [
-        "owl:Class"
-      ],
-      "@id": "bibo:Book",
-      "rdfs:comment": [
-        {
-          "@value": "A written or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers.",
-          "@language": "en"
-        }
-      ],
-      "rdfs:isDefinedBy": [
-        {
-          "@id": "bibo:"
-        }
-      ],
-      "rdfs:label": [
-        {
-          "@value": "Book",
-          "@language": "en"
-        }
-      ],
-      "rdfs:subClassOf": [
-        {
-          "@id": "bibo:Document"
+          "@id": "bibo:locator"
         }
       ],
       "vs:term_status": [

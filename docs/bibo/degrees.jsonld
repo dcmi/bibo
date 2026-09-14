@@ -1,6 +1,7 @@
 {
   "@context": {
     "bibo": "http://purl.org/ontology/bibo/",
+    "dct": "http://purl.org/dc/terms/",
     "owl": "http://www.w3.org/2002/07/owl#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
@@ -9,9 +10,20 @@
   "@graph": [
     {
       "@type": [
+        "skos:ConceptScheme"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/",
+      "dct:alternative": [
+        "Degrees"
+      ],
+      "dct:title": [
+        "BIBO Degree Terms"
+      ]
+    },
+    {
+      "@type": [
         "bibo:ThesisDegree",
-        "owl:NamedIndividual",
-        "owl:Thing"
+        "skos:Concept"
       ],
       "@id": "http://purl.org/ontology/bibo/degrees/ma",
       "rdfs:comment": [
@@ -20,21 +32,28 @@
           "@language": "en"
         }
       ],
-      "rdfs:label": [
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/degrees/"
+        }
+      ],
+      "skos:notation": [
+        "ma"
+      ],
+      "skos:prefLabel": [
         {
           "@value": "M.A.",
           "@language": "en"
         }
-      ],
-      "vs:term_status": [
-        "stable"
       ]
     },
     {
       "@type": [
         "bibo:ThesisDegree",
-        "owl:NamedIndividual",
-        "owl:Thing"
+        "skos:Concept"
       ],
       "@id": "http://purl.org/ontology/bibo/degrees/ms",
       "rdfs:comment": [
@@ -43,21 +62,28 @@
           "@language": "en"
         }
       ],
-      "rdfs:label": [
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/degrees/"
+        }
+      ],
+      "skos:notation": [
+        "ms"
+      ],
+      "skos:prefLabel": [
         {
           "@value": "M.S.",
           "@language": "en"
         }
-      ],
-      "vs:term_status": [
-        "stable"
       ]
     },
     {
       "@type": [
         "bibo:ThesisDegree",
-        "owl:NamedIndividual",
-        "owl:Thing"
+        "skos:Concept"
       ],
       "@id": "http://purl.org/ontology/bibo/degrees/phd",
       "rdfs:comment": [
@@ -66,14 +92,22 @@
           "@language": "en"
         }
       ],
-      "rdfs:label": [
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/degrees/"
+        }
+      ],
+      "skos:notation": [
+        "phd"
+      ],
+      "skos:prefLabel": [
         {
           "@value": "PhD degree",
           "@language": "en"
         }
-      ],
-      "vs:term_status": [
-        "stable"
       ]
     }
   ]

@@ -9,6 +9,7 @@ prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>
 prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 
 bibo: a owl:Ontology ;
+  dc:alternative "BIBO" ;
   dc:creator bibo:bdarcus ,
     bibo:fgiasson ;
   dc:description """The Bibliographic Ontology describes

@@ -1,29 +1,31 @@
 prefix bibo: <http://purl.org/ontology/bibo/>
+prefix dct: <http://purl.org/dc/terms/>
 prefix owl: <http://www.w3.org/2002/07/owl#>
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix skos: <http://www.w3.org/2004/02/skos/core#>
 prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>
 
-<http://purl.org/ontology/bibo/degrees/ma>
-  a bibo:ThesisDegree ,
-    owl:NamedIndividual ,
-    owl:Thing ;
+<http://purl.org/ontology/bibo/degrees/> a skos:ConceptScheme ;
+  dct:alternative "Degrees" ;
+  dct:title "BIBO Degree Terms" .
+
+<http://purl.org/ontology/bibo/degrees/ma> a bibo:ThesisDegree , skos:Concept ;
   rdfs:comment "masters degree in arts"@en ;
-  rdfs:label "M.A."@en ;
-  vs:term_status "stable" .
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/degrees/> ;
+  skos:notation "ma" ;
+  skos:prefLabel "M.A."@en .
 
-<http://purl.org/ontology/bibo/degrees/ms>
-  a bibo:ThesisDegree ,
-    owl:NamedIndividual ,
-    owl:Thing ;
+<http://purl.org/ontology/bibo/degrees/ms> a bibo:ThesisDegree , skos:Concept ;
   rdfs:comment "masters degree in science"@en ;
-  rdfs:label "M.S."@en ;
-  vs:term_status "stable" .
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/degrees/> ;
+  skos:notation "ms" ;
+  skos:prefLabel "M.S."@en .
 
-<http://purl.org/ontology/bibo/degrees/phd>
-  a bibo:ThesisDegree ,
-    owl:NamedIndividual ,
-    owl:Thing ;
+<http://purl.org/ontology/bibo/degrees/phd> a bibo:ThesisDegree , skos:Concept ;
   rdfs:comment "PhD degree"@en ;
-  rdfs:label "PhD degree"@en ;
-  vs:term_status "stable" .
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/degrees/> ;
+  skos:notation "phd" ;
+  skos:prefLabel "PhD degree"@en .
