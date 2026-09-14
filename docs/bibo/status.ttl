@@ -1,0 +1,77 @@
+prefix bibo: <http://purl.org/ontology/bibo/>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>
+
+<http://purl.org/ontology/bibo/status/accepted>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "Accepted for publication after peer reviewing."@en ;
+  rdfs:label "accepted"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/draft>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "Document drafted"@en ;
+  rdfs:label "draft"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/forthcoming>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "Document to be published"@en ;
+  rdfs:label "forthcoming"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/legal>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "Legal document"@en ;
+  rdfs:label "legal"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/nonPeerReviewed>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "A document that is not peer reviewed"@en ;
+  rdfs:label "non peer reviewed"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/peerReviewed>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "The process by which articles are chosen to be included in a refereed journal. An editorial board consisting of experts in the same field as the author review the article and decide if it is authoritative enough for publication."@en ;
+  rdfs:label "peer reviewed"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/published>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "Published document"@en ;
+  rdfs:label "published"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/rejected>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "Rejected for publication after peer reviewing."@en ;
+  rdfs:label "rejected"@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/status/unpublished>
+  a bibo:DocumentStatus ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "Unpublished document"@en ;
+  rdfs:label "unpublished"@en ;
+  vs:term_status "stable" .

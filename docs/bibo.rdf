@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<rdf:RDF xml:base="file:///home/niklin/Documents/work/KB/DCMI/repos/bibo/_dev/worktress/topic-restructure/rdf/bibo.ttl" xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:dc="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:its="http://www.w3.org/2005/11/its">
+<rdf:RDF xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:dc="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:its="http://www.w3.org/2005/11/its">
   <owl:Ontology rdf:about="http://purl.org/ontology/bibo/">
     <dc:creator rdf:resource="http://purl.org/ontology/bibo/bdarcus"/>
     <dc:creator rdf:resource="http://purl.org/ontology/bibo/fgiasson"/>
@@ -123,8 +123,8 @@ sources.</dc:description>
         <owl:allValuesFrom>
           <owl:Class>
             <owl:unionOf rdf:parseType="Collection">
-              <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-              <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+              <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+              <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
             </owl:unionOf>
           </owl:Class>
         </owl:allValuesFrom>
@@ -601,8 +601,8 @@ sources.</dc:description>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -618,8 +618,8 @@ sources.</dc:description>
     <rdfs:range>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
-          <rdf:Description rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq"/>
+          <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+          <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:range>
@@ -666,8 +666,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -693,8 +693,8 @@ another purpose.</rdfs:comment>
     <rdfs:range>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
-          <rdf:Description rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq"/>
+          <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+          <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:range>
@@ -731,8 +731,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -745,8 +745,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -758,8 +758,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -780,8 +780,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -799,8 +799,8 @@ another purpose.</rdfs:comment>
     <rdfs:range>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
-          <rdf:Description rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq"/>
+          <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+          <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:range>
@@ -823,8 +823,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -836,8 +836,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -849,8 +849,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -883,8 +883,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -896,8 +896,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -925,8 +925,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -940,8 +940,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -985,8 +985,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -1007,8 +1007,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -1056,8 +1056,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -1097,8 +1097,8 @@ another purpose.</rdfs:comment>
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -1168,8 +1168,8 @@ modern society using the world of Star trek. Los Angeles Times, March
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -1224,8 +1224,8 @@ modern society using the world of Star trek. Los Angeles Times, March
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -1239,8 +1239,8 @@ modern society using the world of Star trek. Los Angeles Times, March
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>
@@ -1253,8 +1253,8 @@ modern society using the world of Star trek. Los Angeles Times, March
     <rdfs:domain>
       <owl:Class>
         <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Collection"/>
-          <rdf:Description rdf:resource="http://purl.org/ontology/bibo/Document"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Collection"/>
+          <rdf:Description rdf:about="http://purl.org/ontology/bibo/Document"/>
         </owl:unionOf>
       </owl:Class>
     </rdfs:domain>

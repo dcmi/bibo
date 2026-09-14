@@ -1,0 +1,29 @@
+prefix bibo: <http://purl.org/ontology/bibo/>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>
+
+<http://purl.org/ontology/bibo/degrees/ma>
+  a bibo:ThesisDegree ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "masters degree in arts"@en ;
+  rdfs:label "M.A."@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/degrees/ms>
+  a bibo:ThesisDegree ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "masters degree in science"@en ;
+  rdfs:label "M.S."@en ;
+  vs:term_status "stable" .
+
+<http://purl.org/ontology/bibo/degrees/phd>
+  a bibo:ThesisDegree ,
+    owl:NamedIndividual ,
+    owl:Thing ;
+  rdfs:comment "PhD degree"@en ;
+  rdfs:label "PhD degree"@en ;
+  vs:term_status "stable" .

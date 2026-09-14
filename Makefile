@@ -1,22 +1,27 @@
 SRC := $(wildcard rdf/*.ttl) $(wildcard rdf/bibo/*.ttl)
-JSONLD := $(SRC:rdf/%.ttl=rdf/%.jsonld)
-NTRIPLES := $(SRC:rdf/%.ttl=rdf/%.nt)
-RDFXML := $(SRC:rdf/%.ttl=rdf/%.rdf)
+TURTLE := $(SRC:rdf/%.ttl=docs/%.ttl)
+JSONLD := $(SRC:rdf/%.ttl=docs/%.jsonld)
+NTRIPLES := $(SRC:rdf/%.ttl=docs/%.nt)
+RDFXML := $(SRC:rdf/%.ttl=docs/%.rdf)
 
 .DELETE_ON_ERROR:
-.PHONY: all jsonld ntriples rdfxml
+.PHONY: all turtle jsonld ntriples rdfxml
 
-all: jsonld ntriples rdfxml
+all: turtle jsonld ntriples rdfxml
 
+turtle: $(TURTLE)
 jsonld: $(JSONLD)
 ntriples: $(NTRIPLES)
 rdfxml: $(RDFXML)
 
-$(JSONLD): rdf/%.jsonld: rdf/%.ttl
+$(TURTLE): docs/%.ttl: rdf/%.ttl
+	gnarly --c14n $< -o ttl > $@
+
+$(JSONLD): docs/%.jsonld: rdf/%.ttl
 	gnarly --c14n $< -o jsonld > $@
 
-$(NTRIPLES): rdf/%.nt: rdf/%.ttl
+$(NTRIPLES): docs/%.nt: rdf/%.ttl
 	gnarly --c14n $< -o nq | sort > $@
 
-$(RDFXML): rdf/%.rdf: rdf/%.ttl
+$(RDFXML): docs/%.rdf: rdf/%.ttl
 	gnarly --c14n $< -o rdf > $@
