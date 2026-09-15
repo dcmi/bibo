@@ -1,0 +1,194 @@
+prefix : <http://purl.org/ontology/bibo/>
+prefix bibo: <http://purl.org/ontology/bibo/>
+prefix dc: <http://purl.org/dc/terms/>
+prefix event: <http://purl.org/NET/c4dm/event.owl#>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix schema: <http://schemas.talis.com/2005/address/schema#>
+prefix sh: <http://www.w3.org/ns/shacl#>
+
+<#BibliographicShape> a sh:NodeShape ;
+  sh:targetClass dc:BibliographicResource ;
+  sh:property [ a sh:PropertyShape ;
+      sh:description "Used to describe a bibliographic resource."@en ;
+      sh:path dc:description ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to describe the title of a bibliographic resource"@en ;
+      sh:path dc:title ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to link a bibliographic item to one of its contributor: can be an author, an editor, a publisher, etc."@en ;
+      sh:node <#AgentShape> ;
+      sh:path dc:contributor ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to describe the format of a bibliographic resource."@en ;
+      sh:path dc:format ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to relate a reference citation to a bibliographic resource."@en ;
+      sh:node <#BibliographicResource> ;
+      sh:path dc:isReferencedBy ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to link a bibliographic resource to the language used to express it."@en ;
+      sh:path dc:language ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to link a bibliographic item to its publisher."@en ;
+      sh:node <#AgentShape> ;
+      sh:path dc:publisher ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to describe rights related to a bibliographic resource."@en ;
+      sh:path dc:rights ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to describe the subject of a bibliographic resource."@en ;
+      sh:path dc:subject ] ,
+    [ a sh:PropertyShape ;
+      sh:description """Used to describe the content of a bibo:Document and other bibliographic resouces.
+
+We suggest to use this property instead of the deprecated "bibo:content" one."""@en ;
+      sh:path rdf:value ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to describe the creation date of a bibliographic item"@en ;
+      sh:path dc:created ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Use to link a bibliographic item to the date of an event. Check dcterms:created and other for proper specializations for this property"@en ;
+      sh:path dc:date ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to describe the issue date of a bibliographic resource"@en ;
+      sh:path dc:issued ] .
+
+<#CodeShape> a sh:NodeShape ;
+  sh:targetClass bibo:Code ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Legislation ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#CollectedDocumentShape> a sh:NodeShape ;
+  sh:targetClass bibo:CollectedDocument ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Document ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#CollectionShape> a sh:NodeShape ;
+  sh:targetClass bibo:Collection ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class [ sh:or (
+            [ sh:class bibo:Collection ]
+            [ sh:class bibo:Document ]
+        ) ] ;
+      sh:path dc:hasPart ] .
+
+<#CourtReporterShape> a sh:NodeShape ;
+  sh:targetClass bibo:CourtReporter ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:LegalDocument ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#DocumentPartShape> a sh:NodeShape ;
+  sh:targetClass bibo:DocumentPart ;
+  sh:property [ a sh:PropertyShape ;
+      sh:maxCount 1 ;
+      sh:path dc:isPartOf ] .
+
+<#IssueShape> a sh:NodeShape ;
+  sh:targetClass bibo:Issue ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Article ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#JournalShape> a sh:NodeShape ;
+  sh:targetClass bibo:Journal ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Issue ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#MagazineShape> a sh:NodeShape ;
+  sh:targetClass bibo:Magazine ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Issue ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#MultiVolumeBookShape> a sh:NodeShape ;
+  sh:targetClass bibo:MultiVolumeBook ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Book ;
+      sh:path dc:hasPart ] .
+
+<#NewspaperShape> a sh:NodeShape ;
+  sh:targetClass bibo:Newspaper ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Issue ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#PeriodicalShape> a sh:NodeShape ;
+  sh:targetClass bibo:Periodical ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Issue ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#SeriesShape> a sh:NodeShape ;
+  sh:targetClass bibo:Series ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Document ;
+      sh:path dc:hasPart ] .
+
+<#SlideshowShape> a sh:NodeShape ;
+  sh:targetClass bibo:Slideshow ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Slide ;
+      sh:path dc:hasPart ] .
+
+<#WebsiteShape> a sh:NodeShape ;
+  sh:targetClass bibo:Website ;
+  sh:property [ a sh:PropertyShape ;
+      sh:class bibo:Webpage ;
+      sh:minCount 1 ;
+      sh:path dc:hasPart ] .
+
+<#SpatialThingShape> a sh:NodeShape ;
+  sh:targetClass geo:SpatialThing ;
+  sh:property [ a sh:PropertyShape ;
+      sh:description "Used to link an agent, related to bibliographic things, to a place where it is based near: can be a city, a monument, a building, etc."@en ;
+      sh:path foaf:based_near ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to name the locality of a publisher, an author, etc."@en ;
+      sh:path schema:localityName ] .
+
+<#EventShape> a sh:NodeShape ;
+  sh:property [ a sh:PropertyShape ;
+      sh:description "Used to relate an event such as a conference to the geographical place where it happens, for example Paris."@en ;
+      sh:path event:place ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to link an event such as a conference to an outcome (a product) of that event, for example, an article, a proceeding, etc."@en ;
+      sh:path event:product ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to link big events with smaller events such as workshops that happen in the context of a conference."@en ;
+      sh:path event:sub_event ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to describe the timing of an event. For example, when a conference starts and stops."@en ;
+      sh:path event:time ] .
+
+<#AgentShape> a sh:NodeShape ;
+  sh:targetClass foaf:Agent ;
+  sh:property [ a sh:PropertyShape ;
+      sh:description "Used to link an agent with an image that depict it."@en ;
+      sh:path foaf:depiction ] ,
+    [ a sh:PropertyShape ;
+      sh:description "Used to link an agent to its homepage (which is a web page accessible using a URL)."@en ;
+      sh:path foaf:homepage ] .
+
+<#PersonShape> a sh:NodeShape ;
+  sh:targetClass foaf:Person ;
+  sh:node <#AgentShape> ;  # TODO: seems wrong; but see <https://groups.google.com/g/topbraid-users/c/lJzHn-8mUnU/m/jTMTPTWSAgAJ> answer by holger?
+  sh:property [ a sh:PropertyShape ;
+      sh:description "This is the property we choose to use to describe the family name of a person related to a bibliographic resource."@en ;
+      sh:path foaf:familyName ] ,
+    [ a sh:PropertyShape ;
+      sh:description "This is the property we choose to describe the given name of a Person related to a bibliographic resource. This is the first name of a person."@en ;
+      sh:path foaf:givenname ] .
