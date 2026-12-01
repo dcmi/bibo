@@ -7,6 +7,7 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix event: <http://purl.org/NET/c4dm/event.owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/1.2/basic/> .
 @prefix bibo: <http://purl.org/ontology/bibo/> .
 
 bibo:
@@ -205,7 +206,8 @@ bibo:issuer
      bibo:Collection
      bibo:Document
    )
-  ] .
+  ] ;
+  owl:equivalentProperty prism:issue .
 
 bibo:organizer
   a owl:ObjectProperty ;
@@ -405,7 +407,8 @@ bibo:chapter
   vs:term_status "unstable" ;
   rdfs:domain bibo:BookSection ;
   rdfs:subPropertyOf bibo:locator ;
-  rdfs:range rdfs:Literal .
+  rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:number .
 
 bibo:coden
   a owl:DatatypeProperty ;
@@ -442,7 +445,8 @@ bibo:doi
      bibo:Collection
      bibo:Document
    )
-  ] .
+  ] ;
+  owl:equivalentProperty prism:doi .
 
 bibo:eanucc13
   a owl:DatatypeProperty ;
@@ -464,14 +468,16 @@ bibo:edition
   vs:term_status "stable" ;
   rdfs:comment "The name defining a special edition of a document. Normally its a literal value composed of a version number and words."@en ;
   rdfs:domain bibo:Document ;
-  rdfs:range rdfs:Literal .
+  rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:edition .
 
 bibo:eissn
   a owl:DatatypeProperty ;
   rdfs:isDefinedBy bibo: ;
   rdfs:domain bibo:Collection ;
   rdfs:subPropertyOf bibo:identifier ;
-  rdfs:range rdfs:Literal .
+  rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:eIssn .
 
 bibo:gtin14
   a owl:DatatypeProperty ;
@@ -514,7 +520,8 @@ bibo:identifier
 bibo:isbn
   a owl:DatatypeProperty ;
   rdfs:isDefinedBy bibo: ;
-  rdfs:subPropertyOf bibo:identifier .
+  rdfs:subPropertyOf bibo:identifier ;
+  owl:equivalentProperty prism:isbn .
 
 bibo:isbn10
   a owl:DatatypeProperty ;
@@ -547,7 +554,8 @@ bibo:issn
   rdfs:isDefinedBy bibo: ;
   rdfs:domain bibo:Collection ;
   rdfs:subPropertyOf bibo:identifier ;
-  rdfs:range rdfs:Literal .
+  rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:issn .
 
 bibo:issue
   a owl:DatatypeProperty ;
@@ -629,7 +637,8 @@ bibo:pageEnd
   rdfs:comment "Ending page number within a continuous page range."@en ;
   rdfs:domain bibo:Document ;
   rdfs:subPropertyOf bibo:locator ;
-  rdfs:range rdfs:Literal .
+  rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:endingPage .
 
 bibo:pageStart
   a owl:DatatypeProperty ;
@@ -639,7 +648,8 @@ bibo:pageStart
   rdfs:comment "Starting page number within a continuous page range."@en ;
   rdfs:domain bibo:Document ;
   rdfs:subPropertyOf bibo:locator ;
-  rdfs:range rdfs:Literal .
+  rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:startingPage .
 
 bibo:pages
   a owl:DatatypeProperty ;
@@ -760,7 +770,8 @@ bibo:volume
   rdfs:comment "A volume number"@en ;
   rdfs:domain bibo:Document ;
   rdfs:subPropertyOf bibo:locator ;
-  rdfs:range rdfs:Literal .
+  rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:volume .
 
 bibo:AcademicArticle
   a owl:Class ;
