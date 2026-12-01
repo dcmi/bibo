@@ -51,7 +51,7 @@ def get_template_for_entity(entity) -> Template:
     return env.get_template(f'templates/{entity_type.lower()}.html')
 
 
-def render(index_by: dict, about: str, out) -> None:
+def render(index_by: dict, about: str, context: dict, out) -> None:
     id_key = 'id'
     lang = 'en'
 
@@ -64,7 +64,15 @@ def render(index_by: dict, about: str, out) -> None:
         return id.removeprefix(about)
 
     def href(id: str) -> str:
-        return ('#' + id.removeprefix(about)) if id.startswith(about) else id
+        if id.startswith(about):
+            return '#' + id.removeprefix(about)
+
+        if '://' not in id and ':' in id:
+            pfx, lname = id.split(':', 1)
+            if pfx in context:
+                return context[pfx] + lname
+
+        return id
 
     entity = deref(about)
 
@@ -76,7 +84,7 @@ def render(index_by: dict, about: str, out) -> None:
         href=href,
         slug=slug,
         lang='en',
-        main_entity=entity
+        main_entity=entity,
     ):
         out.write(s)
 
@@ -87,13 +95,20 @@ def main() -> None:
     args = sys.argv[1:]
     source = args.pop(0)
     about = args.pop(0)
+    contextpath = args.pop(0) if args else None
 
     with open(source) as f:
         data = json.load(f)
 
+    if contextpath:
+        with open(contextpath) as f:
+            context = json.load(f)["@context"]
+    else:
+        context = {}
+
     index_by = make_index(data)
 
-    render(index_by, about, sys.stdout)
+    render(index_by, about, context, sys.stdout)
 
 
 if __name__ == '__main__':

@@ -36,11 +36,11 @@ $(RDFXML): docs/%.rdf: rdf/%.ttl
 $(JSON): docs/%.json: docs/%.ttl docs/context.jsonld
 	trld $< -e -f -c docs/context.jsonld -o jsonld > $@
 
-docs/index.html: docs/bibo.json scripts/makedoc.py scripts/templates/*.html
-	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/" > $@
+docs/index.html: docs/bibo.json docs/context.jsonld scripts/makedoc.py scripts/templates/*.html
+	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/" docs/context.jsonld > $@
 
-docs/bibo/degrees.html: docs/bibo/degrees.json scripts/makedoc.py scripts/templates/*.html
-	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/degrees/" > $@
+docs/bibo/degrees.html: docs/bibo/degrees.json docs/context.jsonld scripts/makedoc.py scripts/templates/*.html
+	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/degrees/" docs/context.jsonld > $@
 
-docs/bibo/status.html: docs/bibo/status.json scripts/makedoc.py scripts/templates/*.html
-	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/status/" > $@
+docs/bibo/status.html: docs/bibo/status.json docs/context.jsonld scripts/makedoc.py scripts/templates/*.html
+	python scripts/makedoc.py $< "http://purl.org/ontology/bibo/status/" docs/context.jsonld > $@

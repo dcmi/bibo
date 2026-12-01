@@ -9,6 +9,7 @@
     "xsd": "http://www.w3.org/2001/XMLSchema#",
     "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "event": "http://purl.org/NET/c4dm/event.owl#",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "id": "@id",
     "type": "@type",
