@@ -1,6 +1,7 @@
 {% extends "templates/base.html" %}
 {% set ontology = main_entity -%}
 {% set title = ontology.title or ontology.titleByLang[lang] -%}
+{% set altTitle = ontology.alternative or ontology.alternativeByLang[lang] -%}
 
 {% block title %}{{ title }}{% endblock %}
 
@@ -15,21 +16,35 @@
 ] -%}
 
 {% block header %}
-  <h1>
-    <a href="{{ ontology.id }}">
-      <span>{{ title }}</span>
-    </a>
-  </h1>
+  <h1>{% if altTitle %}{{ altTitle }} &ndash; {% endif %}{{ title }}</h1>
+  <p>
+    <b>IRI</b>
+    <code><a href="{{href(ontology.id)}}">{{ ontology.id }}</a></code>
+  </p>
   <p>{{ ontology.description or ontology.descriptionByLang[lang] }}</p>
   <dl>
-    <dt>type</dt>
-    <dd>
-      {{ ontology.type }}
-    </dd>
-    <dt>version</dt>
-    <dd>
-      {{ ontology.versionInfo }}
-    </dd>
+    {% if ontology.versionInfo %}
+      <dt>Version</dt>
+      <dd>
+        {{ ontology.versionInfo }}
+      </dd>
+    {% endif %}
+    {% if ontology.creator %}
+      <dt>Creator</dt>
+      <dd>
+        <ul class="inline">
+          {% for agent in ontology.creator %}
+            <li>{{ a_link(agent, 'foaf:name') }}{% if not loop.last %}, {% endif %}</li>
+          {% endfor %}
+        </ul>
+      </dd>
+    {% endif %}
+    {% if ontology.publisher %}
+      <dt>Publisher</dt>
+      <dd>
+      {{ a_link(ontology.publisher, 'rdfs:label') }}
+      </dd>
+    {% endif %}
   </dl>
 {% endblock %}
 
@@ -39,13 +54,13 @@
     <h2>Term Index</h2>
   </header>
   {% for heading, plural, items in sections -%}
-    <fieldset> 
+    <fieldset>
       <legend>
         <a href="#{{ heading }}">{{ plural }}</a>
         ({{ items|count }})
       </legend>
       {% for item in items -%}
-      <a href="{{ href(item.id) }}">{{ slug(item.id) }}</a>
+        {{ a_link(item) }}
       {% endfor -%}
     </fieldset>
   {% endfor -%}
@@ -53,32 +68,23 @@
 
 {% block content %}
 
-  {% macro classlink(rclass) -%}
-    {% if rclass.unionOf -%}
-      <span>union of</span>
-      {% for uclass in rclass.unionOf -%}
-        <a href="{{ href(uclass) }}">{{ slug(uclass) }}</a>{% if not loop.last -%}, {%endif%}
-      {% endfor -%}
-    {% elif rclass.onProperty -%}
-      Restriction on
-      <a href="{{ href(rclass.onProperty) }}">{{ slug(rclass.onProperty) }}</a>
-      {% if rclass.allValuesFrom -%}
-        to values of type {{ classlink(deref(rclass.allValuesFrom)) }}
-      {% elif rclass.minCardinality -%}
-      at least {{ rclass.minCardinality }}
-      {% elif rclass.maxCardinality -%}
-      at most {{ rclass.maxCardinality }}
-      {% endif -%}
-    {% else -%}
-      <a href="{{ href(rclass.id) }}">{{ slug(rclass.id) }}</a>
-    {% endif -%}
-  {% endmacro -%}
-
-  {% macro termstatus(term) -%}
-    {% if term.termStatus and term.termStatus != 'stable' -%}
-    <p> <small><em>[{{ term.termStatus }}]</em> </small> </p>
-    {% endif -%}
-  {% endmacro -%}
+  <section>
+    <h2 id="Hierarchies">Hierarchies</h2>
+    <article class="col3">
+      <div>
+        <h3>Classes</h3>
+        {{ hierarchy(make_hierarchy(classes, 'subClassOf')) }}
+      </div>
+      <div>
+        <h3>Object Properties</h3>
+        {{ hierarchy(make_hierarchy(objproperties, 'subPropertyOf')) }}
+      </div>
+      <div>
+        <h3>Datatype Properties</h3>
+        {{ hierarchy(make_hierarchy(dataproperties, 'subPropertyOf')) }}
+      </div>
+    </article>
+  </section>
 
   <section>
     <h2 id="Classes">Classes</h2>
@@ -87,32 +93,40 @@
         <main>
           <h3>
             Class:
-            <a href="{{ href(rclass.id) }}">{{ slug(rclass.id) }}</a>
+            {{ a_link(rclass) }}
           </h3>
+          <p>
+            <b>IRI</b>
+            <code><a href="{{rclass.id}}">{{ rclass.id }}</a></code>
+          </p>
           {% if rclass.labelByLang and rclass.commentByLang -%}
           <p>
-            <strong>{{ rclass.labelByLang[lang] }}</strong> &mdash;
+            <span>{{ rclass.labelByLang[lang] }}</span> &mdash;
             <span>{{ rclass.commentByLang[lang] }}</span>
           </p>
           {% endif -%}
 
           {% set domainof = index_by.domain[rclass.id] -%}
           {% if domainof -%}
-          <p>
-            <strong>Described using:</strong>
-            {% for prop in domainof -%}
-            <a href="{{ href(prop.id) }}">{{ slug(prop.id) }}</a>
-            {% endfor -%}
-          </p>
+          <div>
+            <strong>Domain of:</strong>
+            <ul class="inline">
+              {% for prop in domainof -%}
+                <li>{{ a_link(prop) }}{% if not loop.last -%}, {% endif %}</li>
+              {% endfor -%}
+            </ul>
+          </div>
           {% endif -%}
           {% set rangeof = index_by.range[rclass.id] -%}
           {% if rangeof -%}
-          <p>
-            <strong>Linked to using:</strong>
-            {% for prop in rangeof -%}
-            <a href="{{ href(prop.id) }}">{{ slug(prop.id) }}</a>
-            {% endfor -%}
-          </p>
+          <div>
+            <strong>Range of:</strong>
+            <ul class="inline">
+              {% for prop in rangeof -%}
+                <li>{{ a_link(prop) }}{% if not loop.last -%}, {% endif %}</li>
+              {% endfor -%}
+            </ul>
+          </div>
           {% endif -%}
         </main>
 
@@ -129,22 +143,26 @@
 
           {% set subclasses = index_by.subClassOf[rclass.id] -%}
           {% if subclasses -%}
-          <p>
+          <div>
             <strong>Subclasses:</strong>
-            {% for subclass in subclasses -%}
-              <a href="{{ href(subclass.id) }}">{{ slug(subclass.id) }}</a>
-            {% endfor -%}
-          </p>
+            <ul class="inline">
+              {% for subclass in subclasses -%}
+                <li>{{ a_link(subclass) }}{% if not loop.last -%}, {% endif %}</li>
+              {%- endfor %}
+            </ul>
+          </div>
           {% endif -%}
 
           {% if rclass.equivalentClass -%}
           <hr />
-          <p>
+          <div>
             <strong>Equivalent classes:</strong>
-            {% for eclass in rclass.equivalentClass -%}
-              <a href="{{ href(eclass) }}">{{ slug(eclass) }}</a>
-            {% endfor -%}
-          </p>
+            <ul class="inline">
+              {% for eclass in rclass.equivalentClass -%}
+                <li><a href="{{ href(eclass) }}">{{ slug(eclass) }}</a>{% if not loop.last -%}, {% endif %}</li>
+              {% endfor -%}
+            </ul>
+          </div>
           {% endif -%}
         </aside>
       </article>
@@ -159,11 +177,15 @@
         <main>
           <h3>
             {{ heading }}:
-            <a href="{{ href(prop.id) }}">{{ slug(prop.id) }}</a>
+            {{ a_link(prop) }}
           </h3>
+          <p>
+            <b>URI:</b>
+            <code><a href="{{prop.id}}">{{ prop.id }}</a></code>
+          </p>
           {% if prop.labelByLang and prop.commentByLang -%}
           <p>
-            <strong>{{ prop.labelByLang[lang] }}</strong> &mdash;
+            <span>{{ prop.labelByLang[lang] }}</span> &mdash;
             <span>{{ prop.commentByLang[lang] }}</span>
           </p>
           {% endif -%}
@@ -198,7 +220,7 @@
           <p>
             <strong>Subproperties:</strong>
             {% for subprop in subproperties -%}
-              <a href="{{ href(subprop.id) }}">{{ slug(subprop.id) }}</a>
+              {{ a_link(subprop) }}
             {% endfor -%}
           </p>
           {% endif -%}
@@ -219,3 +241,55 @@
   {% endfor -%}
 
 {% endblock %}
+
+{% macro classlink(rclass) -%}
+  {% if rclass.unionOf -%}
+    <span>union of</span>
+    {% for uclass in rclass.unionOf -%}
+      <a href="{{ href(uclass) }}">{{ slug(uclass) }}</a>{% if not loop.last -%}, {%endif%}
+    {% endfor -%}
+  {% elif rclass.onProperty -%}
+    <span>
+      a restriction on
+      <a href="{{ href(rclass.onProperty) }}">{{ slug(rclass.onProperty) }}</a>
+      {% if rclass.allValuesFrom -%}
+        to values of type {{ classlink(deref(rclass.allValuesFrom)) }}
+      {% elif rclass.minCardinality -%}
+      at least {{ rclass.minCardinality }}
+      {% elif rclass.maxCardinality -%}
+      at most {{ rclass.maxCardinality }}
+      {% endif -%}
+    </span>
+  {% else -%}
+    {{ a_link(rclass) }}
+  {% endif -%}
+{% endmacro -%}
+
+{% macro termstatus(term) -%}
+  {% if term.termStatus and term.termStatus != 'stable' -%}
+  <p> <small><em>[{{ term.termStatus }}]</em> </small> </p>
+  {% endif -%}
+{% endmacro -%}
+
+{% macro hierarchy(level) %}
+  <ul>
+    {% for term, broader in level %}
+      <li>
+        {{ a_link(term) }}
+        {% if broader %}
+          {{ hierarchy(broader) }}
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endmacro %}
+
+{% macro a_link(item, key=None) -%}
+  <a href="{{ href(item.id) }}">
+    {% if item.id in index_by.id and key in index_by.id[item.id][0] -%}
+      {{ index_by.id[item.id][0][key] }}
+    {%- else -%}
+      {{ slug(item.id) }}
+    {%- endif -%}
+  </a>
+{%- endmacro %}

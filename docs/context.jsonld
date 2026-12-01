@@ -9,8 +9,9 @@
     "xsd": "http://www.w3.org/2001/XMLSchema#",
     "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-    "event": "http://purl.org/NET/c4dm/event.owl#",
     "foaf": "http://xmlns.com/foaf/0.1/",
+    "event": "http://purl.org/NET/c4dm/event.owl#",
+    "prism": "http://prismstandard.org/namespaces/1.2/basic/",
     "id": "@id",
     "type": "@type",
     "Ontology": "owl:Ontology",
@@ -29,8 +30,8 @@
     "onProperty": {"@id": "owl:onProperty", "@type": "@vocab"},
     "allValuesFrom": {"@id": "owl:allValuesFrom", "@type": "@vocab"},
     "someValuesFrom": {"@id": "owl:someValuesFrom", "@type": "@vocab"},
-    "minCardinality": {"@id": "owl:minCardinality", "@type": "xsd:nonNegativeInteger"},
-    "maxCardinality": {"@id": "owl:maxCardinality", "@type": "xsd:nonNegativeInteger"},
+    "minCardinality": {"@id": "owl:minCardinality"},
+    "maxCardinality": {"@id": "owl:maxCardinality"},
     "versionInfo": {"@id": "owl:versionInfo"},
     "deprecated": {"@id": "owl:deprecated"},
     "inverseOf": {"@id": "owl:inverseOf", "@type": "@vocab"},
@@ -60,6 +61,9 @@
     "description": {"@id": "dc:description", "@language": null},
     "descriptionByLang": {"@id": "dc:description", "@container": "@language"},
     "creator": {"@id": "dc:creator", "@container": "@set"},
-    "contributor": {"@id": "dc:contributor", "@container": "@set"}
+    "publisher": {"@id": "dc:publisher"},
+    "contributor": {"@id": "dc:contributor", "@container": "@set"},
+    "created": {"@id": "dc:created", "@type": "xsd:date"},
+    "modified": {"@id": "dc:modified", "@type": "xsd:dateTime"}
   }
 }

@@ -1,6 +1,7 @@
 #!/usr/bin/env python
 import json
 import re
+import sys
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, Template, select_autoescape
@@ -51,7 +52,7 @@ def get_template_for_entity(entity) -> Template:
     return env.get_template(f'templates/{entity_type.lower()}.html')
 
 
-def render(index_by: dict, about: str, context: dict, out) -> None:
+def render(index_by: dict, about: str, prefixes: dict, out) -> None:
     id_key = 'id'
     lang = 'en'
 
@@ -69,8 +70,8 @@ def render(index_by: dict, about: str, context: dict, out) -> None:
 
         if '://' not in id and ':' in id:
             pfx, lname = id.split(':', 1)
-            if pfx in context:
-                return context[pfx] + lname
+            if pfx in prefixes:
+                return prefixes[pfx] + lname
 
         return id
 
@@ -79,7 +80,9 @@ def render(index_by: dict, about: str, context: dict, out) -> None:
     template = get_template_for_entity(entity)
 
     for s in template.generate(
+        prefixes=prefixes,
         index_by=index_by,
+        make_hierarchy=make_hierarchy,
         deref=deref,
         href=href,
         slug=slug,
@@ -89,9 +92,24 @@ def render(index_by: dict, about: str, context: dict, out) -> None:
         out.write(s)
 
 
-def main() -> None:
-    import sys
+def make_hierarchy(terms, baserel):
+    nodemap = {}
+    toplevel = []
+    for term in terms:
+        if 'id' not in term:
+            continue
+        node = nodemap[term['id']] = (term, [])
+        if baserel not in term:
+            toplevel.append(node)
+    for term in terms:
+        if baserel in term:
+            for base_id in term[baserel]:
+                basenode = nodemap.setdefault(base_id, [None, []])
+                basenode[1].append(nodemap[term['id']])
+    return toplevel
 
+
+def main() -> None:
     args = sys.argv[1:]
     source = args.pop(0)
     about = args.pop(0)
@@ -100,15 +118,17 @@ def main() -> None:
     with open(source) as f:
         data = json.load(f)
 
+    prefixes: dict[str, str] = {}
     if contextpath:
         with open(contextpath) as f:
             context = json.load(f)["@context"]
-    else:
-        context = {}
+            for k, v in context.items():
+                if isinstance(v, str) and v.endswith(('#', '/')):
+                    prefixes[k] = v
 
     index_by = make_index(data)
 
-    render(index_by, about, context, sys.stdout)
+    render(index_by, about, prefixes, sys.stdout)
 
 
 if __name__ == '__main__':
