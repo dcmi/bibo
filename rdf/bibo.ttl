@@ -26,6 +26,7 @@ sources."""@en ;
 
 bibo:affirmedBy
   a owl:ObjectProperty ;
+  rdfs:label "affirmed by"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:comment "A legal decision that affirms a ruling."@en ;
   rdfs:range bibo:LegalDecision ;
@@ -289,6 +290,7 @@ bibo:recipient
 
 bibo:reproducedIn
   a owl:ObjectProperty ;
+  rdfs:label "reproduced in"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:comment "The resource in which another resource is reproduced."@en ;
   vs:term_status "unstable" ;
@@ -298,6 +300,7 @@ bibo:reproducedIn
 
 bibo:reversedBy
   a owl:ObjectProperty ;
+  rdfs:label "reversed by"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:comment "A legal decision that reverses a ruling."@en ;
   rdfs:range bibo:LegalDecision ;
@@ -326,6 +329,7 @@ bibo:status
 
 bibo:subsequentLegalDecision
   a owl:ObjectProperty ;
+  rdfs:label "subsequent legal decision"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:comment "A legal decision on appeal that takes action on a case (affirming it, reversing it, etc.)."@en ;
   rdfs:subPropertyOf dc:isReferencedBy ;
@@ -388,6 +392,7 @@ bibo:argued
 
 bibo:asin
   a owl:DatatypeProperty ;
+  rdfs:label "ASIN"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -412,6 +417,7 @@ bibo:chapter
 
 bibo:coden
   a owl:DatatypeProperty ;
+  rdfs:label "CODEN"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -436,6 +442,7 @@ bibo:content
 
 bibo:doi
   a owl:DatatypeProperty ;
+  rdfs:label "DOI"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -450,6 +457,7 @@ bibo:doi
 
 bibo:eanucc13
   a owl:DatatypeProperty ;
+  rdfs:label "EAN/UCC-13"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -473,6 +481,7 @@ bibo:edition
 
 bibo:eissn
   a owl:DatatypeProperty ;
+  rdfs:label "eISSN"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:domain bibo:Collection ;
   rdfs:subPropertyOf bibo:identifier ;
@@ -481,6 +490,7 @@ bibo:eissn
 
 bibo:gtin14
   a owl:DatatypeProperty ;
+  rdfs:label "GTIN-14"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -494,6 +504,7 @@ bibo:gtin14
 
 bibo:handle
   a owl:DatatypeProperty ;
+  rdfs:label "handle"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -507,6 +518,7 @@ bibo:handle
 
 bibo:identifier
   a owl:DatatypeProperty ;
+  rdfs:label "identifier"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:range rdfs:Literal ;
   rdfs:domain [
@@ -519,12 +531,14 @@ bibo:identifier
 
 bibo:isbn
   a owl:DatatypeProperty ;
+  rdfs:label "ISBN"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   owl:equivalentProperty prism:isbn .
 
 bibo:isbn10
   a owl:DatatypeProperty ;
+  rdfs:label "ISBN-10"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:isbn ;
   rdfs:range rdfs:Literal ;
@@ -538,6 +552,7 @@ bibo:isbn10
 
 bibo:isbn13
   a owl:DatatypeProperty ;
+  rdfs:label "ISBN-13"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:isbn ;
   rdfs:range rdfs:Literal ;
@@ -551,6 +566,7 @@ bibo:isbn13
 
 bibo:issn
   a owl:DatatypeProperty ;
+  rdfs:label "ISSN"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:domain bibo:Collection ;
   rdfs:subPropertyOf bibo:identifier ;
@@ -569,6 +585,7 @@ bibo:issue
 
 bibo:lccn
   a owl:DatatypeProperty ;
+  rdfs:label "LCCN"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -618,6 +635,7 @@ bibo:number
 
 bibo:oclcnum
   a owl:DatatypeProperty ;
+  rdfs:label "OCLC Number"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -663,6 +681,7 @@ bibo:pages
 
 bibo:pmid
   a owl:DatatypeProperty ;
+  rdfs:label "PMID"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -698,6 +717,7 @@ modern society using the world of Star trek. Los Angeles Times, March
 
 bibo:shortDescription
   a owl:DatatypeProperty ;
+  rdfs:label "short description"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:domain bibo:Document ;
   rdfs:range rdfs:Literal .
@@ -713,6 +733,7 @@ bibo:shortTitle
 
 bibo:sici
   a owl:DatatypeProperty ;
+  rdfs:label "SICI"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -735,6 +756,7 @@ bibo:suffixName
 
 bibo:upc
   a owl:DatatypeProperty ;
+  rdfs:label "UPC"@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:subPropertyOf bibo:identifier ;
   rdfs:range rdfs:Literal ;
@@ -964,6 +986,7 @@ bibo:Email
 
 bibo:Event
   a owl:Class ;
+  rdfs:label "Event"@en ;
   rdfs:isDefinedBy bibo: .
 
 bibo:Excerpt
