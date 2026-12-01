@@ -1,12 +1,13 @@
-@prefix bibo: <http://purl.org/ontology/bibo/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix dc: <http://purl.org/dc/terms/> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix event: <http://purl.org/NET/c4dm/event.owl#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
 
 bibo:
   a owl:Ontology ;
@@ -212,7 +213,7 @@ bibo:organizer
   rdfs:isDefinedBy bibo: ;
   vs:term_status "unstable" ;
   rdfs:comment "The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings."@en ;
-  rdfs:domain <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:domain event:Event ;
   rdfs:range foaf:Agent .
 
 bibo:owner
@@ -245,7 +246,7 @@ bibo:presentedAt
   rdfs:isDefinedBy bibo: ;
   vs:term_status "unstable" ;
   rdfs:comment "Relates a document to an event; for example, a paper to a conference."@en ;
-  rdfs:subPropertyOf <http://purl.org/NET/c4dm/event.owl#produced_in> ;
+  rdfs:subPropertyOf event:produced_in ;
   rdfs:domain bibo:Document ;
   rdfs:range bibo:Event .
 
@@ -255,7 +256,7 @@ bibo:presents
   rdfs:isDefinedBy bibo: ;
   rdfs:comment "Relates an event to associated documents; for example, conference to a paper."@en ;
   vs:term_status "unstable" ;
-  rdfs:subPropertyOf <http://purl.org/NET/c4dm/event.owl#product> ;
+  rdfs:subPropertyOf event:product ;
   rdfs:range bibo:Document ;
   rdfs:domain bibo:Event ;
   owl:inverseOf bibo:presentedAt .
@@ -886,7 +887,7 @@ bibo:Collection
 bibo:Conference
   a owl:Class ;
   rdfs:label "Conference"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   rdfs:isDefinedBy bibo: ;
   vs:term_status "stable" ;
   rdfs:comment "A meeting for consultation or discussion."@en .
@@ -973,7 +974,7 @@ bibo:Film
 bibo:Hearing
   a owl:Class ;
   rdfs:label "Hearing"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   rdfs:isDefinedBy bibo: ;
   rdfs:comment "An instance or a session in which testimony and arguments are presented, esp. before an official, as a judge in a lawsuit."@en ;
   vs:term_status "stable" .
@@ -990,7 +991,7 @@ bibo:Image
 bibo:Interview
   a owl:Class ;
   rdfs:label "Interview"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   rdfs:isDefinedBy bibo: ;
   vs:term_status "stable" ;
   rdfs:comment "A formalized discussion between two or more people."@en .
@@ -1154,7 +1155,7 @@ bibo:Patent
 bibo:Performance
   a owl:Class ;
   rdfs:label "Performance"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   rdfs:isDefinedBy bibo: ;
   vs:term_status "unstable" ;
   rdfs:comment "A public performance."@en .
@@ -1178,7 +1179,7 @@ bibo:Periodical
 bibo:PersonalCommunication
   a owl:Class ;
   rdfs:label "Personal Communication"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   rdfs:isDefinedBy bibo: ;
   vs:term_status "stable" ;
   rdfs:comment "A communication between an agent and one or more specific recipients."@en .
@@ -1321,7 +1322,7 @@ bibo:Website
 bibo:Workshop
   a owl:Class ;
   rdfs:label "Workshop"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   rdfs:isDefinedBy bibo: ;
   rdfs:comment "A seminar, discussion group, or the like, that emphasizes zxchange of ideas and the demonstration and application of techniques, skills, etc."@en ;
   vs:term_status "stable" .
