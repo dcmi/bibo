@@ -1,7 +1,8 @@
 SHELL := bash
 .SHELLFLAGS := -o pipefail -c
 
-SRC := $(wildcard rdf/*.ttl) $(wildcard rdf/bibo/*.ttl)
+SRC := rdf/bibo.ttl rdf/bibo/degrees.ttl rdf/bibo/status.ttl
+
 TURTLE := $(SRC:rdf/%.ttl=docs/%.ttl)
 JSONLD := $(SRC:rdf/%.ttl=docs/%.jsonld)
 NTRIPLES := $(SRC:rdf/%.ttl=docs/%.nt)
