@@ -27,6 +27,20 @@
 
       {% block content %}{% endblock %}
 
+      {% if prefixes %}
+        <hr />
+        <section>
+          <h2>Prefixes</h2>
+          <p>Prefixes used in this document.</p>
+          <dl>
+            {% for pfx, iri in prefixes|items %}
+              <dt><code>{{ pfx }}:</code></dt>
+              <dd><code><a href={{iri}}">{{ iri }}</a></code></dd>
+            {% endfor %}
+          </dl>
+        </section>
+      {% endif %}
+
     </main>
   </body>
 </html>
