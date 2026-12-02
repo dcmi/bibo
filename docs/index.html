@@ -18,11 +18,11 @@
     <main>
       <header id="#">
         
-  <h1>
-    <a href="http://purl.org/ontology/bibo/">
-      <span>The Bibliographic Ontology</span>
-    </a>
-  </h1>
+  <h1>The Bibliographic Ontology (BIBO)</h1>
+  <div>
+    <b>IRI</b>
+    <code><a href="#">http://purl.org/ontology/bibo/</a></code>
+  </div>
   <p>The Bibliographic Ontology describes
 bibliographic things on the semantic Web in RDF.  This ontology can be
 used as a citation ontology, as a document classification ontology, or
@@ -31,14 +31,25 @@ inspired by many existing document description metadata formats, and
 can be used as a common ground for converting other bibliographic data
 sources.</p>
   <dl>
-    <dt>type</dt>
-    <dd>
-      Ontology
-    </dd>
-    <dt>version</dt>
-    <dd>
-      http://purl.org/ontology/bibo/1.3/
-    </dd>
+    
+      <dt>Version</dt>
+      <dd>
+        http://purl.org/ontology/bibo/1.3/
+      </dd>
+    
+    
+      <dt>Creator</dt>
+      <dd>
+        <ul class="inline">
+          
+            <li><a href="#bdarcus">Bruce D&#39;Arcus</a>, </li>
+          
+            <li><a href="#fgiasson">Frederick Giasson</a></li>
+          
+        </ul>
+      </dd>
+    
+    
   </dl>
 
       </header>
@@ -49,7 +60,7 @@ sources.</p>
     <h1><a href="#">BIBO</a></h1>
     <h2>Term Index</h2>
   </header>
-  <fieldset> 
+  <fieldset>
       <legend>
         <a href="#Class">Classes</a>
         (59)
@@ -114,7 +125,7 @@ sources.</p>
       <a href="#Website">Website</a>
       <a href="#Workshop">Workshop</a>
       </fieldset>
-  <fieldset> 
+  <fieldset>
       <legend>
         <a href="#Object Property">Object Properties</a>
         (30)
@@ -150,7 +161,7 @@ sources.</p>
       <a href="#translationOf">translationOf</a>
       <a href="#translator">translator</a>
       </fieldset>
-  <fieldset> 
+  <fieldset>
       <legend>
         <a href="#Datatype Property">Datatype Properties</a>
         (37)
@@ -200,6 +211,604 @@ sources.</p>
       
 
   <section>
+    <h2 id="Hierarchies">Hierarchies</h2>
+    <nav>
+      <div>
+        <h3>Classes</h3>
+        
+  <ul>
+    
+      <li>
+        <a href="#Document">Document</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Article">Article</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#AcademicArticle">AcademicArticle</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#AudioDocument">AudioDocument</a>
+        
+      </li>
+    
+      <li>
+        <a href="#AudioVisualDocument">AudioVisualDocument</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Film">Film</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#Book">Book</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Proceedings">Proceedings</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#DocumentPart">DocumentPart</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#BookSection">BookSection</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Chapter">Chapter</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#Excerpt">Excerpt</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Quote">Quote</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#Slide">Slide</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#CollectedDocument">CollectedDocument</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#EditedBook">EditedBook</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Issue">Issue</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#LegalDocument">LegalDocument</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Legislation">Legislation</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Bill">Bill</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Statute">Statute</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#LegalCaseDocument">LegalCaseDocument</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Brief">Brief</a>
+        
+      </li>
+    
+      <li>
+        <a href="#LegalDecision">LegalDecision</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#PersonalCommunicationDocument">PersonalCommunicationDocument</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Email">Email</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Letter">Letter</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#Image">Image</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Map">Map</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#Manual">Manual</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Manuscript">Manuscript</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Note">Note</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Patent">Patent</a>
+        
+      </li>
+    
+      <li>
+        <a href="#ReferenceSource">ReferenceSource</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Report">Report</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Slideshow">Slideshow</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Specification">Specification</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#Standard">Standard</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#Thesis">Thesis</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Webpage">Webpage</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#DocumentStatus">DocumentStatus</a>
+        
+      </li>
+    
+      <li>
+        <a href="#Event">Event</a>
+        
+      </li>
+    
+      <li>
+        <a href="#ThesisDegree">ThesisDegree</a>
+        
+      </li>
+    
+  </ul>
+
+      </div>
+      <div>
+        <h3>Object Properties</h3>
+        
+  <ul>
+    
+      <li>
+        <a href="#contributorList">contributorList</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#authorList">authorList</a>
+        
+      </li>
+    
+      <li>
+        <a href="#editorList">editorList</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#citedBy">citedBy</a>
+        
+      </li>
+    
+      <li>
+        <a href="#court">court</a>
+        
+      </li>
+    
+      <li>
+        <a href="#degree">degree</a>
+        
+      </li>
+    
+      <li>
+        <a href="#distributor">distributor</a>
+        
+      </li>
+    
+      <li>
+        <a href="#organizer">organizer</a>
+        
+      </li>
+    
+      <li>
+        <a href="#owner">owner</a>
+        
+      </li>
+    
+      <li>
+        <a href="#producer">producer</a>
+        
+      </li>
+    
+      <li>
+        <a href="#recipient">recipient</a>
+        
+      </li>
+    
+      <li>
+        <a href="#status">status</a>
+        
+      </li>
+    
+  </ul>
+
+      </div>
+      <div>
+        <h3>Datatype Properties</h3>
+        
+  <ul>
+    
+      <li>
+        <a href="#abstract">abstract</a>
+        
+      </li>
+    
+      <li>
+        <a href="#argued">argued</a>
+        
+      </li>
+    
+      <li>
+        <a href="#identifier">identifier</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#asin">asin</a>
+        
+      </li>
+    
+      <li>
+        <a href="#coden">coden</a>
+        
+      </li>
+    
+      <li>
+        <a href="#doi">doi</a>
+        
+      </li>
+    
+      <li>
+        <a href="#eanucc13">eanucc13</a>
+        
+      </li>
+    
+      <li>
+        <a href="#eissn">eissn</a>
+        
+      </li>
+    
+      <li>
+        <a href="#gtin14">gtin14</a>
+        
+      </li>
+    
+      <li>
+        <a href="#handle">handle</a>
+        
+      </li>
+    
+      <li>
+        <a href="#isbn">isbn</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#isbn10">isbn10</a>
+        
+      </li>
+    
+      <li>
+        <a href="#isbn13">isbn13</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#issn">issn</a>
+        
+      </li>
+    
+      <li>
+        <a href="#lccn">lccn</a>
+        
+      </li>
+    
+      <li>
+        <a href="#oclcnum">oclcnum</a>
+        
+      </li>
+    
+      <li>
+        <a href="#pmid">pmid</a>
+        
+      </li>
+    
+      <li>
+        <a href="#sici">sici</a>
+        
+      </li>
+    
+      <li>
+        <a href="#upc">upc</a>
+        
+      </li>
+    
+      <li>
+        <a href="#uri">uri</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#locator">locator</a>
+        
+          
+  <ul>
+    
+      <li>
+        <a href="#chapter">chapter</a>
+        
+      </li>
+    
+      <li>
+        <a href="#issue">issue</a>
+        
+      </li>
+    
+      <li>
+        <a href="#pageEnd">pageEnd</a>
+        
+      </li>
+    
+      <li>
+        <a href="#pageStart">pageStart</a>
+        
+      </li>
+    
+      <li>
+        <a href="#pages">pages</a>
+        
+      </li>
+    
+      <li>
+        <a href="#section">section</a>
+        
+      </li>
+    
+      <li>
+        <a href="#volume">volume</a>
+        
+      </li>
+    
+  </ul>
+
+        
+      </li>
+    
+      <li>
+        <a href="#content">content</a>
+        
+      </li>
+    
+      <li>
+        <a href="#edition">edition</a>
+        
+      </li>
+    
+      <li>
+        <a href="#numPages">numPages</a>
+        
+      </li>
+    
+      <li>
+        <a href="#numVolumes">numVolumes</a>
+        
+      </li>
+    
+      <li>
+        <a href="#number">number</a>
+        
+      </li>
+    
+      <li>
+        <a href="#prefixName">prefixName</a>
+        
+      </li>
+    
+      <li>
+        <a href="#shortDescription">shortDescription</a>
+        
+      </li>
+    
+      <li>
+        <a href="#shortTitle">shortTitle</a>
+        
+      </li>
+    
+      <li>
+        <a href="#suffixName">suffixName</a>
+        
+      </li>
+    
+  </ul>
+
+      </div>
+    </nav>
+  </section>
+
+  <section>
     <h2 id="Classes">Classes</h2>
     <article id="AcademicArticle">
         <main>
@@ -207,18 +816,19 @@ sources.</p>
             Class:
             <a href="#AcademicArticle">AcademicArticle</a>
           </h3>
-          <p>
-            <strong>Academic Article</strong> &mdash;
-            <span>A scholarly academic article, typically published in a journal.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/AcademicArticle">http://purl.org/ontology/bibo/AcademicArticle</a></code>
+          </div>
+          <p><em>Academic Article</em></p>
+          <p>A scholarly academic article, typically published in a journal.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Article">Article</a>
-    
             </p>
           </aside>
       </article>
@@ -228,23 +838,26 @@ sources.</p>
             Class:
             <a href="#Article">Article</a>
           </h3>
-          <p>
-            <strong>Article</strong> &mdash;
-            <span>A written composition in prose, usually nonfiction, on a specific topic, forming an independent part of a book or other publication, as a newspaper or magazine.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Article">http://purl.org/ontology/bibo/Article</a></code>
+          </div>
+          <p><em>Article</em></p>
+          <p>A written composition in prose, usually nonfiction, on a specific topic, forming an independent part of a book or other publication, as a newspaper or magazine.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#AcademicArticle">AcademicArticle</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#AcademicArticle">AcademicArticle</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Document">
@@ -253,75 +866,67 @@ sources.</p>
             Class:
             <a href="#Document">Document</a>
           </h3>
-          <p>
-            <strong>Document</strong> &mdash;
-            <span>A document (noun) is a bounded physical representation of body of information designed with the capacity (and usually intent) to communicate. A document may manifest symbolic, diagrammatic or sensory-representational information.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#authorList">authorList</a>
-            <a href="#contributorList">contributorList</a>
-            <a href="#locator">locator</a>
-            <a href="#citedBy">citedBy</a>
-            <a href="#cites">cites</a>
-            <a href="#content">content</a>
-            <a href="#edition">edition</a>
-            <a href="#editorList">editorList</a>
-            <a href="#numPages">numPages</a>
-            <a href="#number">number</a>
-            <a href="#pageEnd">pageEnd</a>
-            <a href="#pageStart">pageStart</a>
-            <a href="#pages">pages</a>
-            <a href="#presentedAt">presentedAt</a>
-            <a href="#reproducedIn">reproducedIn</a>
-            <a href="#reviewOf">reviewOf</a>
-            <a href="#section">section</a>
-            <a href="#shortDescription">shortDescription</a>
-            <a href="#shortTitle">shortTitle</a>
-            <a href="#status">status</a>
-            <a href="#transcriptOf">transcriptOf</a>
-            <a href="#translationOf">translationOf</a>
-            <a href="#volume">volume</a>
-            </p>
-          <p>
-            <strong>Linked to using:</strong>
-            <a href="#citedBy">citedBy</a>
-            <a href="#cites">cites</a>
-            <a href="#presents">presents</a>
-            <a href="#reproducedIn">reproducedIn</a>
-            <a href="#translationOf">translationOf</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Document">http://purl.org/ontology/bibo/Document</a></code>
+          </div>
+          <p><em>Document</em></p>
+          <p>A document (noun) is a bounded physical representation of body of information designed with the capacity (and usually intent) to communicate. A document may manifest symbolic, diagrammatic or sensory-representational information.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#authorList">authorList</a>, </li>
+              <li><a href="#contributorList">contributorList</a>, </li>
+              <li><a href="#locator">locator</a>, </li>
+              <li><a href="#citedBy">citedBy</a>, </li>
+              <li><a href="#cites">cites</a>, </li>
+              <li><a href="#content">content</a>, </li>
+              <li><a href="#edition">edition</a>, </li>
+              <li><a href="#editorList">editorList</a>, </li>
+              <li><a href="#numPages">numPages</a>, </li>
+              <li><a href="#number">number</a>, </li>
+              <li><a href="#pageEnd">pageEnd</a>, </li>
+              <li><a href="#pageStart">pageStart</a>, </li>
+              <li><a href="#pages">pages</a>, </li>
+              <li><a href="#presentedAt">presentedAt</a>, </li>
+              <li><a href="#reproducedIn">reproducedIn</a>, </li>
+              <li><a href="#reviewOf">reviewOf</a>, </li>
+              <li><a href="#section">section</a>, </li>
+              <li><a href="#shortDescription">shortDescription</a>, </li>
+              <li><a href="#shortTitle">shortTitle</a>, </li>
+              <li><a href="#status">status</a>, </li>
+              <li><a href="#transcriptOf">transcriptOf</a>, </li>
+              <li><a href="#translationOf">translationOf</a>, </li>
+              <li><a href="#volume">volume</a></li>
+              </ul>
+          </div>
+          <div>
+            <strong>Range of</strong>
+            <ul class="inline">
+              <li><a href="#citedBy">citedBy</a>, </li>
+              <li><a href="#cites">cites</a>, </li>
+              <li><a href="#presents">presents</a>, </li>
+              <li><a href="#reproducedIn">reproducedIn</a>, </li>
+              <li><a href="#translationOf">translationOf</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Article">Article</a>
-            <a href="#AudioDocument">AudioDocument</a>
-            <a href="#AudioVisualDocument">AudioVisualDocument</a>
-            <a href="#Book">Book</a>
-            <a href="#DocumentPart">DocumentPart</a>
-            <a href="#CollectedDocument">CollectedDocument</a>
-            <a href="#LegalDocument">LegalDocument</a>
-            <a href="#PersonalCommunicationDocument">PersonalCommunicationDocument</a>
-            <a href="#Image">Image</a>
-            <a href="#Manual">Manual</a>
-            <a href="#Manuscript">Manuscript</a>
-            <a href="#Note">Note</a>
-            <a href="#Patent">Patent</a>
-            <a href="#ReferenceSource">ReferenceSource</a>
-            <a href="#Report">Report</a>
-            <a href="#Slideshow">Slideshow</a>
-            <a href="#Specification">Specification</a>
-            <a href="#Thesis">Thesis</a>
-            <a href="#Webpage">Webpage</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Article">Article</a>, </li><li><a href="#AudioDocument">AudioDocument</a>, </li><li><a href="#AudioVisualDocument">AudioVisualDocument</a>, </li><li><a href="#Book">Book</a>, </li><li><a href="#DocumentPart">DocumentPart</a>, </li><li><a href="#CollectedDocument">CollectedDocument</a>, </li><li><a href="#LegalDocument">LegalDocument</a>, </li><li><a href="#PersonalCommunicationDocument">PersonalCommunicationDocument</a>, </li><li><a href="#Image">Image</a>, </li><li><a href="#Manual">Manual</a>, </li><li><a href="#Manuscript">Manuscript</a>, </li><li><a href="#Note">Note</a>, </li><li><a href="#Patent">Patent</a>, </li><li><a href="#ReferenceSource">ReferenceSource</a>, </li><li><a href="#Report">Report</a>, </li><li><a href="#Slideshow">Slideshow</a>, </li><li><a href="#Specification">Specification</a>, </li><li><a href="#Thesis">Thesis</a>, </li><li><a href="#Webpage">Webpage</a></li>
+            </ul>
+          </div>
           <hr />
-          <p>
-            <strong>Equivalent classes:</strong>
-            <a href="foaf:Document">foaf:Document</a>
-            </p>
+            <div>
+              <strong>Equivalent classes</strong>
+              <ul class="inline">
+                <li><a href="http://xmlns.com/foaf/0.1/Document">foaf:Document</a></li>
+                </ul>
+            </div>
           </aside>
       </article>
     <article id="AudioDocument">
@@ -330,18 +935,19 @@ sources.</p>
             Class:
             <a href="#AudioDocument">AudioDocument</a>
           </h3>
-          <p>
-            <strong>audio document</strong> &mdash;
-            <span>An audio document; aka record.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/AudioDocument">http://purl.org/ontology/bibo/AudioDocument</a></code>
+          </div>
+          <p><em>audio document</em></p>
+          <p>An audio document; aka record.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -351,27 +957,32 @@ sources.</p>
             Class:
             <a href="#AudioVisualDocument">AudioVisualDocument</a>
           </h3>
-          <p>
-            <strong>audio-visual document</strong> &mdash;
-            <span>An audio-visual document; film, video, and so forth.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#director">director</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/AudioVisualDocument">http://purl.org/ontology/bibo/AudioVisualDocument</a></code>
+          </div>
+          <p><em>audio-visual document</em></p>
+          <p>An audio-visual document; film, video, and so forth.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#director">director</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Film">Film</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Film">Film</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Bill">
@@ -380,18 +991,19 @@ sources.</p>
             Class:
             <a href="#Bill">Bill</a>
           </h3>
-          <p>
-            <strong>Bill</strong> &mdash;
-            <span>Draft legislation presented for discussion to a legal body.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Bill">http://purl.org/ontology/bibo/Bill</a></code>
+          </div>
+          <p><em>Bill</em></p>
+          <p>Draft legislation presented for discussion to a legal body.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Legislation">Legislation</a>
-    
             </p>
           </aside>
       </article>
@@ -401,25 +1013,27 @@ sources.</p>
             Class:
             <a href="#Legislation">Legislation</a>
           </h3>
-          <p>
-            <strong>Legislation</strong> &mdash;
-            <span>A legal document proposing or enacting a law or a group of laws.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Legislation">http://purl.org/ontology/bibo/Legislation</a></code>
+          </div>
+          <p><em>Legislation</em></p>
+          <p>A legal document proposing or enacting a law or a group of laws.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#LegalDocument">LegalDocument</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Bill">Bill</a>
-            <a href="#Statute">Statute</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Bill">Bill</a>, </li><li><a href="#Statute">Statute</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Book">
@@ -428,23 +1042,26 @@ sources.</p>
             Class:
             <a href="#Book">Book</a>
           </h3>
-          <p>
-            <strong>Book</strong> &mdash;
-            <span>A written or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Book">http://purl.org/ontology/bibo/Book</a></code>
+          </div>
+          <p><em>Book</em></p>
+          <p>A written or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Proceedings">Proceedings</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Proceedings">Proceedings</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="BookSection">
@@ -453,28 +1070,33 @@ sources.</p>
             Class:
             <a href="#BookSection">BookSection</a>
           </h3>
-          <p>
-            <strong>Book Section</strong> &mdash;
-            <span>A section of a book.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#chapter">chapter</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/BookSection">http://purl.org/ontology/bibo/BookSection</a></code>
+          </div>
+          <p><em>Book Section</em></p>
+          <p>A section of a book.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#chapter">chapter</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#DocumentPart">DocumentPart</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Chapter">Chapter</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Chapter">Chapter</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="DocumentPart">
@@ -483,29 +1105,32 @@ sources.</p>
             Class:
             <a href="#DocumentPart">DocumentPart</a>
           </h3>
-          <p>
-            <strong>document part</strong> &mdash;
-            <span>a distinct part of a larger document or collected document.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/DocumentPart">http://purl.org/ontology/bibo/DocumentPart</a></code>
+          </div>
+          <p><em>document part</em></p>
+          <p>a distinct part of a larger document or collected document.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
-            Restriction on
-      <a href="dc:isPartOf">dc:isPartOf</a>
-      
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/isPartOf">dc:isPartOf</a>
+      at most 1
+      </span>
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#BookSection">BookSection</a>
-            <a href="#Excerpt">Excerpt</a>
-            <a href="#Slide">Slide</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#BookSection">BookSection</a>, </li><li><a href="#Excerpt">Excerpt</a>, </li><li><a href="#Slide">Slide</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Brief">
@@ -514,19 +1139,20 @@ sources.</p>
             Class:
             <a href="#Brief">Brief</a>
           </h3>
-          <p>
-            <strong>Brief</strong> &mdash;
-            <span>A written argument submitted to a court.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Brief">http://purl.org/ontology/bibo/Brief</a></code>
+          </div>
+          <p><em>Brief</em></p>
+          <p>A written argument submitted to a court.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#LegalCaseDocument">LegalCaseDocument</a>
-    
             </p>
           </aside>
       </article>
@@ -536,25 +1162,27 @@ sources.</p>
             Class:
             <a href="#LegalCaseDocument">LegalCaseDocument</a>
           </h3>
-          <p>
-            <strong>Legal Case Document</strong> &mdash;
-            <span>A document accompanying a legal case.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/LegalCaseDocument">http://purl.org/ontology/bibo/LegalCaseDocument</a></code>
+          </div>
+          <p><em>Legal Case Document</em></p>
+          <p>A document accompanying a legal case.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#LegalDocument">LegalDocument</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Brief">Brief</a>
-            <a href="#LegalDecision">LegalDecision</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Brief">Brief</a>, </li><li><a href="#LegalDecision">LegalDecision</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Chapter">
@@ -563,19 +1191,20 @@ sources.</p>
             Class:
             <a href="#Chapter">Chapter</a>
           </h3>
-          <p>
-            <strong>Chapter</strong> &mdash;
-            <span>A chapter of a book.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Chapter">http://purl.org/ontology/bibo/Chapter</a></code>
+          </div>
+          <p><em>Chapter</em></p>
+          <p>A chapter of a book.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#BookSection">BookSection</a>
-    
             </p>
           </aside>
       </article>
@@ -585,26 +1214,29 @@ sources.</p>
             Class:
             <a href="#Code">Code</a>
           </h3>
-          <p>
-            <strong>Code</strong> &mdash;
-            <span>A collection of statutes.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Code">http://purl.org/ontology/bibo/Code</a></code>
+          </div>
+          <p><em>Code</em></p>
+          <p>A collection of statutes.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Periodical">Periodical</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Legislation">Legislation</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -614,35 +1246,36 @@ sources.</p>
             Class:
             <a href="#Periodical">Periodical</a>
           </h3>
-          <p>
-            <strong>Periodical</strong> &mdash;
-            <span>A group of related documents issued at regular intervals.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Periodical">http://purl.org/ontology/bibo/Periodical</a></code>
+          </div>
+          <p><em>Periodical</em></p>
+          <p>A group of related documents issued at regular intervals.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Collection">Collection</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Issue">Issue</a>
-    
-      
+      </span>
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Code">Code</a>
-            <a href="#CourtReporter">CourtReporter</a>
-            <a href="#Journal">Journal</a>
-            <a href="#Magazine">Magazine</a>
-            <a href="#Newspaper">Newspaper</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Code">Code</a>, </li><li><a href="#CourtReporter">CourtReporter</a>, </li><li><a href="#Journal">Journal</a>, </li><li><a href="#Magazine">Magazine</a>, </li><li><a href="#Newspaper">Newspaper</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="CollectedDocument">
@@ -651,32 +1284,36 @@ sources.</p>
             Class:
             <a href="#CollectedDocument">CollectedDocument</a>
           </h3>
-          <p>
-            <strong>Collected Document</strong> &mdash;
-            <span>A document that simultaneously contains other documents.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/CollectedDocument">http://purl.org/ontology/bibo/CollectedDocument</a></code>
+          </div>
+          <p><em>Collected Document</em></p>
+          <p>A document that simultaneously contains other documents.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Document">Document</a>
-    
-      
+      </span>
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#EditedBook">EditedBook</a>
-            <a href="#Issue">Issue</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#EditedBook">EditedBook</a>, </li><li><a href="#Issue">Issue</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Collection">
@@ -685,37 +1322,38 @@ sources.</p>
             Class:
             <a href="#Collection">Collection</a>
           </h3>
-          <p>
-            <strong>Collection</strong> &mdash;
-            <span>A collection of Documents or Collections</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#eissn">eissn</a>
-            <a href="#issn">issn</a>
-            <a href="#numVolumes">numVolumes</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Collection">http://purl.org/ontology/bibo/Collection</a></code>
+          </div>
+          <p><em>Collection</em></p>
+          <p>A collection of Documents or Collections</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#eissn">eissn</a>, </li>
+              <li><a href="#issn">issn</a>, </li>
+              <li><a href="#numVolumes">numVolumes</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      to values of type <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
-      
+            <strong>Baseclass</strong>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      to values of type <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
+      </span>
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Periodical">Periodical</a>
-            <a href="#MultiVolumeBook">MultiVolumeBook</a>
-            <a href="#Series">Series</a>
-            <a href="#Website">Website</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Periodical">Periodical</a>, </li><li><a href="#MultiVolumeBook">MultiVolumeBook</a>, </li><li><a href="#Series">Series</a>, </li><li><a href="#Website">Website</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Conference">
@@ -724,18 +1362,19 @@ sources.</p>
             Class:
             <a href="#Conference">Conference</a>
           </h3>
-          <p>
-            <strong>Conference</strong> &mdash;
-            <span>A meeting for consultation or discussion.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Conference">http://purl.org/ontology/bibo/Conference</a></code>
+          </div>
+          <p><em>Conference</em></p>
+          <p>A meeting for consultation or discussion.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#Event">http://purl.org/NET/c4dm/event.owl#Event</a>
-    
+            <strong>Baseclass</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#Event">event:Event</a>
             </p>
           </aside>
       </article>
@@ -745,26 +1384,29 @@ sources.</p>
             Class:
             <a href="#CourtReporter">CourtReporter</a>
           </h3>
-          <p>
-            <strong>Court Reporter</strong> &mdash;
-            <span>A collection of legal cases.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/CourtReporter">http://purl.org/ontology/bibo/CourtReporter</a></code>
+          </div>
+          <p><em>Court Reporter</em></p>
+          <p>A collection of legal cases.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Periodical">Periodical</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#LegalDocument">LegalDocument</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -774,29 +1416,33 @@ sources.</p>
             Class:
             <a href="#LegalDocument">LegalDocument</a>
           </h3>
-          <p>
-            <strong>Legal Document</strong> &mdash;
-            <span>A legal document; for example, a court decision, a brief, and so forth.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#argued">argued</a>
-            <a href="#court">court</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/LegalDocument">http://purl.org/ontology/bibo/LegalDocument</a></code>
+          </div>
+          <p><em>Legal Document</em></p>
+          <p>A legal document; for example, a court decision, a brief, and so forth.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#argued">argued</a>, </li>
+              <li><a href="#court">court</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Legislation">Legislation</a>
-            <a href="#LegalCaseDocument">LegalCaseDocument</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Legislation">Legislation</a>, </li><li><a href="#LegalCaseDocument">LegalCaseDocument</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="DocumentStatus">
@@ -805,14 +1451,18 @@ sources.</p>
             Class:
             <a href="#DocumentStatus">DocumentStatus</a>
           </h3>
-          <p>
-            <strong>Document Status</strong> &mdash;
-            <span>The status of the publication of a document.</span>
-          </p>
-          <p>
-            <strong>Linked to using:</strong>
-            <a href="#status">status</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/DocumentStatus">http://purl.org/ontology/bibo/DocumentStatus</a></code>
+          </div>
+          <p><em>Document Status</em></p>
+          <p>The status of the publication of a document.</p>
+          <div>
+            <strong>Range of</strong>
+            <ul class="inline">
+              <li><a href="#status">status</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
@@ -825,18 +1475,19 @@ sources.</p>
             Class:
             <a href="#EditedBook">EditedBook</a>
           </h3>
-          <p>
-            <strong>Edited Book</strong> &mdash;
-            <span>An edited book.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/EditedBook">http://purl.org/ontology/bibo/EditedBook</a></code>
+          </div>
+          <p><em>Edited Book</em></p>
+          <p>An edited book.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#CollectedDocument">CollectedDocument</a>
-    
             </p>
           </aside>
       </article>
@@ -846,18 +1497,19 @@ sources.</p>
             Class:
             <a href="#Email">Email</a>
           </h3>
-          <p>
-            <strong>EMail</strong> &mdash;
-            <span>A written communication addressed to a person or organization and transmitted electronically.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Email">http://purl.org/ontology/bibo/Email</a></code>
+          </div>
+          <p><em>EMail</em></p>
+          <p>A written communication addressed to a person or organization and transmitted electronically.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#PersonalCommunicationDocument">PersonalCommunicationDocument</a>
-    
             </p>
           </aside>
       </article>
@@ -867,28 +1519,32 @@ sources.</p>
             Class:
             <a href="#PersonalCommunicationDocument">PersonalCommunicationDocument</a>
           </h3>
-          <p>
-            <strong>Personal Communication Document</strong> &mdash;
-            <span>A personal communication manifested in some document.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#recipient">recipient</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/PersonalCommunicationDocument">http://purl.org/ontology/bibo/PersonalCommunicationDocument</a></code>
+          </div>
+          <p><em>Personal Communication Document</em></p>
+          <p>A personal communication manifested in some document.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#recipient">recipient</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Email">Email</a>
-            <a href="#Letter">Letter</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Email">Email</a>, </li><li><a href="#Letter">Letter</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Event">
@@ -897,14 +1553,23 @@ sources.</p>
             Class:
             <a href="#Event">Event</a>
           </h3>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#presents">presents</a>
-            </p>
-          <p>
-            <strong>Linked to using:</strong>
-            <a href="#presentedAt">presentedAt</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Event">http://purl.org/ontology/bibo/Event</a></code>
+          </div>
+          <p><em>Event</em></p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#presents">presents</a></li>
+              </ul>
+          </div>
+          <div>
+            <strong>Range of</strong>
+            <ul class="inline">
+              <li><a href="#presentedAt">presentedAt</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
@@ -917,23 +1582,26 @@ sources.</p>
             Class:
             <a href="#Excerpt">Excerpt</a>
           </h3>
-          <p>
-            <strong>Excerpt</strong> &mdash;
-            <span>A passage selected from a larger work.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Excerpt">http://purl.org/ontology/bibo/Excerpt</a></code>
+          </div>
+          <p><em>Excerpt</em></p>
+          <p>A passage selected from a larger work.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#DocumentPart">DocumentPart</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Quote">Quote</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Quote">Quote</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Film">
@@ -942,18 +1610,19 @@ sources.</p>
             Class:
             <a href="#Film">Film</a>
           </h3>
-          <p>
-            <strong>Film</strong> &mdash;
-            <span>aka movie.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Film">http://purl.org/ontology/bibo/Film</a></code>
+          </div>
+          <p><em>Film</em></p>
+          <p>aka movie.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#AudioVisualDocument">AudioVisualDocument</a>
-    
             </p>
           </aside>
       </article>
@@ -963,18 +1632,19 @@ sources.</p>
             Class:
             <a href="#Hearing">Hearing</a>
           </h3>
-          <p>
-            <strong>Hearing</strong> &mdash;
-            <span>An instance or a session in which testimony and arguments are presented, esp. before an official, as a judge in a lawsuit.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Hearing">http://purl.org/ontology/bibo/Hearing</a></code>
+          </div>
+          <p><em>Hearing</em></p>
+          <p>An instance or a session in which testimony and arguments are presented, esp. before an official, as a judge in a lawsuit.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#Event">http://purl.org/NET/c4dm/event.owl#Event</a>
-    
+            <strong>Baseclass</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#Event">event:Event</a>
             </p>
           </aside>
       </article>
@@ -984,28 +1654,33 @@ sources.</p>
             Class:
             <a href="#Image">Image</a>
           </h3>
-          <p>
-            <strong>Image</strong> &mdash;
-            <span>A document that presents visual or diagrammatic information.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Image">http://purl.org/ontology/bibo/Image</a></code>
+          </div>
+          <p><em>Image</em></p>
+          <p>A document that presents visual or diagrammatic information.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Map">Map</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Map">Map</a></li>
+            </ul>
+          </div>
           <hr />
-          <p>
-            <strong>Equivalent classes:</strong>
-            <a href="foaf:Image">foaf:Image</a>
-            </p>
+            <div>
+              <strong>Equivalent classes</strong>
+              <ul class="inline">
+                <li><a href="http://xmlns.com/foaf/0.1/Image">foaf:Image</a></li>
+                </ul>
+            </div>
           </aside>
       </article>
     <article id="Interview">
@@ -1014,18 +1689,19 @@ sources.</p>
             Class:
             <a href="#Interview">Interview</a>
           </h3>
-          <p>
-            <strong>Interview</strong> &mdash;
-            <span>A formalized discussion between two or more people.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Interview">http://purl.org/ontology/bibo/Interview</a></code>
+          </div>
+          <p><em>Interview</em></p>
+          <p>A formalized discussion between two or more people.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#Event">http://purl.org/NET/c4dm/event.owl#Event</a>
-    
+            <strong>Baseclass</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#Event">event:Event</a>
             </p>
           </aside>
       </article>
@@ -1035,30 +1711,35 @@ sources.</p>
             Class:
             <a href="#Issue">Issue</a>
           </h3>
-          <p>
-            <strong>Issue</strong> &mdash;
-            <span>something that is printed or published and distributed, esp. a given number of a periodical</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#issue">issue</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Issue">http://purl.org/ontology/bibo/Issue</a></code>
+          </div>
+          <p><em>Issue</em></p>
+          <p>something that is printed or published and distributed, esp. a given number of a periodical</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#issue">issue</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#CollectedDocument">CollectedDocument</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Article">Article</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -1068,26 +1749,29 @@ sources.</p>
             Class:
             <a href="#Journal">Journal</a>
           </h3>
-          <p>
-            <strong>Journal</strong> &mdash;
-            <span>A periodical of scholarly journal Articles.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Journal">http://purl.org/ontology/bibo/Journal</a></code>
+          </div>
+          <p><em>Journal</em></p>
+          <p>A periodical of scholarly journal Articles.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Periodical">Periodical</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Issue">Issue</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -1097,31 +1781,36 @@ sources.</p>
             Class:
             <a href="#LegalDecision">LegalDecision</a>
           </h3>
-          <p>
-            <strong>Decision</strong> &mdash;
-            <span>A document containing an authoritative determination (as a decree or judgment) made after consideration of facts or law.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#affirmedBy">affirmedBy</a>
-            <a href="#subsequentLegalDecision">subsequentLegalDecision</a>
-            <a href="#reversedBy">reversedBy</a>
-            </p>
-          <p>
-            <strong>Linked to using:</strong>
-            <a href="#affirmedBy">affirmedBy</a>
-            <a href="#subsequentLegalDecision">subsequentLegalDecision</a>
-            <a href="#reversedBy">reversedBy</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/LegalDecision">http://purl.org/ontology/bibo/LegalDecision</a></code>
+          </div>
+          <p><em>Decision</em></p>
+          <p>A document containing an authoritative determination (as a decree or judgment) made after consideration of facts or law.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#affirmedBy">affirmedBy</a>, </li>
+              <li><a href="#subsequentLegalDecision">subsequentLegalDecision</a>, </li>
+              <li><a href="#reversedBy">reversedBy</a></li>
+              </ul>
+          </div>
+          <div>
+            <strong>Range of</strong>
+            <ul class="inline">
+              <li><a href="#affirmedBy">affirmedBy</a>, </li>
+              <li><a href="#subsequentLegalDecision">subsequentLegalDecision</a>, </li>
+              <li><a href="#reversedBy">reversedBy</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#LegalCaseDocument">LegalCaseDocument</a>
-    
             </p>
           </aside>
       </article>
@@ -1131,18 +1820,19 @@ sources.</p>
             Class:
             <a href="#Letter">Letter</a>
           </h3>
-          <p>
-            <strong>Letter</strong> &mdash;
-            <span>A written or printed communication addressed to a person or organization and usually transmitted by mail.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Letter">http://purl.org/ontology/bibo/Letter</a></code>
+          </div>
+          <p><em>Letter</em></p>
+          <p>A written or printed communication addressed to a person or organization and usually transmitted by mail.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#PersonalCommunicationDocument">PersonalCommunicationDocument</a>
-    
             </p>
           </aside>
       </article>
@@ -1152,26 +1842,29 @@ sources.</p>
             Class:
             <a href="#Magazine">Magazine</a>
           </h3>
-          <p>
-            <strong>Magazine</strong> &mdash;
-            <span>A periodical of magazine Articles. A magazine is a publication that is issued periodically, usually bound in a paper cover, and typically contains essays, stories, poems, etc., by many writers, and often photographs and drawings, frequently specializing in a particular subject or area, as hobbies, news, or sports.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Magazine">http://purl.org/ontology/bibo/Magazine</a></code>
+          </div>
+          <p><em>Magazine</em></p>
+          <p>A periodical of magazine Articles. A magazine is a publication that is issued periodically, usually bound in a paper cover, and typically contains essays, stories, poems, etc., by many writers, and often photographs and drawings, frequently specializing in a particular subject or area, as hobbies, news, or sports.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Periodical">Periodical</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Issue">Issue</a>
-    
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
             </p>
           </aside>
       </article>
@@ -1181,19 +1874,20 @@ sources.</p>
             Class:
             <a href="#Manual">Manual</a>
           </h3>
-          <p>
-            <strong>Manual</strong> &mdash;
-            <span>A small reference book, especially one giving instructions.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Manual">http://purl.org/ontology/bibo/Manual</a></code>
+          </div>
+          <p><em>Manual</em></p>
+          <p>A small reference book, especially one giving instructions.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1203,18 +1897,19 @@ sources.</p>
             Class:
             <a href="#Manuscript">Manuscript</a>
           </h3>
-          <p>
-            <strong>Manuscript</strong> &mdash;
-            <span>An unpublished Document, which may also be submitted to a publisher for publication.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Manuscript">http://purl.org/ontology/bibo/Manuscript</a></code>
+          </div>
+          <p><em>Manuscript</em></p>
+          <p>An unpublished Document, which may also be submitted to a publisher for publication.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1224,19 +1919,20 @@ sources.</p>
             Class:
             <a href="#Map">Map</a>
           </h3>
-          <p>
-            <strong>Map</strong> &mdash;
-            <span>A graphical depiction of geographic features.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Map">http://purl.org/ontology/bibo/Map</a></code>
+          </div>
+          <p><em>Map</em></p>
+          <p>A graphical depiction of geographic features.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Image">Image</a>
-    
             </p>
           </aside>
       </article>
@@ -1246,23 +1942,24 @@ sources.</p>
             Class:
             <a href="#MultiVolumeBook">MultiVolumeBook</a>
           </h3>
-          <p>
-            <strong>Multivolume Book</strong> &mdash;
-            <span>A loose, thematic, collection of Documents, often Books.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/MultiVolumeBook">http://purl.org/ontology/bibo/MultiVolumeBook</a></code>
+          </div>
+          <p><em>Multivolume Book</em></p>
+          <p>A loose, thematic, collection of Documents, often Books.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Collection">Collection</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Book">Book</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -1272,26 +1969,29 @@ sources.</p>
             Class:
             <a href="#Newspaper">Newspaper</a>
           </h3>
-          <p>
-            <strong>Newspaper</strong> &mdash;
-            <span>A periodical of documents, usually issued daily or weekly, containing current news, editorials, feature articles, and usually advertising.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Newspaper">http://purl.org/ontology/bibo/Newspaper</a></code>
+          </div>
+          <p><em>Newspaper</em></p>
+          <p>A periodical of documents, usually issued daily or weekly, containing current news, editorials, feature articles, and usually advertising.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Periodical">Periodical</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Issue">Issue</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -1301,22 +2001,25 @@ sources.</p>
             Class:
             <a href="#Note">Note</a>
           </h3>
-          <p>
-            <strong>Note</strong> &mdash;
-            <span>Notes or annotations about a resource.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#annotates">annotates</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Note">http://purl.org/ontology/bibo/Note</a></code>
+          </div>
+          <p><em>Note</em></p>
+          <p>Notes or annotations about a resource.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#annotates">annotates</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1326,18 +2029,19 @@ sources.</p>
             Class:
             <a href="#Patent">Patent</a>
           </h3>
-          <p>
-            <strong>Patent</strong> &mdash;
-            <span>A document describing the exclusive right granted by a government to an inventor to manufacture, use, or sell an invention for a certain number of years.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Patent">http://purl.org/ontology/bibo/Patent</a></code>
+          </div>
+          <p><em>Patent</em></p>
+          <p>A document describing the exclusive right granted by a government to an inventor to manufacture, use, or sell an invention for a certain number of years.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1347,23 +2051,26 @@ sources.</p>
             Class:
             <a href="#Performance">Performance</a>
           </h3>
-          <p>
-            <strong>Performance</strong> &mdash;
-            <span>A public performance.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#performer">performer</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Performance">http://purl.org/ontology/bibo/Performance</a></code>
+          </div>
+          <p><em>Performance</em></p>
+          <p>A public performance.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#performer">performer</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#Event">http://purl.org/NET/c4dm/event.owl#Event</a>
-    
+            <strong>Baseclass</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#Event">event:Event</a>
             </p>
           </aside>
       </article>
@@ -1373,18 +2080,19 @@ sources.</p>
             Class:
             <a href="#PersonalCommunication">PersonalCommunication</a>
           </h3>
-          <p>
-            <strong>Personal Communication</strong> &mdash;
-            <span>A communication between an agent and one or more specific recipients.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/PersonalCommunication">http://purl.org/ontology/bibo/PersonalCommunication</a></code>
+          </div>
+          <p><em>Personal Communication</em></p>
+          <p>A communication between an agent and one or more specific recipients.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#Event">http://purl.org/NET/c4dm/event.owl#Event</a>
-    
+            <strong>Baseclass</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#Event">event:Event</a>
             </p>
           </aside>
       </article>
@@ -1394,19 +2102,20 @@ sources.</p>
             Class:
             <a href="#Proceedings">Proceedings</a>
           </h3>
-          <p>
-            <strong>Proceedings</strong> &mdash;
-            <span>A compilation of documents published from an event, such as a conference.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Proceedings">http://purl.org/ontology/bibo/Proceedings</a></code>
+          </div>
+          <p><em>Proceedings</em></p>
+          <p>A compilation of documents published from an event, such as a conference.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Book">Book</a>
-    
             </p>
           </aside>
       </article>
@@ -1416,18 +2125,19 @@ sources.</p>
             Class:
             <a href="#Quote">Quote</a>
           </h3>
-          <p>
-            <strong>Quote</strong> &mdash;
-            <span>An excerpted collection of words.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Quote">http://purl.org/ontology/bibo/Quote</a></code>
+          </div>
+          <p><em>Quote</em></p>
+          <p>An excerpted collection of words.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Excerpt">Excerpt</a>
-    
             </p>
           </aside>
       </article>
@@ -1437,19 +2147,20 @@ sources.</p>
             Class:
             <a href="#ReferenceSource">ReferenceSource</a>
           </h3>
-          <p>
-            <strong>Reference Source</strong> &mdash;
-            <span>A document that presents authoritative reference information, such as a dictionary or encylopedia .</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/ReferenceSource">http://purl.org/ontology/bibo/ReferenceSource</a></code>
+          </div>
+          <p><em>Reference Source</em></p>
+          <p>A document that presents authoritative reference information, such as a dictionary or encylopedia .</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1459,18 +2170,19 @@ sources.</p>
             Class:
             <a href="#Report">Report</a>
           </h3>
-          <p>
-            <strong>Report</strong> &mdash;
-            <span>A document describing an account or statement describing in detail an event, situation, or the like, usually as the result of observation, inquiry, etc..</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Report">http://purl.org/ontology/bibo/Report</a></code>
+          </div>
+          <p><em>Report</em></p>
+          <p>A document describing an account or statement describing in detail an event, situation, or the like, usually as the result of observation, inquiry, etc..</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1480,23 +2192,24 @@ sources.</p>
             Class:
             <a href="#Series">Series</a>
           </h3>
-          <p>
-            <strong>Series</strong> &mdash;
-            <span>A loose, thematic, collection of Documents, often Books.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Series">http://purl.org/ontology/bibo/Series</a></code>
+          </div>
+          <p><em>Series</em></p>
+          <p>A loose, thematic, collection of Documents, often Books.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Collection">Collection</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Document">Document</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -1506,19 +2219,20 @@ sources.</p>
             Class:
             <a href="#Slide">Slide</a>
           </h3>
-          <p>
-            <strong>Slide</strong> &mdash;
-            <span>A slide in a slideshow</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Slide">http://purl.org/ontology/bibo/Slide</a></code>
+          </div>
+          <p><em>Slide</em></p>
+          <p>A slide in a slideshow</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#DocumentPart">DocumentPart</a>
-    
             </p>
           </aside>
       </article>
@@ -1528,23 +2242,24 @@ sources.</p>
             Class:
             <a href="#Slideshow">Slideshow</a>
           </h3>
-          <p>
-            <strong>Slideshow</strong> &mdash;
-            <span>A presentation of a series of slides, usually presented in front of an audience with written text and images.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Slideshow">http://purl.org/ontology/bibo/Slideshow</a></code>
+          </div>
+          <p><em>Slideshow</em></p>
+          <p>A presentation of a series of slides, usually presented in front of an audience with written text and images.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Slide">Slide</a>
-    
-      
+      </span>
             </p>
           </aside>
       </article>
@@ -1554,24 +2269,27 @@ sources.</p>
             Class:
             <a href="#Specification">Specification</a>
           </h3>
-          <p>
-            <strong>Specification</strong> &mdash;
-            <span>A document describing a specification.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Specification">http://purl.org/ontology/bibo/Specification</a></code>
+          </div>
+          <p><em>Specification</em></p>
+          <p>A document describing a specification.</p>
           </main>
 
         <aside>
           <p> <small><em>[testing]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
-          <p>
-            <strong>Subclasses:</strong>
-            <a href="#Standard">Standard</a>
-            </p>
+          <div>
+            <strong>Subclasses</strong>
+            <ul class="inline">
+              <li><a href="#Standard">Standard</a></li>
+            </ul>
+          </div>
           </aside>
       </article>
     <article id="Standard">
@@ -1580,18 +2298,19 @@ sources.</p>
             Class:
             <a href="#Standard">Standard</a>
           </h3>
-          <p>
-            <strong>Standard</strong> &mdash;
-            <span>A document describing a standard: a specification organized through a standards body.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Standard">http://purl.org/ontology/bibo/Standard</a></code>
+          </div>
+          <p><em>Standard</em></p>
+          <p>A document describing a standard: a specification organized through a standards body.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Specification">Specification</a>
-    
             </p>
           </aside>
       </article>
@@ -1601,18 +2320,19 @@ sources.</p>
             Class:
             <a href="#Statute">Statute</a>
           </h3>
-          <p>
-            <strong>Statute</strong> &mdash;
-            <span>A bill enacted into law.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Statute">http://purl.org/ontology/bibo/Statute</a></code>
+          </div>
+          <p><em>Statute</em></p>
+          <p>A bill enacted into law.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Legislation">Legislation</a>
-    
             </p>
           </aside>
       </article>
@@ -1622,22 +2342,25 @@ sources.</p>
             Class:
             <a href="#Thesis">Thesis</a>
           </h3>
-          <p>
-            <strong>Thesis</strong> &mdash;
-            <span>A document created to summarize research findings associated with the completion of an academic degree.</span>
-          </p>
-          <p>
-            <strong>Described using:</strong>
-            <a href="#degree">degree</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Thesis">http://purl.org/ontology/bibo/Thesis</a></code>
+          </div>
+          <p><em>Thesis</em></p>
+          <p>A document created to summarize research findings associated with the completion of an academic degree.</p>
+          <div>
+            <strong>Domain of</strong>
+            <ul class="inline">
+              <li><a href="#degree">degree</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1647,14 +2370,18 @@ sources.</p>
             Class:
             <a href="#ThesisDegree">ThesisDegree</a>
           </h3>
-          <p>
-            <strong>Thesis degree</strong> &mdash;
-            <span>The academic degree of a Thesis</span>
-          </p>
-          <p>
-            <strong>Linked to using:</strong>
-            <a href="#degree">degree</a>
-            </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/ThesisDegree">http://purl.org/ontology/bibo/ThesisDegree</a></code>
+          </div>
+          <p><em>Thesis degree</em></p>
+          <p>The academic degree of a Thesis</p>
+          <div>
+            <strong>Range of</strong>
+            <ul class="inline">
+              <li><a href="#degree">degree</a></li>
+              </ul>
+          </div>
           </main>
 
         <aside>
@@ -1667,19 +2394,20 @@ sources.</p>
             Class:
             <a href="#Webpage">Webpage</a>
           </h3>
-          <p>
-            <strong>Webpage</strong> &mdash;
-            <span>A web page is an online document available (at least initially) on the world wide web. A web page is written first and foremost to appear on the web, as distinct from other online resources such as books, manuscripts or audio documents which use the web primarily as a distribution mechanism alongside other more traditional methods such as print.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Webpage">http://purl.org/ontology/bibo/Webpage</a></code>
+          </div>
+          <p><em>Webpage</em></p>
+          <p>A web page is an online document available (at least initially) on the world wide web. A web page is written first and foremost to appear on the web, as distinct from other online resources such as books, manuscripts or audio documents which use the web primarily as a distribution mechanism alongside other more traditional methods such as print.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Document">Document</a>
-    
             </p>
           </aside>
       </article>
@@ -1689,27 +2417,30 @@ sources.</p>
             Class:
             <a href="#Website">Website</a>
           </h3>
-          <p>
-            <strong>Website</strong> &mdash;
-            <span>A group of Webpages accessible on the Web.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Website">http://purl.org/ontology/bibo/Website</a></code>
+          </div>
+          <p><em>Website</em></p>
+          <p>A group of Webpages accessible on the Web.</p>
           </main>
 
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Baseclass:</strong>
+            <strong>Baseclass</strong>
             <a href="#Collection">Collection</a>
-    
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
       to values of type <a href="#Webpage">Webpage</a>
-    
-      
-            Restriction on
-      <a href="dc:hasPart">dc:hasPart</a>
-      
+      </span>
+            <span>
+      a restriction on
+      <a href="http://purl.org/dc/terms/hasPart">dc:hasPart</a>
+      at least 1
+      </span>
             </p>
           </aside>
       </article>
@@ -1719,18 +2450,19 @@ sources.</p>
             Class:
             <a href="#Workshop">Workshop</a>
           </h3>
-          <p>
-            <strong>Workshop</strong> &mdash;
-            <span>A seminar, discussion group, or the like, that emphasizes zxchange of ideas and the demonstration and application of techniques, skills, etc.</span>
-          </p>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/Workshop">http://purl.org/ontology/bibo/Workshop</a></code>
+          </div>
+          <p><em>Workshop</em></p>
+          <p>A seminar, discussion group, or the like, that emphasizes zxchange of ideas and the demonstration and application of techniques, skills, etc.</p>
           </main>
 
         <aside>
           
           <p>
-            <strong>Baseclass:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#Event">http://purl.org/NET/c4dm/event.owl#Event</a>
-    
+            <strong>Baseclass</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#Event">event:Event</a>
             </p>
           </aside>
       </article>
@@ -1744,21 +2476,25 @@ sources.</p>
             Object Property:
             <a href="#affirmedBy">affirmedBy</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/affirmedBy">http://purl.org/ontology/bibo/affirmedBy</a></code>
+          </div>
+          <p><em>affirmed by</em></p>
+          <p>A legal decision that affirms a ruling.</p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#LegalDecision">LegalDecision</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#LegalDecision">LegalDecision</a>
-    
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#subsequentLegalDecision">subsequentLegalDecision</a>
             </p>
           </aside>
@@ -1769,25 +2505,29 @@ sources.</p>
             Object Property:
             <a href="#subsequentLegalDecision">subsequentLegalDecision</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/subsequentLegalDecision">http://purl.org/ontology/bibo/subsequentLegalDecision</a></code>
+          </div>
+          <p><em>subsequent legal decision</em></p>
+          <p>A legal decision on appeal that takes action on a case (affirming it, reversing it, etc.).</p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#LegalDecision">LegalDecision</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#LegalDecision">LegalDecision</a>
-    
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:isReferencedBy">dc:isReferencedBy</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/dc/terms/isReferencedBy">dc:isReferencedBy</a>
             </p>
           <p>
-            <strong>Subproperties:</strong>
+            <strong>Subproperties</strong>
             <a href="#affirmedBy">affirmedBy</a>
             <a href="#reversedBy">reversedBy</a>
             </p>
@@ -1799,26 +2539,26 @@ sources.</p>
             Object Property:
             <a href="#annotates">annotates</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/annotates">http://purl.org/ontology/bibo/annotates</a></code>
+          </div>
+          <p><em>annotates</em></p>
+          <p>Critical or explanatory note for a Document.</p>
           <p>
-            <strong>annotates</strong> &mdash;
-            <span>Critical or explanatory note for a Document.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Note">Note</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Resource">rdfs:Resource</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Resource">rdfs:Resource</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:relation">dc:relation</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/dc/terms/relation">dc:relation</a>
             </p>
           </aside>
       </article>
@@ -1828,27 +2568,25 @@ sources.</p>
             Object Property:
             <a href="#authorList">authorList</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/authorList">http://purl.org/ontology/bibo/authorList</a></code>
+          </div>
+          <p><em>list of authors</em></p>
+          <p>An ordered list of authors. Normally, this list is seen as a priority list that order authors by importance.</p>
           <p>
-            <strong>list of authors</strong> &mdash;
-            <span>An ordered list of authors. Normally, this list is seen as a priority list that order authors by importance.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <span>union of</span>
-      <a href="rdf:List">rdf:List</a>, 
-      <a href="rdf:Seq">rdf:Seq</a>
-      
+            <strong>Range</strong>
+            <span>union of</span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#List">rdf:List</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq">rdf:Seq</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#contributorList">contributorList</a>
             </p>
           </aside>
@@ -1859,27 +2597,25 @@ sources.</p>
             Object Property:
             <a href="#contributorList">contributorList</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/contributorList">http://purl.org/ontology/bibo/contributorList</a></code>
+          </div>
+          <p><em>list of contributors</em></p>
+          <p>An ordered list of contributors. Normally, this list is seen as a priority list that order contributors by importance.</p>
           <p>
-            <strong>list of contributors</strong> &mdash;
-            <span>An ordered list of contributors. Normally, this list is seen as a priority list that order contributors by importance.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <span>union of</span>
-      <a href="rdf:List">rdf:List</a>, 
-      <a href="rdf:Seq">rdf:Seq</a>
-      
+            <strong>Range</strong>
+            <span>union of</span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#List">rdf:List</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq">rdf:Seq</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Subproperties:</strong>
+            <strong>Subproperties</strong>
             <a href="#authorList">authorList</a>
             <a href="#editorList">editorList</a>
             </p>
@@ -1891,25 +2627,25 @@ sources.</p>
             Object Property:
             <a href="#citedBy">citedBy</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/citedBy">http://purl.org/ontology/bibo/citedBy</a></code>
+          </div>
+          <p><em>cited by</em></p>
+          <p>Relates a document to another document that cites the
+first document.</p>
           <p>
-            <strong>cited by</strong> &mdash;
-            <span>Relates a document to another document that cites the
-first document.</span>
+            <strong>Domain</strong>
+            <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Range</strong>
             <a href="#Document">Document</a>
-    
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="#Document">Document</a>
-    
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           </aside>
       </article>
       <article id="cites">
@@ -1918,29 +2654,29 @@ first document.</span>
             Object Property:
             <a href="#cites">cites</a>
           </h3>
-          <p>
-            <strong>cites</strong> &mdash;
-            <span>Relates a document to another document that is cited
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/cites">http://purl.org/ontology/bibo/cites</a></code>
+          </div>
+          <p><em>cites</em></p>
+          <p>Relates a document to another document that is cited
 by the first document as reference, comment, review, quotation or for
-another purpose.</span>
+another purpose.</p>
+          <p>
+            <strong>Domain</strong>
+            <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Range</strong>
             <a href="#Document">Document</a>
-    
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="#Document">Document</a>
-    
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:references">dc:references</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/dc/terms/references">dc:references</a>
             </p>
           </aside>
       </article>
@@ -1950,24 +2686,24 @@ another purpose.</span>
             Object Property:
             <a href="#court">court</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/court">http://purl.org/ontology/bibo/court</a></code>
+          </div>
+          <p><em>court</em></p>
+          <p>A court associated with a legal document; for example, that which issues a decision.</p>
           <p>
-            <strong>court</strong> &mdash;
-            <span>A court associated with a legal document; for example, that which issues a decision.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#LegalDocument">LegalDocument</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Organization">foaf:Organization</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Organization">foaf:Organization</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           </aside>
       </article>
       <article id="degree">
@@ -1976,24 +2712,24 @@ another purpose.</span>
             Object Property:
             <a href="#degree">degree</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/degree">http://purl.org/ontology/bibo/degree</a></code>
+          </div>
+          <p><em>degree</em></p>
+          <p>The thesis degree.</p>
           <p>
-            <strong>degree</strong> &mdash;
-            <span>The thesis degree.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Thesis">Thesis</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#ThesisDegree">ThesisDegree</a>
-    
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           </aside>
       </article>
       <article id="director">
@@ -2002,21 +2738,25 @@ another purpose.</span>
             Object Property:
             <a href="#director">director</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/director">http://purl.org/ontology/bibo/director</a></code>
+          </div>
+          <p><em>director</em></p>
+          <p>A Film director.</p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#AudioVisualDocument">AudioVisualDocument</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="contributor">contributor</a>
             </p>
           </aside>
@@ -2027,21 +2767,19 @@ another purpose.</span>
             Object Property:
             <a href="#distributor">distributor</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/distributor">http://purl.org/ontology/bibo/distributor</a></code>
+          </div>
+          <p><em>distributor</em></p>
+          <p>Distributor of a document or a collection of documents.</p>
           <p>
-            <strong>distributor</strong> &mdash;
-            <span>Distributor of a document or a collection of documents.</span>
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
@@ -2054,23 +2792,25 @@ another purpose.</span>
             Object Property:
             <a href="#editor">editor</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/editor">http://purl.org/ontology/bibo/editor</a></code>
+          </div>
+          <p><em>editor</em></p>
+          <p>A person having managerial and sometimes policy-making responsibility for the editorial part of a publishing firm or of a newspaper, magazine, or other publication.</p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="contributor">contributor</a>
             </p>
           </aside>
@@ -2081,27 +2821,25 @@ another purpose.</span>
             Object Property:
             <a href="#editorList">editorList</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/editorList">http://purl.org/ontology/bibo/editorList</a></code>
+          </div>
+          <p><em>list of editors</em></p>
+          <p>An ordered list of editors. Normally, this list is seen as a priority list that order editors by importance.</p>
           <p>
-            <strong>list of editors</strong> &mdash;
-            <span>An ordered list of editors. Normally, this list is seen as a priority list that order editors by importance.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <span>union of</span>
-      <a href="rdf:List">rdf:List</a>, 
-      <a href="rdf:Seq">rdf:Seq</a>
-      
+            <strong>Range</strong>
+            <span>union of</span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#List">rdf:List</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#Seq">rdf:Seq</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#contributorList">contributorList</a>
             </p>
           </aside>
@@ -2112,21 +2850,25 @@ another purpose.</span>
             Object Property:
             <a href="#interviewee">interviewee</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/interviewee">http://purl.org/ontology/bibo/interviewee</a></code>
+          </div>
+          <p><em>interviewee</em></p>
+          <p>An agent that is interviewed by another agent.</p>
           <p>
-            <strong>Has domain:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Domain</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="contributor">contributor</a>
             </p>
           </aside>
@@ -2137,21 +2879,25 @@ another purpose.</span>
             Object Property:
             <a href="#interviewer">interviewer</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/interviewer">http://purl.org/ontology/bibo/interviewer</a></code>
+          </div>
+          <p><em>interviewer</em></p>
+          <p>An agent that interview another agent.</p>
           <p>
-            <strong>Has domain:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Domain</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="contributor">contributor</a>
             </p>
           </aside>
@@ -2162,26 +2908,33 @@ another purpose.</span>
             Object Property:
             <a href="#issuer">issuer</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/issuer">http://purl.org/ontology/bibo/issuer</a></code>
+          </div>
+          <p><em>issuer</em></p>
+          <p>An entity responsible for issuing often informally published documents such as press releases, reports, etc.</p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:publisher">dc:publisher</a>
+            <strong>Base properties</strong>
+            <a href="publisher">publisher</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/issue">prism:issue</a>
+              </p>
           </aside>
       </article>
       <article id="organizer">
@@ -2190,24 +2943,24 @@ another purpose.</span>
             Object Property:
             <a href="#organizer">organizer</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/organizer">http://purl.org/ontology/bibo/organizer</a></code>
+          </div>
+          <p><em>organizer</em></p>
+          <p>The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings.</p>
           <p>
-            <strong>organizer</strong> &mdash;
-            <span>The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings.</span>
+            <strong>Domain</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#Event">event:Event</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#Event">http://purl.org/NET/c4dm/event.owl#Event</a>
-    
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           </aside>
       </article>
       <article id="owner">
@@ -2216,26 +2969,24 @@ another purpose.</span>
             Object Property:
             <a href="#owner">owner</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/owner">http://purl.org/ontology/bibo/owner</a></code>
+          </div>
+          <p><em>owner</em></p>
+          <p>Owner of a document or a collection of documents.</p>
           <p>
-            <strong>owner</strong> &mdash;
-            <span>Owner of a document or a collection of documents.</span>
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           </aside>
       </article>
       <article id="performer">
@@ -2244,21 +2995,24 @@ another purpose.</span>
             Object Property:
             <a href="#performer">performer</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/performer">http://purl.org/ontology/bibo/performer</a></code>
+          </div>
+          <p><em>performer</em></p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Performance">Performance</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="contributor">contributor</a>
             </p>
           </aside>
@@ -2269,27 +3023,27 @@ another purpose.</span>
             Object Property:
             <a href="#presentedAt">presentedAt</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/presentedAt">http://purl.org/ontology/bibo/presentedAt</a></code>
+          </div>
+          <p><em>presented at</em></p>
+          <p>Relates a document to an event; for example, a paper to a conference.</p>
           <p>
-            <strong>presented at</strong> &mdash;
-            <span>Relates a document to an event; for example, a paper to a conference.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#Event">Event</a>
-    
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#produced_in">http://purl.org/NET/c4dm/event.owl#produced_in</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#produced_in">event:produced_in</a>
             </p>
           </aside>
       </article>
@@ -2299,27 +3053,27 @@ another purpose.</span>
             Object Property:
             <a href="#presents">presents</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/presents">http://purl.org/ontology/bibo/presents</a></code>
+          </div>
+          <p><em>presents</em></p>
+          <p>Relates an event to associated documents; for example, conference to a paper.</p>
           <p>
-            <strong>presents</strong> &mdash;
-            <span>Relates an event to associated documents; for example, conference to a paper.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Event">Event</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#Document">Document</a>
-    
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
-            <a href="http://purl.org/NET/c4dm/event.owl#product">http://purl.org/NET/c4dm/event.owl#product</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/NET/c4dm/event.owl#product">event:product</a>
             </p>
           </aside>
       </article>
@@ -2329,21 +3083,19 @@ another purpose.</span>
             Object Property:
             <a href="#producer">producer</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/producer">http://purl.org/ontology/bibo/producer</a></code>
+          </div>
+          <p><em>producer</em></p>
+          <p>Producer of a document or a collection of documents.</p>
           <p>
-            <strong>producer</strong> &mdash;
-            <span>Producer of a document or a collection of documents.</span>
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
@@ -2356,15 +3108,19 @@ another purpose.</span>
             Object Property:
             <a href="#recipient">recipient</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/recipient">http://purl.org/ontology/bibo/recipient</a></code>
+          </div>
+          <p><em>recipient</em></p>
+          <p>An agent that receives a communication document.</p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#PersonalCommunicationDocument">PersonalCommunicationDocument</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
@@ -2377,23 +3133,27 @@ another purpose.</span>
             Object Property:
             <a href="#reproducedIn">reproducedIn</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/reproducedIn">http://purl.org/ontology/bibo/reproducedIn</a></code>
+          </div>
+          <p><em>reproduced in</em></p>
+          <p>The resource in which another resource is reproduced.</p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#Document">Document</a>
-    
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:isPartOf">dc:isPartOf</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/dc/terms/isPartOf">dc:isPartOf</a>
             </p>
           </aside>
       </article>
@@ -2403,21 +3163,25 @@ another purpose.</span>
             Object Property:
             <a href="#reversedBy">reversedBy</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/reversedBy">http://purl.org/ontology/bibo/reversedBy</a></code>
+          </div>
+          <p><em>reversed by</em></p>
+          <p>A legal decision that reverses a ruling.</p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#LegalDecision">LegalDecision</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#LegalDecision">LegalDecision</a>
-    
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#subsequentLegalDecision">subsequentLegalDecision</a>
             </p>
           </aside>
@@ -2428,26 +3192,26 @@ another purpose.</span>
             Object Property:
             <a href="#reviewOf">reviewOf</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/reviewOf">http://purl.org/ontology/bibo/reviewOf</a></code>
+          </div>
+          <p><em>review of</em></p>
+          <p>Relates a review document to a reviewed thing (resource, item, etc.).</p>
           <p>
-            <strong>review of</strong> &mdash;
-            <span>Relates a review document to a reviewed thing (resource, item, etc.).</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Resource">rdfs:Resource</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Resource">rdfs:Resource</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:relation">dc:relation</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/dc/terms/relation">dc:relation</a>
             </p>
           </aside>
       </article>
@@ -2457,19 +3221,19 @@ another purpose.</span>
             Object Property:
             <a href="#status">status</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/status">http://purl.org/ontology/bibo/status</a></code>
+          </div>
+          <p><em>status</em></p>
+          <p>The publication status of (typically academic) content.</p>
           <p>
-            <strong>status</strong> &mdash;
-            <span>The publication status of (typically academic) content.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
+            <strong>Range</strong>
             <a href="#DocumentStatus">DocumentStatus</a>
-    
           </p>
           </main>
         <aside>
@@ -2482,27 +3246,27 @@ another purpose.</span>
             Object Property:
             <a href="#transcriptOf">transcriptOf</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/transcriptOf">http://purl.org/ontology/bibo/transcriptOf</a></code>
+          </div>
+          <p><em>transcript of</em></p>
+          <p>Relates a document to some transcribed original.</p>
           <p>
-            <strong>transcript of</strong> &mdash;
-            <span>Relates a document to some transcribed original.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Resource">rdfs:Resource</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Resource">rdfs:Resource</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:relation">dc:relation</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/dc/terms/relation">dc:relation</a>
             </p>
           </aside>
       </article>
@@ -2512,26 +3276,26 @@ another purpose.</span>
             Object Property:
             <a href="#translationOf">translationOf</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/translationOf">http://purl.org/ontology/bibo/translationOf</a></code>
+          </div>
+          <p><em>translation of</em></p>
+          <p>Relates a translated document to the original document.</p>
           <p>
-            <strong>translation of</strong> &mdash;
-            <span>Relates a translated document to the original document.</span>
+            <strong>Domain</strong>
+            <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Range</strong>
             <a href="#Document">Document</a>
-    
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="#Document">Document</a>
-    
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
-            <a href="dc:isVersionOf">dc:isVersionOf</a>
+            <strong>Base properties</strong>
+            <a href="http://purl.org/dc/terms/isVersionOf">dc:isVersionOf</a>
             </p>
           </aside>
       </article>
@@ -2541,23 +3305,25 @@ another purpose.</span>
             Object Property:
             <a href="#translator">translator</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/translator">http://purl.org/ontology/bibo/translator</a></code>
+          </div>
+          <p><em>translator</em></p>
+          <p>A person who translates written document from one language to another.</p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
+            <strong>Range</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="contributor">contributor</a>
             </p>
           </aside>
@@ -2571,15 +3337,19 @@ another purpose.</span>
             Datatype Property:
             <a href="#abstract">abstract</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/abstract">http://purl.org/ontology/bibo/abstract</a></code>
+          </div>
+          <p><em>abstract</em></p>
+          <p>A summary of the resource.</p>
           <p>
-            <strong>Has domain:</strong>
-            <a href="rdfs:Resource">rdfs:Resource</a>
-    
+            <strong>Domain</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Resource">rdfs:Resource</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -2592,24 +3362,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#argued">argued</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/argued">http://purl.org/ontology/bibo/argued</a></code>
+          </div>
+          <p><em>date argued</em></p>
+          <p>The date on which a legal case is argued before a court. Date is of format xsd:date</p>
           <p>
-            <strong>date argued</strong> &mdash;
-            <span>The date on which a legal case is argued before a court. Date is of format xsd:date</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#LegalDocument">LegalDocument</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           </aside>
       </article>
       <article id="asin">
@@ -2618,23 +3388,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#asin">asin</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/asin">http://purl.org/ontology/bibo/asin</a></code>
+          </div>
+          <p><em>ASIN</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -2645,23 +3416,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#identifier">identifier</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/identifier">http://purl.org/ontology/bibo/identifier</a></code>
+          </div>
+          <p><em>identifier</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Subproperties:</strong>
+            <strong>Subproperties</strong>
             <a href="#asin">asin</a>
             <a href="#coden">coden</a>
             <a href="#doi">doi</a>
@@ -2686,28 +3458,33 @@ another purpose.</span>
             Datatype Property:
             <a href="#chapter">chapter</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/chapter">http://purl.org/ontology/bibo/chapter</a></code>
+          </div>
+          <p><em>chapter</em></p>
+          <p>A chapter number</p>
           <p>
-            <strong>chapter</strong> &mdash;
-            <span>A chapter number</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#BookSection">BookSection</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#locator">locator</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/number">prism:number</a>
+              </p>
           </aside>
       </article>
       <article id="locator">
@@ -2716,25 +3493,25 @@ another purpose.</span>
             Datatype Property:
             <a href="#locator">locator</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/locator">http://purl.org/ontology/bibo/locator</a></code>
+          </div>
+          <p><em>locator</em></p>
+          <p>A description (often numeric) that locates an item within a containing document or collection.</p>
           <p>
-            <strong>locator</strong> &mdash;
-            <span>A description (often numeric) that locates an item within a containing document or collection.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Subproperties:</strong>
+            <strong>Subproperties</strong>
             <a href="#chapter">chapter</a>
             <a href="#issue">issue</a>
             <a href="#pageEnd">pageEnd</a>
@@ -2751,23 +3528,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#coden">coden</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/coden">http://purl.org/ontology/bibo/coden</a></code>
+          </div>
+          <p><em>CODEN</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -2778,24 +3556,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#content">content</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/content">http://purl.org/ontology/bibo/content</a></code>
+          </div>
+          <p><em>content</em></p>
+          <p>This property is for a plain-text rendering of the content of a Document. While the plain-text content of an entire document could be described by this property.</p>
           <p>
-            <strong>content</strong> &mdash;
-            <span>This property is for a plain-text rendering of the content of a Document. While the plain-text content of an entire document could be described by this property.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           </aside>
       </article>
       <article id="doi">
@@ -2804,25 +3582,31 @@ another purpose.</span>
             Datatype Property:
             <a href="#doi">doi</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/doi">http://purl.org/ontology/bibo/doi</a></code>
+          </div>
+          <p><em>DOI</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/doi">prism:doi</a>
+              </p>
           </aside>
       </article>
       <article id="eanucc13">
@@ -2831,23 +3615,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#eanucc13">eanucc13</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/eanucc13">http://purl.org/ontology/bibo/eanucc13</a></code>
+          </div>
+          <p><em>EAN/UCC-13</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -2858,23 +3643,28 @@ another purpose.</span>
             Datatype Property:
             <a href="#edition">edition</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/edition">http://purl.org/ontology/bibo/edition</a></code>
+          </div>
+          <p><em>edition</em></p>
+          <p>The name defining a special edition of a document. Normally its a literal value composed of a version number and words.</p>
           <p>
-            <strong>edition</strong> &mdash;
-            <span>The name defining a special edition of a document. Normally its a literal value composed of a version number and words.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/edition">prism:edition</a>
+              </p>
           </aside>
       </article>
       <article id="eissn">
@@ -2883,23 +3673,31 @@ another purpose.</span>
             Datatype Property:
             <a href="#eissn">eissn</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/eissn">http://purl.org/ontology/bibo/eissn</a></code>
+          </div>
+          <p><em>eISSN</em></p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Collection">Collection</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/eIssn">prism:eIssn</a>
+              </p>
           </aside>
       </article>
       <article id="gtin14">
@@ -2908,23 +3706,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#gtin14">gtin14</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/gtin14">http://purl.org/ontology/bibo/gtin14</a></code>
+          </div>
+          <p><em>GTIN-14</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -2935,23 +3734,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#handle">handle</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/handle">http://purl.org/ontology/bibo/handle</a></code>
+          </div>
+          <p><em>handle</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -2962,18 +3762,28 @@ another purpose.</span>
             Datatype Property:
             <a href="#isbn">isbn</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/isbn">http://purl.org/ontology/bibo/isbn</a></code>
+          </div>
+          <p><em>ISBN</em></p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           <p>
-            <strong>Subproperties:</strong>
+            <strong>Subproperties</strong>
             <a href="#isbn10">isbn10</a>
             <a href="#isbn13">isbn13</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/isbn">prism:isbn</a>
+              </p>
           </aside>
       </article>
       <article id="isbn10">
@@ -2982,23 +3792,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#isbn10">isbn10</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/isbn10">http://purl.org/ontology/bibo/isbn10</a></code>
+          </div>
+          <p><em>ISBN-10</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#isbn">isbn</a>
             </p>
           </aside>
@@ -3009,23 +3820,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#isbn13">isbn13</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/isbn13">http://purl.org/ontology/bibo/isbn13</a></code>
+          </div>
+          <p><em>ISBN-13</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#isbn">isbn</a>
             </p>
           </aside>
@@ -3036,23 +3848,31 @@ another purpose.</span>
             Datatype Property:
             <a href="#issn">issn</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/issn">http://purl.org/ontology/bibo/issn</a></code>
+          </div>
+          <p><em>ISSN</em></p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Collection">Collection</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/issn">prism:issn</a>
+              </p>
           </aside>
       </article>
       <article id="issue">
@@ -3061,25 +3881,25 @@ another purpose.</span>
             Datatype Property:
             <a href="#issue">issue</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/issue">http://purl.org/ontology/bibo/issue</a></code>
+          </div>
+          <p><em>issue</em></p>
+          <p>An issue number</p>
           <p>
-            <strong>issue</strong> &mdash;
-            <span>An issue number</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Issue">Issue</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#locator">locator</a>
             </p>
           </aside>
@@ -3090,23 +3910,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#lccn">lccn</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/lccn">http://purl.org/ontology/bibo/lccn</a></code>
+          </div>
+          <p><em>LCCN</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -3117,19 +3938,19 @@ another purpose.</span>
             Datatype Property:
             <a href="#numPages">numPages</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/numPages">http://purl.org/ontology/bibo/numPages</a></code>
+          </div>
+          <p><em>number of pages</em></p>
+          <p>The number of pages contained in a document</p>
           <p>
-            <strong>number of pages</strong> &mdash;
-            <span>The number of pages contained in a document</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -3142,19 +3963,19 @@ another purpose.</span>
             Datatype Property:
             <a href="#numVolumes">numVolumes</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/numVolumes">http://purl.org/ontology/bibo/numVolumes</a></code>
+          </div>
+          <p><em>number of volumes</em></p>
+          <p>The number of volumes contained in a collection of documents (usually a series, periodical, etc.).</p>
           <p>
-            <strong>number of volumes</strong> &mdash;
-            <span>The number of volumes contained in a collection of documents (usually a series, periodical, etc.).</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Collection">Collection</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -3167,19 +3988,19 @@ another purpose.</span>
             Datatype Property:
             <a href="#number">number</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/number">http://purl.org/ontology/bibo/number</a></code>
+          </div>
+          <p><em>number</em></p>
+          <p>A generic item or document number. Not to be confused with issue number.</p>
           <p>
-            <strong>number</strong> &mdash;
-            <span>A generic item or document number. Not to be confused with issue number.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -3192,23 +4013,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#oclcnum">oclcnum</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/oclcnum">http://purl.org/ontology/bibo/oclcnum</a></code>
+          </div>
+          <p><em>OCLC Number</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -3219,27 +4041,32 @@ another purpose.</span>
             Datatype Property:
             <a href="#pageEnd">pageEnd</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/pageEnd">http://purl.org/ontology/bibo/pageEnd</a></code>
+          </div>
+          <p><em>page end</em></p>
+          <p>Ending page number within a continuous page range.</p>
           <p>
-            <strong>page end</strong> &mdash;
-            <span>Ending page number within a continuous page range.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#locator">locator</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/endingPage">prism:endingPage</a>
+              </p>
           </aside>
       </article>
       <article id="pageStart">
@@ -3248,27 +4075,32 @@ another purpose.</span>
             Datatype Property:
             <a href="#pageStart">pageStart</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/pageStart">http://purl.org/ontology/bibo/pageStart</a></code>
+          </div>
+          <p><em>page start</em></p>
+          <p>Starting page number within a continuous page range.</p>
           <p>
-            <strong>page start</strong> &mdash;
-            <span>Starting page number within a continuous page range.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#locator">locator</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/startingPage">prism:startingPage</a>
+              </p>
           </aside>
       </article>
       <article id="pages">
@@ -3277,25 +4109,25 @@ another purpose.</span>
             Datatype Property:
             <a href="#pages">pages</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/pages">http://purl.org/ontology/bibo/pages</a></code>
+          </div>
+          <p><em>pages</em></p>
+          <p>A string of non-contiguous page spans that locate a Document within a Collection. Example: 23-25, 34, 54-56. For continuous page ranges, use the pageStart and pageEnd properties.</p>
           <p>
-            <strong>pages</strong> &mdash;
-            <span>A string of non-contiguous page spans that locate a Document within a Collection. Example: 23-25, 34, 54-56. For continuous page ranges, use the pageStart and pageEnd properties.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#locator">locator</a>
             </p>
           </aside>
@@ -3306,23 +4138,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#pmid">pmid</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/pmid">http://purl.org/ontology/bibo/pmid</a></code>
+          </div>
+          <p><em>PMID</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -3333,19 +4166,19 @@ another purpose.</span>
             Datatype Property:
             <a href="#prefixName">prefixName</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/prefixName">http://purl.org/ontology/bibo/prefixName</a></code>
+          </div>
+          <p><em>prefix name</em></p>
+          <p>The prefix of a name</p>
           <p>
-            <strong>prefix name</strong> &mdash;
-            <span>The prefix of a name</span>
+            <strong>Domain</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -3358,26 +4191,26 @@ another purpose.</span>
             Datatype Property:
             <a href="#section">section</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/section">http://purl.org/ontology/bibo/section</a></code>
+          </div>
+          <p><em>section</em></p>
+          <p>A section number</p>
           <p>
-            <strong>section</strong> &mdash;
-            <span>A section number</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           <p> <small><em>[unstable]</em> </small> </p>
-    
+  
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#locator">locator</a>
             </p>
           </aside>
@@ -3388,15 +4221,18 @@ another purpose.</span>
             Datatype Property:
             <a href="#shortDescription">shortDescription</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/shortDescription">http://purl.org/ontology/bibo/shortDescription</a></code>
+          </div>
+          <p><em>short description</em></p>
           <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -3409,19 +4245,19 @@ another purpose.</span>
             Datatype Property:
             <a href="#shortTitle">shortTitle</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/shortTitle">http://purl.org/ontology/bibo/shortTitle</a></code>
+          </div>
+          <p><em>short title</em></p>
+          <p>The abbreviation of a title.</p>
           <p>
-            <strong>short title</strong> &mdash;
-            <span>The abbreviation of a title.</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -3434,23 +4270,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#sici">sici</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/sici">http://purl.org/ontology/bibo/sici</a></code>
+          </div>
+          <p><em>SICI</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -3461,19 +4298,19 @@ another purpose.</span>
             Datatype Property:
             <a href="#suffixName">suffixName</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/suffixName">http://purl.org/ontology/bibo/suffixName</a></code>
+          </div>
+          <p><em>suffix name</em></p>
+          <p>The suffix of a name</p>
           <p>
-            <strong>suffix name</strong> &mdash;
-            <span>The suffix of a name</span>
+            <strong>Domain</strong>
+            <a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
-            <a href="foaf:Agent">foaf:Agent</a>
-    
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
@@ -3486,23 +4323,24 @@ another purpose.</span>
             Datatype Property:
             <a href="#upc">upc</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/upc">http://purl.org/ontology/bibo/upc</a></code>
+          </div>
+          <p><em>UPC</em></p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -3513,27 +4351,25 @@ another purpose.</span>
             Datatype Property:
             <a href="#uri">uri</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/uri">http://purl.org/ontology/bibo/uri</a></code>
+          </div>
+          <p><em>uri</em></p>
+          <p>Universal Resource Identifier of a document</p>
           <p>
-            <strong>uri</strong> &mdash;
-            <span>Universal Resource Identifier of a document</span>
+            <strong>Domain</strong>
+            <span>union of</span><a href="#Collection">Collection</a>, <a href="#Document">Document</a>
           </p>
           <p>
-            <strong>Has domain:</strong>
-            <span>union of</span>
-      <a href="#Collection">Collection</a>, 
-      <a href="#Document">Document</a>
-      
-          </p>
-          <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#identifier">identifier</a>
             </p>
           </aside>
@@ -3544,31 +4380,83 @@ another purpose.</span>
             Datatype Property:
             <a href="#volume">volume</a>
           </h3>
+          <div>
+            <b>IRI</b>
+            <code><a href="http://purl.org/ontology/bibo/volume">http://purl.org/ontology/bibo/volume</a></code>
+          </div>
+          <p><em>volume</em></p>
+          <p>A volume number</p>
           <p>
-            <strong>volume</strong> &mdash;
-            <span>A volume number</span>
-          </p>
-          <p>
-            <strong>Has domain:</strong>
+            <strong>Domain</strong>
             <a href="#Document">Document</a>
-    
           </p>
           <p>
-            <strong>Has range:</strong>
-            <a href="rdfs:Literal">rdfs:Literal</a>
-    
+            <strong>Range</strong>
+            <a href="http://www.w3.org/2000/01/rdf-schema#Literal">rdfs:Literal</a>
           </p>
           </main>
         <aside>
           
           <p>
-            <strong>Base properties:</strong>
+            <strong>Base properties</strong>
             <a href="#locator">locator</a>
             </p>
+          <hr />
+            <p>
+              <strong>Equivalent properties</strong>
+              <a href="http://prismstandard.org/namespaces/1.2/basic/volume">prism:volume</a>
+              </p>
           </aside>
       </article>
       </section>
   
+
+      
+        <hr />
+        <section>
+          <h2>Prefixes</h2>
+          <p>Prefixes used in this document.</p>
+          <dl>
+            
+              <dt><code>owl:</code></dt>
+              <dd><code><a href=http://www.w3.org/2002/07/owl#">http://www.w3.org/2002/07/owl#</a></code></dd>
+            
+              <dt><code>dc:</code></dt>
+              <dd><code><a href=http://purl.org/dc/terms/">http://purl.org/dc/terms/</a></code></dd>
+            
+              <dt><code>dctype:</code></dt>
+              <dd><code><a href=http://purl.org/dc/dcmitype/">http://purl.org/dc/dcmitype/</a></code></dd>
+            
+              <dt><code>dcam:</code></dt>
+              <dd><code><a href=http://purl.org/dc/dcam/">http://purl.org/dc/dcam/</a></code></dd>
+            
+              <dt><code>skos:</code></dt>
+              <dd><code><a href=http://www.w3.org/2004/02/skos/core#">http://www.w3.org/2004/02/skos/core#</a></code></dd>
+            
+              <dt><code>rdfs:</code></dt>
+              <dd><code><a href=http://www.w3.org/2000/01/rdf-schema#">http://www.w3.org/2000/01/rdf-schema#</a></code></dd>
+            
+              <dt><code>xsd:</code></dt>
+              <dd><code><a href=http://www.w3.org/2001/XMLSchema#">http://www.w3.org/2001/XMLSchema#</a></code></dd>
+            
+              <dt><code>vs:</code></dt>
+              <dd><code><a href=http://www.w3.org/2003/06/sw-vocab-status/ns#">http://www.w3.org/2003/06/sw-vocab-status/ns#</a></code></dd>
+            
+              <dt><code>rdf:</code></dt>
+              <dd><code><a href=http://www.w3.org/1999/02/22-rdf-syntax-ns#">http://www.w3.org/1999/02/22-rdf-syntax-ns#</a></code></dd>
+            
+              <dt><code>foaf:</code></dt>
+              <dd><code><a href=http://xmlns.com/foaf/0.1/">http://xmlns.com/foaf/0.1/</a></code></dd>
+            
+              <dt><code>event:</code></dt>
+              <dd><code><a href=http://purl.org/NET/c4dm/event.owl#">http://purl.org/NET/c4dm/event.owl#</a></code></dd>
+            
+              <dt><code>prism:</code></dt>
+              <dd><code><a href=http://prismstandard.org/namespaces/1.2/basic/">http://prismstandard.org/namespaces/1.2/basic/</a></code></dd>
+            
+          </dl>
+        </section>
+      
 
     </main>
   </body>

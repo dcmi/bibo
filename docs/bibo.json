@@ -275,7 +275,7 @@
     {
       "id": "_:b0",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -304,7 +304,7 @@
     {
       "id": "_:b2",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -353,7 +353,7 @@
         "en": "Conference"
       },
       "subClassOf": [
-        "http://purl.org/NET/c4dm/event.owl#Event"
+        "event:Event"
       ],
       "termStatus": "stable"
     },
@@ -377,7 +377,7 @@
     {
       "id": "_:b6",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -404,7 +404,7 @@
     {
       "id": "_:b8",
       "type": "Restriction",
-      "owl:maxCardinality": 1,
+      "maxCardinality": 1,
       "onProperty": "dc:isPartOf"
     },
     {
@@ -467,7 +467,10 @@
     {
       "id": "http://purl.org/ontology/bibo/Event",
       "type": "Class",
-      "isDefinedBy": "http://purl.org/ontology/bibo/"
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Event"
+      }
     },
     {
       "id": "http://purl.org/ontology/bibo/Excerpt",
@@ -510,7 +513,7 @@
         "en": "Hearing"
       },
       "subClassOf": [
-        "http://purl.org/NET/c4dm/event.owl#Event"
+        "event:Event"
       ],
       "termStatus": "stable"
     },
@@ -543,7 +546,7 @@
         "en": "Interview"
       },
       "subClassOf": [
-        "http://purl.org/NET/c4dm/event.owl#Event"
+        "event:Event"
       ],
       "termStatus": "stable"
     },
@@ -567,7 +570,7 @@
     {
       "id": "_:b9",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -596,7 +599,7 @@
     {
       "id": "_:b11",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -661,7 +664,7 @@
     {
       "id": "_:b14",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -751,7 +754,7 @@
     {
       "id": "_:b16",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -801,14 +804,14 @@
         "en": "Performance"
       },
       "subClassOf": [
-        "http://purl.org/NET/c4dm/event.owl#Event"
+        "event:Event"
       ],
       "termStatus": "unstable"
     },
     {
       "id": "_:b18",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -828,7 +831,7 @@
         "en": "Personal Communication"
       },
       "subClassOf": [
-        "http://purl.org/NET/c4dm/event.owl#Event"
+        "event:Event"
       ],
       "termStatus": "stable"
     },
@@ -1064,7 +1067,7 @@
     {
       "id": "_:b23",
       "type": "Restriction",
-      "owl:minCardinality": 1,
+      "minCardinality": 1,
       "onProperty": "dc:hasPart"
     },
     {
@@ -1078,7 +1081,7 @@
         "en": "Workshop"
       },
       "subClassOf": [
-        "http://purl.org/NET/c4dm/event.owl#Event"
+        "event:Event"
       ],
       "termStatus": "stable"
     },
@@ -1100,6 +1103,9 @@
       },
       "domain": "http://purl.org/ontology/bibo/LegalDecision",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "affirmed by"
+      },
       "range": "http://purl.org/ontology/bibo/LegalDecision",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/subsequentLegalDecision"
@@ -1113,6 +1119,9 @@
       },
       "domain": "http://purl.org/ontology/bibo/LegalDecision",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "subsequent legal decision"
+      },
       "range": "http://purl.org/ontology/bibo/LegalDecision",
       "subPropertyOf": [
         "dc:isReferencedBy"
@@ -1154,6 +1163,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b24",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ASIN"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1172,6 +1184,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b35",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "identifier"
+      },
       "range": "rdfs:Literal"
     },
     {
@@ -1228,6 +1243,9 @@
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/locator"
       ],
+      "equivalentProperty": [
+        "prism:number"
+      ],
       "termStatus": "unstable"
     },
     {
@@ -1281,6 +1299,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b26",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "CODEN"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1393,9 +1414,15 @@
       "type": "DatatypeProperty",
       "domain": "_:b29",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "DOI"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:doi"
       ]
     },
     {
@@ -1411,6 +1438,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b30",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "EAN/UCC-13"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1436,6 +1466,9 @@
         "en": "edition"
       },
       "range": "rdfs:Literal",
+      "equivalentProperty": [
+        "prism:edition"
+      ],
       "termStatus": "stable"
     },
     {
@@ -1491,9 +1524,15 @@
       "type": "DatatypeProperty",
       "domain": "http://purl.org/ontology/bibo/Collection",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "eISSN"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:eIssn"
       ]
     },
     {
@@ -1501,6 +1540,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b33",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "GTIN-14"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1519,6 +1561,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b34",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "handle"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1574,8 +1619,14 @@
       "id": "http://purl.org/ontology/bibo/isbn",
       "type": "DatatypeProperty",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISBN"
+      },
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:isbn"
       ]
     },
     {
@@ -1583,6 +1634,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b36",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISBN-10"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/isbn"
@@ -1601,6 +1655,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b37",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISBN-13"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/isbn"
@@ -1619,9 +1676,15 @@
       "type": "DatatypeProperty",
       "domain": "http://purl.org/ontology/bibo/Collection",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISSN"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:issn"
       ]
     },
     {
@@ -1650,7 +1713,10 @@
       "label": "issuer",
       "range": "foaf:Agent",
       "subPropertyOf": [
-        "dc:publisher"
+        "publisher"
+      ],
+      "equivalentProperty": [
+        "prism:issue"
       ],
       "termStatus": "unstable"
     },
@@ -1667,6 +1733,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b39",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "LCCN"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1727,6 +1796,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b40",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "OCLC Number"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1746,7 +1818,7 @@
       "commentByLang": {
         "en": "The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings."
       },
-      "domain": "http://purl.org/NET/c4dm/event.owl#Event",
+      "domain": "event:Event",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
       "labelByLang": {
         "en": "organizer"
@@ -1791,6 +1863,9 @@
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/locator"
       ],
+      "equivalentProperty": [
+        "prism:endingPage"
+      ],
       "termStatus": "stable"
     },
     {
@@ -1807,6 +1882,9 @@
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/locator"
+      ],
+      "equivalentProperty": [
+        "prism:startingPage"
       ],
       "termStatus": "stable"
     },
@@ -1844,6 +1922,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b42",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "PMID"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -1884,7 +1965,7 @@
       },
       "range": "http://purl.org/ontology/bibo/Event",
       "subPropertyOf": [
-        "http://purl.org/NET/c4dm/event.owl#produced_in"
+        "event:produced_in"
       ],
       "termStatus": "unstable"
     },
@@ -1901,7 +1982,7 @@
       },
       "range": "http://purl.org/ontology/bibo/Document",
       "subPropertyOf": [
-        "http://purl.org/NET/c4dm/event.owl#product"
+        "event:product"
       ],
       "inverseOf": "http://purl.org/ontology/bibo/presentedAt",
       "termStatus": "unstable"
@@ -1948,6 +2029,9 @@
       },
       "domain": "http://purl.org/ontology/bibo/Document",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "reproduced in"
+      },
       "range": "http://purl.org/ontology/bibo/Document",
       "subPropertyOf": [
         "dc:isPartOf"
@@ -1962,6 +2046,9 @@
       },
       "domain": "http://purl.org/ontology/bibo/LegalDecision",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "reversed by"
+      },
       "range": "http://purl.org/ontology/bibo/LegalDecision",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/subsequentLegalDecision"
@@ -2010,6 +2097,9 @@
       "type": "DatatypeProperty",
       "domain": "http://purl.org/ontology/bibo/Document",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "short description"
+      },
       "range": "rdfs:Literal"
     },
     {
@@ -2031,6 +2121,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b44",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "SICI"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -2137,6 +2230,9 @@
       "type": "DatatypeProperty",
       "domain": "_:b46",
       "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "UPC"
+      },
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/identifier"
@@ -2189,6 +2285,9 @@
       "range": "rdfs:Literal",
       "subPropertyOf": [
         "http://purl.org/ontology/bibo/locator"
+      ],
+      "equivalentProperty": [
+        "prism:volume"
       ],
       "termStatus": "stable"
     }

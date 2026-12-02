@@ -1,7 +1,9 @@
 prefix bibo: <http://purl.org/ontology/bibo/>
 prefix dc: <http://purl.org/dc/terms/>
+prefix event: <http://purl.org/NET/c4dm/event.owl#>
 prefix foaf: <http://xmlns.com/foaf/0.1/>
 prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix prism: <http://prismstandard.org/namespaces/1.2/basic/>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix skos: <http://www.w3.org/2004/02/skos/core#>
@@ -131,7 +133,7 @@ bibo:Conference a owl:Class ;
   rdfs:comment "A meeting for consultation or discussion."@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "Conference"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   vs:term_status "stable" .
 
 bibo:CourtReporter a owl:Class ;
@@ -188,7 +190,8 @@ bibo:Email a owl:Class ;
   vs:term_status "stable" .
 
 bibo:Event a owl:Class ;
-  rdfs:isDefinedBy bibo: .
+  rdfs:isDefinedBy bibo: ;
+  rdfs:label "Event"@en .
 
 bibo:Excerpt a owl:Class ;
   rdfs:comment "A passage selected from a larger work."@en ;
@@ -208,7 +211,7 @@ bibo:Hearing a owl:Class ;
   rdfs:comment "An instance or a session in which testimony and arguments are presented, esp. before an official, as a judge in a lawsuit."@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "Hearing"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   vs:term_status "stable" .
 
 bibo:Image a owl:Class ;
@@ -223,7 +226,7 @@ bibo:Interview a owl:Class ;
   rdfs:comment "A formalized discussion between two or more people."@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "Interview"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   vs:term_status "stable" .
 
 bibo:Issue a owl:Class ;
@@ -371,7 +374,7 @@ bibo:Performance a owl:Class ;
   rdfs:comment "A public performance."@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "Performance"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   vs:term_status "unstable" .
 
 bibo:Periodical a owl:Class ;
@@ -393,7 +396,7 @@ bibo:PersonalCommunication a owl:Class ;
   rdfs:comment "A communication between an agent and one or more specific recipients."@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "Personal Communication"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   vs:term_status "stable" .
 
 bibo:PersonalCommunicationDocument a owl:Class ;
@@ -520,7 +523,7 @@ bibo:Workshop a owl:Class ;
   rdfs:comment "A seminar, discussion group, or the like, that emphasizes zxchange of ideas and the demonstration and application of techniques, skills, etc."@en ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "Workshop"@en ;
-  rdfs:subClassOf <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:subClassOf event:Event ;
   vs:term_status "stable" .
 
 bibo:abstract a owl:DatatypeProperty ;
@@ -535,6 +538,7 @@ bibo:affirmedBy a owl:ObjectProperty ;
   rdfs:comment "A legal decision that affirms a ruling."@en ;
   rdfs:domain bibo:LegalDecision ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "affirmed by"@en ;
   rdfs:range bibo:LegalDecision ;
   rdfs:subPropertyOf bibo:subsequentLegalDecision .
 
@@ -560,6 +564,7 @@ bibo:asin a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "ASIN"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -585,6 +590,7 @@ bibo:chapter a owl:DatatypeProperty ;
   rdfs:label "chapter"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:locator ;
+  owl:equivalentProperty prism:number ;
   vs:term_status "unstable" .
 
 bibo:citedBy a owl:ObjectProperty ;
@@ -613,6 +619,7 @@ bibo:coden a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "CODEN"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -677,14 +684,17 @@ bibo:doi a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "DOI"@en ;
   rdfs:range rdfs:Literal ;
-  rdfs:subPropertyOf bibo:identifier .
+  rdfs:subPropertyOf bibo:identifier ;
+  owl:equivalentProperty prism:doi .
 
 bibo:eanucc13 a owl:DatatypeProperty ;
   rdfs:domain [ a owl:Class ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "EAN/UCC-13"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -694,6 +704,7 @@ bibo:edition a owl:DatatypeProperty ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "edition"@en ;
   rdfs:range rdfs:Literal ;
+  owl:equivalentProperty prism:edition ;
   vs:term_status "stable" .
 
 bibo:editor a owl:ObjectProperty ;
@@ -721,8 +732,10 @@ bibo:editorList a owl:ObjectProperty ;
 bibo:eissn a owl:DatatypeProperty ;
   rdfs:domain bibo:Collection ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "eISSN"@en ;
   rdfs:range rdfs:Literal ;
-  rdfs:subPropertyOf bibo:identifier .
+  rdfs:subPropertyOf bibo:identifier ;
+  owl:equivalentProperty prism:eIssn .
 
 bibo:fgiasson a foaf:Person , owl:NamedIndividual , owl:Thing ;
   rdfs:seeAlso <http://fgiasson.com/me/> ;
@@ -733,6 +746,7 @@ bibo:gtin14 a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "GTIN-14"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -741,6 +755,7 @@ bibo:handle a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "handle"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -749,6 +764,7 @@ bibo:identifier a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "identifier"@en ;
   rdfs:range rdfs:Literal .
 
 bibo:interviewee a owl:ObjectProperty ;
@@ -771,13 +787,16 @@ bibo:interviewer a owl:ObjectProperty ;
 
 bibo:isbn a owl:DatatypeProperty ;
   rdfs:isDefinedBy bibo: ;
-  rdfs:subPropertyOf bibo:identifier .
+  rdfs:label "ISBN"@en ;
+  rdfs:subPropertyOf bibo:identifier ;
+  owl:equivalentProperty prism:isbn .
 
 bibo:isbn10 a owl:DatatypeProperty ;
   rdfs:domain [ a owl:Class ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "ISBN-10"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:isbn .
 
@@ -786,14 +805,17 @@ bibo:isbn13 a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "ISBN-13"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:isbn .
 
 bibo:issn a owl:DatatypeProperty ;
   rdfs:domain bibo:Collection ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "ISSN"@en ;
   rdfs:range rdfs:Literal ;
-  rdfs:subPropertyOf bibo:identifier .
+  rdfs:subPropertyOf bibo:identifier ;
+  owl:equivalentProperty prism:issn .
 
 bibo:issue a owl:DatatypeProperty ;
   rdfs:comment "An issue number"@en ;
@@ -813,6 +835,7 @@ bibo:issuer a owl:ObjectProperty ;
   rdfs:label "issuer" ;
   rdfs:range foaf:Agent ;
   rdfs:subPropertyOf dc:publisher ;
+  owl:equivalentProperty prism:issue ;
   vs:term_status "unstable" .
 
 bibo:lccn a owl:DatatypeProperty ;
@@ -820,6 +843,7 @@ bibo:lccn a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "LCCN"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -860,12 +884,13 @@ bibo:oclcnum a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "OCLC Number"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
 bibo:organizer a owl:ObjectProperty ;
   rdfs:comment "The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings."@en ;
-  rdfs:domain <http://purl.org/NET/c4dm/event.owl#Event> ;
+  rdfs:domain event:Event ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "organizer"@en ;
   rdfs:range foaf:Agent ;
@@ -888,6 +913,7 @@ bibo:pageEnd a owl:DatatypeProperty ;
   rdfs:label "page end"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:locator ;
+  owl:equivalentProperty prism:endingPage ;
   vs:term_status "stable" .
 
 bibo:pageStart a owl:DatatypeProperty ;
@@ -897,6 +923,7 @@ bibo:pageStart a owl:DatatypeProperty ;
   rdfs:label "page start"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:locator ;
+  owl:equivalentProperty prism:startingPage ;
   vs:term_status "stable" .
 
 bibo:pages a owl:DatatypeProperty ;
@@ -921,6 +948,7 @@ bibo:pmid a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "PMID"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -938,7 +966,7 @@ bibo:presentedAt a owl:ObjectProperty ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "presented at"@en ;
   rdfs:range bibo:Event ;
-  rdfs:subPropertyOf <http://purl.org/NET/c4dm/event.owl#produced_in> ;
+  rdfs:subPropertyOf event:produced_in ;
   vs:term_status "unstable" .
 
 bibo:presents a owl:ObjectProperty ;
@@ -947,7 +975,7 @@ bibo:presents a owl:ObjectProperty ;
   rdfs:isDefinedBy bibo: ;
   rdfs:label "presents"@en ;
   rdfs:range bibo:Document ;
-  rdfs:subPropertyOf <http://purl.org/NET/c4dm/event.owl#product> ;
+  rdfs:subPropertyOf event:product ;
   owl:inverseOf bibo:presentedAt ;
   vs:term_status "unstable" .
 
@@ -973,6 +1001,7 @@ bibo:reproducedIn a owl:ObjectProperty ;
   rdfs:comment "The resource in which another resource is reproduced."@en ;
   rdfs:domain bibo:Document ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "reproduced in"@en ;
   rdfs:range bibo:Document ;
   rdfs:subPropertyOf dc:isPartOf ;
   vs:term_status "unstable" .
@@ -981,6 +1010,7 @@ bibo:reversedBy a owl:ObjectProperty ;
   rdfs:comment "A legal decision that reverses a ruling."@en ;
   rdfs:domain bibo:LegalDecision ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "reversed by"@en ;
   rdfs:range bibo:LegalDecision ;
   rdfs:subPropertyOf bibo:subsequentLegalDecision .
 
@@ -1008,6 +1038,7 @@ modern society using the world of Star trek. Los Angeles Times, March
 bibo:shortDescription a owl:DatatypeProperty ;
   rdfs:domain bibo:Document ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "short description"@en ;
   rdfs:range rdfs:Literal .
 
 bibo:shortTitle a owl:DatatypeProperty ;
@@ -1023,6 +1054,7 @@ bibo:sici a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "SICI"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -1039,6 +1071,7 @@ bibo:subsequentLegalDecision a owl:ObjectProperty ;
   rdfs:comment "A legal decision on appeal that takes action on a case (affirming it, reversing it, etc.)."@en ;
   rdfs:domain bibo:LegalDecision ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "subsequent legal decision"@en ;
   rdfs:range bibo:LegalDecision ;
   rdfs:subPropertyOf dc:isReferencedBy .
 
@@ -1084,6 +1117,7 @@ bibo:upc a owl:DatatypeProperty ;
       owl:unionOf ( bibo:Collection bibo:Document )
     ] ;
   rdfs:isDefinedBy bibo: ;
+  rdfs:label "UPC"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:identifier .
 
@@ -1105,4 +1139,5 @@ bibo:volume a owl:DatatypeProperty ;
   rdfs:label "volume"@en ;
   rdfs:range rdfs:Literal ;
   rdfs:subPropertyOf bibo:locator ;
+  owl:equivalentProperty prism:volume ;
   vs:term_status "stable" .
