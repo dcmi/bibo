@@ -23,11 +23,17 @@ body {
   > main { max-width: 52em; margin: auto }
 }
 
+section > nav,
 article {
   border: 1pt solid var(--border);
   border-radius: 2pt;
   padding: 0 0.8em;
   margin-bottom: 1em;
+}
+
+article > main > div,
+article > aside > div {
+  margin: 1em 0;
 }
 
 h1, h2, h3, h4, h5, h6 { color: var(--header); font-weight: normal }
@@ -43,6 +49,8 @@ a:active { color: light-dark(#c00, #f44) }
 
 code { color: var(--soft) }
 
+nav { background-color: var(--solid) }
+
 main > nav fieldset a,
 aside > p span {
   display: inline-block;
@@ -52,6 +60,11 @@ aside > p span {
   padding: 0 3pt 0;
   margin: 1pt;
 }
+
+dt { font-weight: bold }
+
+p,
+ul.inline { line-height: 1.4 }
 
 ul.inline {
   display: inline;
@@ -77,13 +90,16 @@ ul.inline {
       overflow: auto
     }
     body > main > header,
-    body > main > section { margin-left: 24em }
+    body > main > section { margin-left: 24em; margin-bottom: 2em }
     body > main > hr { margin-left: 22em; margin-right: -2em }
 }
 
 @media (min-width: 52em) {
-    article { display: flex }
-    article > div { flex: 1 }
-    article > main { flex: 5 }
-    article > aside { flex: 2; margin-left: 1em }
+    section > nav,
+    article {
+      display: flex;
+      > div { flex: 1 }
+      > main { flex: 5 }
+      > aside { flex: 2.2; margin-left: 1em }
+    }
 }
