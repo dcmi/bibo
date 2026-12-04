@@ -1,0 +1,76 @@
+prefix bibo: <http://purl.org/ontology/bibo/>
+prefix dct: <http://purl.org/dc/terms/>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>
+
+<http://purl.org/ontology/bibo/status/> a skos:ConceptScheme ;
+  dct:alternative "Status" ;
+  dct:title "BIBO Document Status Terms" .
+
+<http://purl.org/ontology/bibo/status/accepted> a bibo:DocumentStatus , skos:Concept ;
+  rdfs:comment "Accepted for publication after peer reviewing."@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:prefLabel "accepted"@en .
+
+<http://purl.org/ontology/bibo/status/draft> a bibo:DocumentStatus , skos:Concept ;
+  rdfs:comment "Document drafted"@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "draft" ;
+  skos:prefLabel "draft"@en .
+
+<http://purl.org/ontology/bibo/status/forthcoming> a bibo:DocumentStatus , skos:Concept ;
+  rdfs:comment "Document to be published"@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "forthcoming" ;
+  skos:prefLabel "forthcoming"@en .
+
+<http://purl.org/ontology/bibo/status/legal> a bibo:DocumentStatus , skos:Concept ;
+  rdfs:comment "Legal document"@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "legal" ;
+  skos:prefLabel "legal"@en .
+
+<http://purl.org/ontology/bibo/status/nonPeerReviewed>
+  a bibo:DocumentStatus ,
+    skos:Concept ;
+  rdfs:comment "A document that is not peer reviewed"@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "nonPeerReviewed" ;
+  skos:prefLabel "non peer reviewed"@en .
+
+<http://purl.org/ontology/bibo/status/peerReviewed>
+  a bibo:DocumentStatus ,
+    skos:Concept ;
+  rdfs:comment "The process by which articles are chosen to be included in a refereed journal. An editorial board consisting of experts in the same field as the author review the article and decide if it is authoritative enough for publication."@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "peerReviewed" ;
+  skos:prefLabel "peer reviewed"@en .
+
+<http://purl.org/ontology/bibo/status/published> a bibo:DocumentStatus , skos:Concept ;
+  rdfs:comment "Published document"@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "published" ;
+  skos:prefLabel "published"@en .
+
+<http://purl.org/ontology/bibo/status/rejected> a bibo:DocumentStatus , skos:Concept ;
+  rdfs:comment "Rejected for publication after peer reviewing."@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "rejected" ;
+  skos:prefLabel "rejected"@en .
+
+<http://purl.org/ontology/bibo/status/unpublished> a bibo:DocumentStatus , skos:Concept ;
+  rdfs:comment "Unpublished document"@en ;
+  vs:term_status "stable" ;
+  skos:inScheme <http://purl.org/ontology/bibo/status/> ;
+  skos:notation "unpublished" ;
+  skos:prefLabel "unpublished"@en .

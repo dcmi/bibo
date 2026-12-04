@@ -1,0 +1,114 @@
+{
+  "@context": {
+    "bibo": "http://purl.org/ontology/bibo/",
+    "dct": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#"
+  },
+  "@graph": [
+    {
+      "@type": [
+        "skos:ConceptScheme"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/",
+      "dct:alternative": [
+        "Degrees"
+      ],
+      "dct:title": [
+        "BIBO Degree Terms"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:ThesisDegree",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/ma",
+      "rdfs:comment": [
+        {
+          "@value": "masters degree in arts",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/degrees/"
+        }
+      ],
+      "skos:notation": [
+        "ma"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "M.A.",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:ThesisDegree",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/ms",
+      "rdfs:comment": [
+        {
+          "@value": "masters degree in science",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/degrees/"
+        }
+      ],
+      "skos:notation": [
+        "ms"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "M.S.",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:ThesisDegree",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/degrees/phd",
+      "rdfs:comment": [
+        {
+          "@value": "PhD degree",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/degrees/"
+        }
+      ],
+      "skos:notation": [
+        "phd"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "PhD degree",
+          "@language": "en"
+        }
+      ]
+    }
+  ]
+}

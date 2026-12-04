@@ -1,0 +1,2295 @@
+{
+  "@graph": [
+    {
+      "id": "http://purl.org/ontology/bibo/",
+      "type": "Ontology",
+      "alternative": "BIBO",
+      "creator": [
+        {
+          "id": "http://purl.org/ontology/bibo/bdarcus"
+        },
+        {
+          "id": "http://purl.org/ontology/bibo/fgiasson"
+        }
+      ],
+      "descriptionByLang": {
+        "en": "The Bibliographic Ontology describes\nbibliographic things on the semantic Web in RDF.  This ontology can be\nused as a citation ontology, as a document classification ontology, or\nsimply as a way to describe any kind of document in RDF. It has been\ninspired by many existing document description metadata formats, and\ncan be used as a common ground for converting other bibliographic data\nsources."
+      },
+      "title": "The Bibliographic Ontology",
+      "versionInfo": "http://purl.org/ontology/bibo/1.3/"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/bdarcus",
+      "type": [
+        "foaf:Person",
+        "NamedIndividual",
+        "Thing"
+      ],
+      "seeAlso": [
+        "http://purl.org/net/darcusb/info#me"
+      ],
+      "foaf:name": "Bruce D'Arcus"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/fgiasson",
+      "type": [
+        "foaf:Person",
+        "NamedIndividual",
+        "Thing"
+      ],
+      "seeAlso": [
+        "http://fgiasson.com/me/"
+      ],
+      "foaf:name": "Frederick Giasson"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/AcademicArticle",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A scholarly academic article, typically published in a journal."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Academic Article"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Article"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Article",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A written composition in prose, usually nonfiction, on a specific topic, forming an independent part of a book or other publication, as a newspaper or magazine."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Article"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Document",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document (noun) is a bounded physical representation of body of information designed with the capacity (and usually intent) to communicate. A document may manifest symbolic, diagrammatic or sensory-representational information."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Document"
+      },
+      "equivalentClass": [
+        "foaf:Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/AudioDocument",
+      "type": "Class",
+      "commentByLang": {
+        "en": "An audio document; aka record."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "audio document"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/AudioVisualDocument",
+      "type": "Class",
+      "commentByLang": {
+        "en": "An audio-visual document; film, video, and so forth."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "audio-visual document"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Bill",
+      "type": "Class",
+      "commentByLang": {
+        "en": "Draft legislation presented for discussion to a legal body."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Bill"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Legislation"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Legislation",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A legal document proposing or enacting a law or a group of laws."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Legislation"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/LegalDocument"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Book",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A written or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Book"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/BookSection",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A section of a book."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Book Section"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/DocumentPart"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/DocumentPart",
+      "type": "Class",
+      "commentByLang": {
+        "en": "a distinct part of a larger document or collected document."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "document part"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document",
+        "_:b8"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Brief",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A written argument submitted to a court."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Brief"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/LegalCaseDocument"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/LegalCaseDocument",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document accompanying a legal case."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Legal Case Document"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/LegalDocument"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Chapter",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A chapter of a book."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Chapter"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/BookSection"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Code",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A collection of statutes."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Code"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Periodical",
+        "_:b0",
+        "_:b1"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Periodical",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A group of related documents issued at regular intervals."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Periodical"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "_:b18",
+        "_:b19"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b0",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b1",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Legislation",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/CollectedDocument",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document that simultaneously contains other documents."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Collected Document"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document",
+        "_:b2",
+        "_:b3"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b2",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b3",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Document",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Collection",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A collection of Documents or Collections"
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Collection"
+      },
+      "subClassOf": [
+        "_:b4"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b4",
+      "type": "Restriction",
+      "allValuesFrom": "_:b5",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b5",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Conference",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A meeting for consultation or discussion."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Conference"
+      },
+      "subClassOf": [
+        "event:Event"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/CourtReporter",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A collection of legal cases."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Court Reporter"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Periodical",
+        "_:b6",
+        "_:b7"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b6",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b7",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/LegalDocument",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/LegalDocument",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A legal document; for example, a court decision, a brief, and so forth."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Legal Document"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b8",
+      "type": "Restriction",
+      "maxCardinality": 1,
+      "onProperty": "dc:isPartOf"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/DocumentStatus",
+      "type": "Class",
+      "commentByLang": {
+        "en": "The status of the publication of a document."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Document Status"
+      },
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/EditedBook",
+      "type": "Class",
+      "commentByLang": {
+        "en": "An edited book."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Edited Book"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/CollectedDocument"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Email",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A written communication addressed to a person or organization and transmitted electronically."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "EMail"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/PersonalCommunicationDocument"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/PersonalCommunicationDocument",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A personal communication manifested in some document."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Personal Communication Document"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Event",
+      "type": "Class",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Event"
+      }
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Excerpt",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A passage selected from a larger work."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Excerpt"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/DocumentPart"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Film",
+      "type": "Class",
+      "commentByLang": {
+        "en": "aka movie."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Film"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/AudioVisualDocument"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Hearing",
+      "type": "Class",
+      "commentByLang": {
+        "en": "An instance or a session in which testimony and arguments are presented, esp. before an official, as a judge in a lawsuit."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Hearing"
+      },
+      "subClassOf": [
+        "event:Event"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Image",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document that presents visual or diagrammatic information."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Image"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "equivalentClass": [
+        "foaf:Image"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Interview",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A formalized discussion between two or more people."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Interview"
+      },
+      "subClassOf": [
+        "event:Event"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Issue",
+      "type": "Class",
+      "commentByLang": {
+        "en": "something that is printed or published and distributed, esp. a given number of a periodical"
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Issue"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/CollectedDocument",
+        "_:b9",
+        "_:b10"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b9",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b10",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Article",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Journal",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A periodical of scholarly journal Articles."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Journal"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Periodical",
+        "_:b11",
+        "_:b12"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b11",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b12",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Issue",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/LegalDecision",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document containing an authoritative determination (as a decree or judgment) made after consideration of facts or law."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Decision"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/LegalCaseDocument"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Letter",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A written or printed communication addressed to a person or organization and usually transmitted by mail."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Letter"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/PersonalCommunicationDocument"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Magazine",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A periodical of magazine Articles. A magazine is a publication that is issued periodically, usually bound in a paper cover, and typically contains essays, stories, poems, etc., by many writers, and often photographs and drawings, frequently specializing in a particular subject or area, as hobbies, news, or sports."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Magazine"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Periodical",
+        "_:b13",
+        "_:b14"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b13",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Issue",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b14",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Manual",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A small reference book, especially one giving instructions."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Manual"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Manuscript",
+      "type": "Class",
+      "commentByLang": {
+        "en": "An unpublished Document, which may also be submitted to a publisher for publication."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Manuscript"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Map",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A graphical depiction of geographic features."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Map"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Image"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/MultiVolumeBook",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A loose, thematic, collection of Documents, often Books."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Multivolume Book"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "_:b15"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b15",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Book",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Newspaper",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A periodical of documents, usually issued daily or weekly, containing current news, editorials, feature articles, and usually advertising."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Newspaper"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Periodical",
+        "_:b16",
+        "_:b17"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b16",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b17",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Issue",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Note",
+      "type": "Class",
+      "commentByLang": {
+        "en": "Notes or annotations about a resource."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Note"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Patent",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document describing the exclusive right granted by a government to an inventor to manufacture, use, or sell an invention for a certain number of years."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Patent"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Performance",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A public performance."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Performance"
+      },
+      "subClassOf": [
+        "event:Event"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "_:b18",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b19",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Issue",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/PersonalCommunication",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A communication between an agent and one or more specific recipients."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Personal Communication"
+      },
+      "subClassOf": [
+        "event:Event"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Proceedings",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A compilation of documents published from an event, such as a conference."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Proceedings"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Book"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Quote",
+      "type": "Class",
+      "commentByLang": {
+        "en": "An excerpted collection of words."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Quote"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Excerpt"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/ReferenceSource",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document that presents authoritative reference information, such as a dictionary or encylopedia ."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Reference Source"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Report",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document describing an account or statement describing in detail an event, situation, or the like, usually as the result of observation, inquiry, etc.."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Report"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Series",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A loose, thematic, collection of Documents, often Books."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Series"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "_:b20"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b20",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Document",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Slide",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A slide in a slideshow"
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Slide"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/DocumentPart"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Slideshow",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A presentation of a series of slides, usually presented in front of an audience with written text and images."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Slideshow"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document",
+        "_:b21"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b21",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Slide",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Specification",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document describing a specification."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Specification"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "testing"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Standard",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document describing a standard: a specification organized through a standards body."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Standard"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Specification"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Statute",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A bill enacted into law."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Statute"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Legislation"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Thesis",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A document created to summarize research findings associated with the completion of an academic degree."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Thesis"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/ThesisDegree",
+      "type": "Class",
+      "commentByLang": {
+        "en": "The academic degree of a Thesis"
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Thesis degree"
+      },
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Webpage",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A web page is an online document available (at least initially) on the world wide web. A web page is written first and foremost to appear on the web, as distinct from other online resources such as books, manuscripts or audio documents which use the web primarily as a distribution mechanism alongside other more traditional methods such as print."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Webpage"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Document"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Website",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A group of Webpages accessible on the Web."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Website"
+      },
+      "subClassOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "_:b22",
+        "_:b23"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "_:b22",
+      "type": "Restriction",
+      "allValuesFrom": "http://purl.org/ontology/bibo/Webpage",
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "_:b23",
+      "type": "Restriction",
+      "minCardinality": 1,
+      "onProperty": "dc:hasPart"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/Workshop",
+      "type": "Class",
+      "commentByLang": {
+        "en": "A seminar, discussion group, or the like, that emphasizes zxchange of ideas and the demonstration and application of techniques, skills, etc."
+      },
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "Workshop"
+      },
+      "subClassOf": [
+        "event:Event"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/abstract",
+      "type": "DatatypeProperty",
+      "comment": "A summary of the resource.",
+      "domain": "rdfs:Resource",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "abstract",
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/affirmedBy",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "A legal decision that affirms a ruling."
+      },
+      "domain": "http://purl.org/ontology/bibo/LegalDecision",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "affirmed by"
+      },
+      "range": "http://purl.org/ontology/bibo/LegalDecision",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/subsequentLegalDecision"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/subsequentLegalDecision",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "A legal decision on appeal that takes action on a case (affirming it, reversing it, etc.)."
+      },
+      "domain": "http://purl.org/ontology/bibo/LegalDecision",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "subsequent legal decision"
+      },
+      "range": "http://purl.org/ontology/bibo/LegalDecision",
+      "subPropertyOf": [
+        "dc:isReferencedBy"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/annotates",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Critical or explanatory note for a Document."
+      },
+      "domain": "http://purl.org/ontology/bibo/Note",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "annotates"
+      },
+      "range": "rdfs:Resource",
+      "subPropertyOf": [
+        "dc:relation"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/argued",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "The date on which a legal case is argued before a court. Date is of format xsd:date"
+      },
+      "domain": "http://purl.org/ontology/bibo/LegalDocument",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "date argued"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/asin",
+      "type": "DatatypeProperty",
+      "domain": "_:b24",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ASIN"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b24",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/identifier",
+      "type": "DatatypeProperty",
+      "domain": "_:b35",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "identifier"
+      },
+      "range": "rdfs:Literal"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/authorList",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "An ordered list of authors. Normally, this list is seen as a priority list that order authors by importance."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "list of authors"
+      },
+      "range": "_:b25",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/contributorList"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b25",
+      "type": "Class",
+      "unionOf": [
+        "rdf:List",
+        "rdf:Seq"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/contributorList",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "An ordered list of contributors. Normally, this list is seen as a priority list that order contributors by importance."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "list of contributors"
+      },
+      "range": "_:b27",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/chapter",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "A chapter number"
+      },
+      "domain": "http://purl.org/ontology/bibo/BookSection",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "chapter"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/locator"
+      ],
+      "equivalentProperty": [
+        "prism:number"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/locator",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "A description (often numeric) that locates an item within a containing document or collection."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "locator"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/citedBy",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Relates a document to another document that cites the\nfirst document."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "cited by"
+      },
+      "range": "http://purl.org/ontology/bibo/Document",
+      "inverseOf": "http://purl.org/ontology/bibo/cites",
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/cites",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Relates a document to another document that is cited\nby the first document as reference, comment, review, quotation or for\nanother purpose."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "cites"
+      },
+      "range": "http://purl.org/ontology/bibo/Document",
+      "subPropertyOf": [
+        "dc:references"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/coden",
+      "type": "DatatypeProperty",
+      "domain": "_:b26",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "CODEN"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b26",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/content",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "This property is for a plain-text rendering of the content of a Document. While the plain-text content of an entire document could be described by this property."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "content"
+      },
+      "range": "rdfs:Literal",
+      "deprecated": true,
+      "termStatus": "unstable",
+      "historyNoteByLang": {
+        "en": "bibo:content has been deprecated; we recommend to use \"rdf:value\" for this purpose. Here is the rational behind this choice: http://www.w3.org/TR/2004/REC-rdf-primer-20040210/#rdfvalue"
+      }
+    },
+    {
+      "id": "_:b27",
+      "type": "Class",
+      "unionOf": [
+        "rdf:List",
+        "rdf:Seq"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/court",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "A court associated with a legal document; for example, that which issues a decision."
+      },
+      "domain": "http://purl.org/ontology/bibo/LegalDocument",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "court"
+      },
+      "range": "foaf:Organization",
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/degree",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "The thesis degree."
+      },
+      "domain": "http://purl.org/ontology/bibo/Thesis",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "degree"
+      },
+      "range": "http://purl.org/ontology/bibo/ThesisDegree",
+      "termStatus": "unstable",
+      "editorialNoteByLang": {
+        "en": "We are not defining, using an enumeration, the range of the bibo:degree to the defined list of bibo:ThesisDegree. We won't do it because we want people to be able to define new degress if needed by some special usecases. Creating such an enumeration would restrict this to happen."
+      }
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/director",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "A Film director."
+      },
+      "domain": "http://purl.org/ontology/bibo/AudioVisualDocument",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "director",
+      "range": "foaf:Agent",
+      "subPropertyOf": [
+        "contributor"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/distributor",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Distributor of a document or a collection of documents."
+      },
+      "domain": "_:b28",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "distributor"
+      },
+      "range": "foaf:Agent",
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b28",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/doi",
+      "type": "DatatypeProperty",
+      "domain": "_:b29",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "DOI"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:doi"
+      ]
+    },
+    {
+      "id": "_:b29",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/eanucc13",
+      "type": "DatatypeProperty",
+      "domain": "_:b30",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "EAN/UCC-13"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b30",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/edition",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "The name defining a special edition of a document. Normally its a literal value composed of a version number and words."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "edition"
+      },
+      "range": "rdfs:Literal",
+      "equivalentProperty": [
+        "prism:edition"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/editor",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "A person having managerial and sometimes policy-making responsibility for the editorial part of a publishing firm or of a newspaper, magazine, or other publication."
+      },
+      "domain": "_:b31",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "editor",
+      "range": "foaf:Agent",
+      "subPropertyOf": [
+        "contributor"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b31",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/editorList",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "An ordered list of editors. Normally, this list is seen as a priority list that order editors by importance."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "list of editors"
+      },
+      "range": "_:b32",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/contributorList"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b32",
+      "type": "Class",
+      "unionOf": [
+        "rdf:List",
+        "rdf:Seq"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/eissn",
+      "type": "DatatypeProperty",
+      "domain": "http://purl.org/ontology/bibo/Collection",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "eISSN"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:eIssn"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/gtin14",
+      "type": "DatatypeProperty",
+      "domain": "_:b33",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "GTIN-14"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b33",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/handle",
+      "type": "DatatypeProperty",
+      "domain": "_:b34",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "handle"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b34",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "_:b35",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/interviewee",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "An agent that is interviewed by another agent."
+      },
+      "domain": "foaf:Agent",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "interviewee",
+      "range": "foaf:Agent",
+      "subPropertyOf": [
+        "contributor"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/interviewer",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "An agent that interview another agent."
+      },
+      "domain": "foaf:Agent",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "interviewer",
+      "range": "foaf:Agent",
+      "subPropertyOf": [
+        "contributor"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/isbn",
+      "type": "DatatypeProperty",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISBN"
+      },
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:isbn"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/isbn10",
+      "type": "DatatypeProperty",
+      "domain": "_:b36",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISBN-10"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/isbn"
+      ]
+    },
+    {
+      "id": "_:b36",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/isbn13",
+      "type": "DatatypeProperty",
+      "domain": "_:b37",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISBN-13"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/isbn"
+      ]
+    },
+    {
+      "id": "_:b37",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/issn",
+      "type": "DatatypeProperty",
+      "domain": "http://purl.org/ontology/bibo/Collection",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "ISSN"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ],
+      "equivalentProperty": [
+        "prism:issn"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/issue",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "An issue number"
+      },
+      "domain": "http://purl.org/ontology/bibo/Issue",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "issue"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/locator"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/issuer",
+      "type": "ObjectProperty",
+      "comment": "An entity responsible for issuing often informally published documents such as press releases, reports, etc.",
+      "domain": "_:b38",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "issuer",
+      "range": "foaf:Agent",
+      "subPropertyOf": [
+        "publisher"
+      ],
+      "equivalentProperty": [
+        "prism:issue"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "_:b38",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/lccn",
+      "type": "DatatypeProperty",
+      "domain": "_:b39",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "LCCN"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b39",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/numPages",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "The number of pages contained in a document"
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "number of pages"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/numVolumes",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "The number of volumes contained in a collection of documents (usually a series, periodical, etc.)."
+      },
+      "domain": "http://purl.org/ontology/bibo/Collection",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "number of volumes"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/number",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "A generic item or document number. Not to be confused with issue number."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "number"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/oclcnum",
+      "type": "DatatypeProperty",
+      "domain": "_:b40",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "OCLC Number"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b40",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/organizer",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "The organizer of an event; includes conference organizers, but also government agencies or other bodies that are responsible for conducting hearings."
+      },
+      "domain": "event:Event",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "organizer"
+      },
+      "range": "foaf:Agent",
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/owner",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Owner of a document or a collection of documents."
+      },
+      "domain": "_:b41",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "owner"
+      },
+      "range": "foaf:Agent",
+      "termStatus": "unstable"
+    },
+    {
+      "id": "_:b41",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/pageEnd",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "Ending page number within a continuous page range."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "page end"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/locator"
+      ],
+      "equivalentProperty": [
+        "prism:endingPage"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/pageStart",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "Starting page number within a continuous page range."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "page start"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/locator"
+      ],
+      "equivalentProperty": [
+        "prism:startingPage"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/pages",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "A string of non-contiguous page spans that locate a Document within a Collection. Example: 23-25, 34, 54-56. For continuous page ranges, use the pageStart and pageEnd properties."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "pages"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/locator"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/performer",
+      "type": "ObjectProperty",
+      "domain": "http://purl.org/ontology/bibo/Performance",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "performer",
+      "range": "foaf:Agent",
+      "subPropertyOf": [
+        "contributor"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/pmid",
+      "type": "DatatypeProperty",
+      "domain": "_:b42",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "PMID"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b42",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/prefixName",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "The prefix of a name"
+      },
+      "domain": "foaf:Agent",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "prefix name"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/presentedAt",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Relates a document to an event; for example, a paper to a conference."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "presented at"
+      },
+      "range": "http://purl.org/ontology/bibo/Event",
+      "subPropertyOf": [
+        "event:produced_in"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/presents",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Relates an event to associated documents; for example, conference to a paper."
+      },
+      "domain": "http://purl.org/ontology/bibo/Event",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "presents"
+      },
+      "range": "http://purl.org/ontology/bibo/Document",
+      "subPropertyOf": [
+        "event:product"
+      ],
+      "inverseOf": "http://purl.org/ontology/bibo/presentedAt",
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/producer",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Producer of a document or a collection of documents."
+      },
+      "domain": "_:b43",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "producer"
+      },
+      "range": "foaf:Agent",
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b43",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/recipient",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "An agent that receives a communication document."
+      },
+      "domain": "http://purl.org/ontology/bibo/PersonalCommunicationDocument",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "recipient",
+      "range": "foaf:Agent",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/reproducedIn",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "The resource in which another resource is reproduced."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "reproduced in"
+      },
+      "range": "http://purl.org/ontology/bibo/Document",
+      "subPropertyOf": [
+        "dc:isPartOf"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/reversedBy",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "A legal decision that reverses a ruling."
+      },
+      "domain": "http://purl.org/ontology/bibo/LegalDecision",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "reversed by"
+      },
+      "range": "http://purl.org/ontology/bibo/LegalDecision",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/subsequentLegalDecision"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/reviewOf",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Relates a review document to a reviewed thing (resource, item, etc.)."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "review of"
+      },
+      "range": "rdfs:Resource",
+      "subPropertyOf": [
+        "dc:relation"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/section",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "A section number"
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "section"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/locator"
+      ],
+      "termStatus": "unstable",
+      "skos:example": {
+        "@value": "Di Rado, Alicia. 1995. Trekking through college: Classes explore\nmodern society using the world of Star trek. Los Angeles Times, March\n15, sec. A, p. 3.",
+        "@language": "en"
+      }
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/shortDescription",
+      "type": "DatatypeProperty",
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "short description"
+      },
+      "range": "rdfs:Literal"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/shortTitle",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "The abbreviation of a title."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "short title"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/sici",
+      "type": "DatatypeProperty",
+      "domain": "_:b44",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "SICI"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b44",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/status",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "The publication status of (typically academic) content."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "status"
+      },
+      "range": "http://purl.org/ontology/bibo/DocumentStatus",
+      "termStatus": "stable",
+      "editorialNoteByLang": {
+        "en": "We are not defining, using an enumeration, the range of the bibo:status to the defined list of bibo:DocumentStatus. We won't do it because we want people to be able to define new status if needed by some special usecases. Creating such an enumeration would restrict this to happen."
+      }
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/suffixName",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "The suffix of a name"
+      },
+      "domain": "foaf:Agent",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "suffix name"
+      },
+      "range": "rdfs:Literal",
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/transcriptOf",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Relates a document to some transcribed original."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "transcript of"
+      },
+      "range": "rdfs:Resource",
+      "subPropertyOf": [
+        "dc:relation"
+      ],
+      "termStatus": "unstable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/translationOf",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "Relates a translated document to the original document."
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "translation of"
+      },
+      "range": "http://purl.org/ontology/bibo/Document",
+      "subPropertyOf": [
+        "dc:isVersionOf"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/translator",
+      "type": "ObjectProperty",
+      "commentByLang": {
+        "en": "A person who translates written document from one language to another."
+      },
+      "domain": "_:b45",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "label": "translator",
+      "range": "foaf:Agent",
+      "subPropertyOf": [
+        "contributor"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b45",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/upc",
+      "type": "DatatypeProperty",
+      "domain": "_:b46",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "UPC"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ]
+    },
+    {
+      "id": "_:b46",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/uri",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "Universal Resource Identifier of a document"
+      },
+      "domain": "_:b47",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "uri"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/identifier"
+      ],
+      "termStatus": "stable"
+    },
+    {
+      "id": "_:b47",
+      "type": "Class",
+      "unionOf": [
+        "http://purl.org/ontology/bibo/Collection",
+        "http://purl.org/ontology/bibo/Document"
+      ]
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/volume",
+      "type": "DatatypeProperty",
+      "commentByLang": {
+        "en": "A volume number"
+      },
+      "domain": "http://purl.org/ontology/bibo/Document",
+      "isDefinedBy": "http://purl.org/ontology/bibo/",
+      "labelByLang": {
+        "en": "volume"
+      },
+      "range": "rdfs:Literal",
+      "subPropertyOf": [
+        "http://purl.org/ontology/bibo/locator"
+      ],
+      "equivalentProperty": [
+        "prism:volume"
+      ],
+      "termStatus": "stable"
+    }
+  ]
+}

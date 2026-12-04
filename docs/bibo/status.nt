@@ -1,0 +1,65 @@
+<http://purl.org/ontology/bibo/status/accepted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/accepted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/accepted> <http://www.w3.org/2000/01/rdf-schema#comment> "Accepted for publication after peer reviewing."@en .
+<http://purl.org/ontology/bibo/status/accepted> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/accepted> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/accepted> <http://www.w3.org/2004/02/skos/core#prefLabel> "accepted"@en .
+<http://purl.org/ontology/bibo/status/draft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/draft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/draft> <http://www.w3.org/2000/01/rdf-schema#comment> "Document drafted"@en .
+<http://purl.org/ontology/bibo/status/draft> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/draft> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/draft> <http://www.w3.org/2004/02/skos/core#notation> "draft" .
+<http://purl.org/ontology/bibo/status/draft> <http://www.w3.org/2004/02/skos/core#prefLabel> "draft"@en .
+<http://purl.org/ontology/bibo/status/forthcoming> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/forthcoming> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/forthcoming> <http://www.w3.org/2000/01/rdf-schema#comment> "Document to be published"@en .
+<http://purl.org/ontology/bibo/status/forthcoming> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/forthcoming> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/forthcoming> <http://www.w3.org/2004/02/skos/core#notation> "forthcoming" .
+<http://purl.org/ontology/bibo/status/forthcoming> <http://www.w3.org/2004/02/skos/core#prefLabel> "forthcoming"@en .
+<http://purl.org/ontology/bibo/status/> <http://purl.org/dc/terms/alternative> "Status" .
+<http://purl.org/ontology/bibo/status/> <http://purl.org/dc/terms/title> "BIBO Document Status Terms" .
+<http://purl.org/ontology/bibo/status/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://purl.org/ontology/bibo/status/legal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/legal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/legal> <http://www.w3.org/2000/01/rdf-schema#comment> "Legal document"@en .
+<http://purl.org/ontology/bibo/status/legal> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/legal> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/legal> <http://www.w3.org/2004/02/skos/core#notation> "legal" .
+<http://purl.org/ontology/bibo/status/legal> <http://www.w3.org/2004/02/skos/core#prefLabel> "legal"@en .
+<http://purl.org/ontology/bibo/status/nonPeerReviewed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/nonPeerReviewed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/nonPeerReviewed> <http://www.w3.org/2000/01/rdf-schema#comment> "A document that is not peer reviewed"@en .
+<http://purl.org/ontology/bibo/status/nonPeerReviewed> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/nonPeerReviewed> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/nonPeerReviewed> <http://www.w3.org/2004/02/skos/core#notation> "nonPeerReviewed" .
+<http://purl.org/ontology/bibo/status/nonPeerReviewed> <http://www.w3.org/2004/02/skos/core#prefLabel> "non peer reviewed"@en .
+<http://purl.org/ontology/bibo/status/peerReviewed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/peerReviewed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/peerReviewed> <http://www.w3.org/2000/01/rdf-schema#comment> "The process by which articles are chosen to be included in a refereed journal. An editorial board consisting of experts in the same field as the author review the article and decide if it is authoritative enough for publication."@en .
+<http://purl.org/ontology/bibo/status/peerReviewed> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/peerReviewed> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/peerReviewed> <http://www.w3.org/2004/02/skos/core#notation> "peerReviewed" .
+<http://purl.org/ontology/bibo/status/peerReviewed> <http://www.w3.org/2004/02/skos/core#prefLabel> "peer reviewed"@en .
+<http://purl.org/ontology/bibo/status/published> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/published> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/published> <http://www.w3.org/2000/01/rdf-schema#comment> "Published document"@en .
+<http://purl.org/ontology/bibo/status/published> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/published> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/published> <http://www.w3.org/2004/02/skos/core#notation> "published" .
+<http://purl.org/ontology/bibo/status/published> <http://www.w3.org/2004/02/skos/core#prefLabel> "published"@en .
+<http://purl.org/ontology/bibo/status/rejected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/rejected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/rejected> <http://www.w3.org/2000/01/rdf-schema#comment> "Rejected for publication after peer reviewing."@en .
+<http://purl.org/ontology/bibo/status/rejected> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/rejected> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/rejected> <http://www.w3.org/2004/02/skos/core#notation> "rejected" .
+<http://purl.org/ontology/bibo/status/rejected> <http://www.w3.org/2004/02/skos/core#prefLabel> "rejected"@en .
+<http://purl.org/ontology/bibo/status/unpublished> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/DocumentStatus> .
+<http://purl.org/ontology/bibo/status/unpublished> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://purl.org/ontology/bibo/status/unpublished> <http://www.w3.org/2000/01/rdf-schema#comment> "Unpublished document"@en .
+<http://purl.org/ontology/bibo/status/unpublished> <http://www.w3.org/2003/06/sw-vocab-status/ns#term_status> "stable" .
+<http://purl.org/ontology/bibo/status/unpublished> <http://www.w3.org/2004/02/skos/core#inScheme> <http://purl.org/ontology/bibo/status/> .
+<http://purl.org/ontology/bibo/status/unpublished> <http://www.w3.org/2004/02/skos/core#notation> "unpublished" .
+<http://purl.org/ontology/bibo/status/unpublished> <http://www.w3.org/2004/02/skos/core#prefLabel> "unpublished"@en .

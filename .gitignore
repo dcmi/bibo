@@ -1,0 +1,9 @@
+# vim swap files
+*.sw[f-p]
+
+# direnv
+.envrc
+
+# pixi environments
+.pixi/*
+!.pixi/config.toml

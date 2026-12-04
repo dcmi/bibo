@@ -1,0 +1,105 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fefefe, #111);
+  --fg: light-dark(#111, #ddd);
+  --border: light-dark(#ccc, #444);
+  --solid: light-dark(#f7f8f9, #171819);
+  --header: light-dark(#005a9c, #449adc);
+  --link: light-dark(#00c, #77f);
+  --soft: light-dark(#333, #aaa);
+}
+
+body:has(#scheme [value="light"]:checked) { color-scheme: light }
+body:has(#scheme [value="dark"]:checked) { color-scheme: dark }
+#scheme { position: fixed; top: 0.8em; right: 0.8em }
+
+body {
+  font-family: sans-serif;
+  background-color: var(--bg);
+  color: var(--fg);
+  transition: 0.4s;
+  transition-property: background-color, color;
+
+  > main { max-width: 52em; margin: auto }
+}
+
+section > nav,
+article {
+  border: 1pt solid var(--border);
+  border-radius: 2pt;
+  padding: 0 0.8em;
+  margin-bottom: 1em;
+}
+
+article > main > div,
+article > aside > div {
+  margin: 1em 0;
+}
+
+h1, h2, h3, h4, h5, h6 { color: var(--header); font-weight: normal }
+
+hr { border: 1pt solid var(--border) }
+
+a:link, a:visited {
+  color: var(--link); text-decoration: none;
+  code > & { color: var(--soft) }
+}
+a:hover, a:active { text-decoration: underline }
+a:active { color: light-dark(#c00, #f44) }
+
+code { color: var(--soft) }
+
+nav { background-color: var(--solid) }
+
+main > nav fieldset a,
+aside > p span {
+  display: inline-block;
+  border-radius: 4pt;
+  border-left: 1pt solid var(--border);
+  border-right: 1pt solid var(--border);
+  padding: 0 3pt 0;
+  margin: 1pt;
+}
+
+dt { font-weight: bold }
+
+p,
+ul.inline { line-height: 1.4 }
+
+ul.inline {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  > li {
+    display: inline;
+    color: var(--soft);
+  }
+}
+
+@media screen and (min-width: 78em) {
+    body > main { max-width: 78em; margin: 0 }
+    body > main > nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 20em;
+      padding: 0 1em 1em;
+      background-color: var(--solid);
+      overflow: auto
+    }
+    body > main > header,
+    body > main > section { margin-left: 24em; margin-bottom: 2em }
+    body > main > hr { margin-left: 22em; margin-right: -2em }
+}
+
+@media (min-width: 52em) {
+    section > nav,
+    article {
+      display: flex;
+      > div { flex: 1 }
+      > main { flex: 5 }
+      > aside { flex: 2.2; margin-left: 1em }
+    }
+}

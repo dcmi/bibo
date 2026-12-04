@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<rdf:RDF xmlns:bibo="http://purl.org/ontology/bibo/" xmlns:dct="http://purl.org/dc/terms/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:its="http://www.w3.org/2005/11/its">
+  <skos:ConceptScheme rdf:about="http://purl.org/ontology/bibo/degrees/">
+    <dct:alternative>Degrees</dct:alternative>
+    <dct:title>BIBO Degree Terms</dct:title>
+  </skos:ConceptScheme>
+  <bibo:ThesisDegree rdf:about="http://purl.org/ontology/bibo/degrees/ma">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:comment xml:lang="en">masters degree in arts</rdfs:comment>
+    <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/degrees/"/>
+    <skos:notation>ma</skos:notation>
+    <skos:prefLabel xml:lang="en">M.A.</skos:prefLabel>
+  </bibo:ThesisDegree>
+  <bibo:ThesisDegree rdf:about="http://purl.org/ontology/bibo/degrees/ms">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:comment xml:lang="en">masters degree in science</rdfs:comment>
+    <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/degrees/"/>
+    <skos:notation>ms</skos:notation>
+    <skos:prefLabel xml:lang="en">M.S.</skos:prefLabel>
+  </bibo:ThesisDegree>
+  <bibo:ThesisDegree rdf:about="http://purl.org/ontology/bibo/degrees/phd">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:comment xml:lang="en">PhD degree</rdfs:comment>
+    <vs:term_status>stable</vs:term_status>
+    <skos:inScheme rdf:resource="http://purl.org/ontology/bibo/degrees/"/>
+    <skos:notation>phd</skos:notation>
+    <skos:prefLabel xml:lang="en">PhD degree</skos:prefLabel>
+  </bibo:ThesisDegree>
+</rdf:RDF>

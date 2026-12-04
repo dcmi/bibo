@@ -1,0 +1,64 @@
+{
+  "@graph": [
+    {
+      "id": "http://purl.org/ontology/bibo/degrees/",
+      "type": "ConceptScheme",
+      "alternative": "Degrees",
+      "title": "BIBO Degree Terms"
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/degrees/ma",
+      "type": [
+        "http://purl.org/ontology/bibo/ThesisDegree",
+        "Concept"
+      ],
+      "commentByLang": {
+        "en": "masters degree in arts"
+      },
+      "termStatus": "stable",
+      "inScheme": [
+        "http://purl.org/ontology/bibo/degrees/"
+      ],
+      "skos:notation": "ma",
+      "prefLabelByLang": {
+        "en": "M.A."
+      }
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/degrees/ms",
+      "type": [
+        "http://purl.org/ontology/bibo/ThesisDegree",
+        "Concept"
+      ],
+      "commentByLang": {
+        "en": "masters degree in science"
+      },
+      "termStatus": "stable",
+      "inScheme": [
+        "http://purl.org/ontology/bibo/degrees/"
+      ],
+      "skos:notation": "ms",
+      "prefLabelByLang": {
+        "en": "M.S."
+      }
+    },
+    {
+      "id": "http://purl.org/ontology/bibo/degrees/phd",
+      "type": [
+        "http://purl.org/ontology/bibo/ThesisDegree",
+        "Concept"
+      ],
+      "commentByLang": {
+        "en": "PhD degree"
+      },
+      "termStatus": "stable",
+      "inScheme": [
+        "http://purl.org/ontology/bibo/degrees/"
+      ],
+      "skos:notation": "phd",
+      "prefLabelByLang": {
+        "en": "PhD degree"
+      }
+    }
+  ]
+}

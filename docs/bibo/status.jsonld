@@ -1,0 +1,291 @@
+{
+  "@context": {
+    "bibo": "http://purl.org/ontology/bibo/",
+    "dct": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#"
+  },
+  "@graph": [
+    {
+      "@type": [
+        "skos:ConceptScheme"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/",
+      "dct:alternative": [
+        "Status"
+      ],
+      "dct:title": [
+        "BIBO Document Status Terms"
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/accepted",
+      "rdfs:comment": [
+        {
+          "@value": "Accepted for publication after peer reviewing.",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "accepted",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/draft",
+      "rdfs:comment": [
+        {
+          "@value": "Document drafted",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "draft"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "draft",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/forthcoming",
+      "rdfs:comment": [
+        {
+          "@value": "Document to be published",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "forthcoming"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "forthcoming",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/legal",
+      "rdfs:comment": [
+        {
+          "@value": "Legal document",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "legal"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "legal",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/nonPeerReviewed",
+      "rdfs:comment": [
+        {
+          "@value": "A document that is not peer reviewed",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "nonPeerReviewed"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "non peer reviewed",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/peerReviewed",
+      "rdfs:comment": [
+        {
+          "@value": "The process by which articles are chosen to be included in a refereed journal. An editorial board consisting of experts in the same field as the author review the article and decide if it is authoritative enough for publication.",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "peerReviewed"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "peer reviewed",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/published",
+      "rdfs:comment": [
+        {
+          "@value": "Published document",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "published"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "published",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/rejected",
+      "rdfs:comment": [
+        {
+          "@value": "Rejected for publication after peer reviewing.",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "rejected"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "rejected",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "bibo:DocumentStatus",
+        "skos:Concept"
+      ],
+      "@id": "http://purl.org/ontology/bibo/status/unpublished",
+      "rdfs:comment": [
+        {
+          "@value": "Unpublished document",
+          "@language": "en"
+        }
+      ],
+      "vs:term_status": [
+        "stable"
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "http://purl.org/ontology/bibo/status/"
+        }
+      ],
+      "skos:notation": [
+        "unpublished"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "unpublished",
+          "@language": "en"
+        }
+      ]
+    }
+  ]
+}
